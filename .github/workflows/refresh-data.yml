@@ -1,0 +1,32 @@
+name: Refresh data
+on:
+  schedule:
+    - cron: "30 21 * * *"   # every day, 21:30 UTC (after US market close)
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: refresh-data
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node scripts/fetch-markets.mjs
+        continue-on-error: true   # unofficial Yahoo endpoint: keep last good snapshot if it fails
+      - run: node scripts/fetch-imf.mjs
+        continue-on-error: true   # keep last good IMF data if the API is down
+      - name: Save today's snapshot (headlines, odds, quotes)
+        run: node scripts/fetch-snapshot.mjs
+      - name: Write the daily brief
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: test -n "$ANTHROPIC_API_KEY" && node scripts/make-brief.mjs || echo "no API key, skipping brief"
+        continue-on-error: true
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add js/markets.js js/live.js js/brief.js data/
+          git diff --cached --quiet || (git commit -m "Daily refresh: markets, snapshot, brief" && git push)

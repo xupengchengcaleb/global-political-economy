@@ -11,12 +11,13 @@ const GROUPS = {
 };
 
 async function quote(sym) {
-  const r = await fetch(`https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(sym)}?range=1mo&interval=1d`, { headers: { "User-Agent": "Mozilla/5.0" } });
+  const r = await fetch(`https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(sym)}?range=1d&interval=15m`, { headers: { "User-Agent": "Mozilla/5.0" } });
   if (!r.ok) throw new Error(`${sym}: HTTP ${r.status}`);
   const res = (await r.json()).chart.result[0];
   const closes = res.indicators.quote[0].close.filter(v => v != null);
-  const last = closes[closes.length - 1], prev = closes[closes.length - 2] ?? last;
-  return { v: +last.toFixed(4), chg: +(((last - prev) / prev) * 100).toFixed(2), spark: closes.map(v => +v.toFixed(4)) };
+  // 1-day view: intraday bars for the sparkline; change is vs the previous session's close
+  const last = res.meta.regularMarketPrice ?? closes[closes.length - 1], prev = res.meta.chartPreviousClose ?? closes[0];
+  return { v: +last.toFixed(4), chg: +(((last - prev) / prev) * 100).toFixed(2), spark: closes.concat(closes.length && closes.at(-1) !== last ? [last] : []).map(v => +v.toFixed(4)) };
 }
 
 const out = { asof: new Date().toISOString(), groups: {} };

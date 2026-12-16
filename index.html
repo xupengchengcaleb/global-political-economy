@@ -1,14 +1,20 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Global Political Economy</title>
-<link rel="stylesheet" href="css/style.css?v=20261209b"></head>
+<link rel="stylesheet" href="css/style.css?v=20261216"></head>
 <body>
 <div id="top"></div>
 <main class="wrap">
   <h1>Global Political Economy</h1>
   <p class="sub">The state of markets, commodities, conflict and trade, and how it hits 173 countries. <span id="asof"></span></p>
 
-  <section id="markets"><h2>Financial markets &amp; commodities</h2><div id="mgrid" class="mgrid"></div></section>
+  <section id="brief" hidden>
+    <h2>Daily brief</h2>
+    <p class="sub" id="briefmeta"></p>
+    <div class="card" id="briefbody"></div>
+  </section>
+
+  <section id="markets" style="margin-top:32px"><h2>Financial markets &amp; commodities</h2><div id="mgrid" class="mgrid"></div></section>
 
   <section id="conflict" style="margin-top:32px">
     <h2>Conflict &amp; tension monitor</h2>
@@ -42,10 +48,26 @@
   </section>
 </main>
 <div id="foot"></div>
-<script src="js/config.js?v=20261209b"></script><script src="js/world.js?v=20261209b"></script><script src="js/data.js?v=20261209b"></script><script src="js/live.js?v=20261209b"></script><script src="js/markets.js?v=20261209b"></script><script src="js/conflicts.js?v=20261209b"></script><script src="js/app.js?v=20261209b"></script>
+<script src="js/config.js?v=20261216"></script><script src="js/world.js?v=20261216"></script><script src="js/data.js?v=20261216"></script><script src="js/live.js?v=20261216"></script><script src="js/markets.js?v=20261216"></script><script src="js/conflicts.js?v=20261216"></script><script src="js/brief.js?v=20261216"></script><script src="js/app.js?v=20261216"></script>
 <script>
 $("#top").outerHTML = topbar("home"); wireSearch();
 $("#foot").outerHTML = footer();
+
+// Daily brief (AI-written from the dated snapshots; see scripts/make-brief.mjs)
+(function renderBrief() {
+  const B = window.BRIEF; if (!B) return;
+  const cite = t => esc(t).replace(/\[([^\]]+)\]/g, (m, id) => {
+    const s = B.sources[id.replace(/&#39;/g, "'")];
+    return s ? `<a class="cite" href="${s.url ? esc(s.url) : "#"}" target="_blank" rel="noopener" title="${esc(s.source + ": " + s.text)}">${esc(s.source)}</a>` : `<span class="cite bad" title="Unverified citation">?</span>`;
+  });
+  const list = bs => `<ul class="blist">${bs.map(b => `<li>${cite(b.text)}</li>`).join("")}</ul>`;
+  const names = Object.fromEntries(COUNTRIES.map(c => [c.id, c.name]));
+  $("#briefmeta").innerHTML = `${esc(B.date)} · written by ${esc(B.model)} from ${B.checks.newsOutlets} news outlets, market quotes and prediction-market odds. Every claim links to its source; auto-checks: ${B.checks.badCites + B.checks.uncited} citation problems, ${B.checks.unsupportedNums} unsupported numbers. AI-generated: verify before relying on it.`;
+  $("#briefbody").innerHTML = `<h3>${esc(B.headline)}</h3>${list(B.overview)}`
+    + Object.entries(B.countries).map(([id, bs]) => `<h4><a href="country.html?c=${esc(id)}">${esc(names[id] || id)}</a></h4>${list(bs)}`).join("")
+    + (B.gaps && B.gaps.length ? `<h4>What the sources can't tell us</h4><ul class="blist">${B.gaps.map(g => `<li>${esc(g)}</li>`).join("")}</ul>` : "");
+  $("#brief").hidden = false;
+})();
 
 // Markets
 function renderMarkets(live) {

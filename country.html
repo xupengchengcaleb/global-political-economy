@@ -1,12 +1,12 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Country — Global Political Economy</title>
-<link rel="stylesheet" href="css/style.css?v=20261209b"></head>
+<link rel="stylesheet" href="css/style.css?v=20261216"></head>
 <body>
 <div id="top"></div>
 <main class="wrap" id="page"></main>
 <div id="foot"></div>
-<script src="js/config.js?v=20261209b"></script><script src="js/world.js?v=20261209b"></script><script src="js/data.js?v=20261209b"></script><script src="js/profiles.js?v=20261209b"></script><script src="js/lite-americas.js?v=20261209b"></script><script src="js/lite-europe1.js?v=20261209b"></script><script src="js/lite-europe2.js?v=20261209b"></script><script src="js/lite-mena.js?v=20261209b"></script><script src="js/lite-ssa1.js?v=20261209b"></script><script src="js/lite-ssa2.js?v=20261209b"></script><script src="js/lite-asia.js?v=20261209b"></script><script src="js/lite.js?v=20261209b"></script><script src="js/live.js?v=20261209b"></script><script src="js/conflicts.js?v=20261209b"></script><script src="js/outlook.js?v=20261209b"></script><script src="js/app.js?v=20261209b"></script>
+<script src="js/config.js?v=20261216"></script><script src="js/world.js?v=20261216"></script><script src="js/data.js?v=20261216"></script><script src="js/profiles.js?v=20261216"></script><script src="js/lite-americas.js?v=20261216"></script><script src="js/lite-europe1.js?v=20261216"></script><script src="js/lite-europe2.js?v=20261216"></script><script src="js/lite-mena.js?v=20261216"></script><script src="js/lite-ssa1.js?v=20261216"></script><script src="js/lite-ssa2.js?v=20261216"></script><script src="js/lite-asia.js?v=20261216"></script><script src="js/lite.js?v=20261216"></script><script src="js/live.js?v=20261216"></script><script src="js/conflicts.js?v=20261216"></script><script src="js/outlook.js?v=20261216"></script><script src="js/app.js?v=20261216"></script>
 <script>
 $("#top").outerHTML = topbar(""); wireSearch();
 $("#foot").outerHTML = footer();
@@ -100,7 +100,7 @@ if (!c) {
   poll(async () => { await loadEventOdds(c); await loadCountryMarkets(c); }, MARKET_MS);
   poll(async () => {
     if (c.deep) liveNews(await api("/news"));
-    else c.news = (await api(`/news?id=${encodeURIComponent(c.iso3.toLowerCase())}&name=${encodeURIComponent(c.name)}`)).items;
+    else c.news = (await api(`/news?id=${encodeURIComponent(c.iso3.toLowerCase())}&name=${encodeURIComponent(c.name)}&region=${encodeURIComponent(c.region)}`)).items;
     $("#cnews").innerHTML = c.news.length ? c.news.map(n => newsCard(n)).join("") : `<p class="mini" style="margin:0">No recent headlines found.</p>`;
   }, NEWS_MS);
 

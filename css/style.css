@@ -113,3 +113,10 @@ details .more{margin-top:8px;padding:10px 12px;background:var(--panel2);border-r
 .chips button.on{background:var(--text);color:var(--bg);border-color:var(--text)}
 .lite{opacity:.95}.lite .score{font-size:22px}
 .flag{height:auto;border-radius:4px;border:1px solid var(--line);box-shadow:0 1px 2px #0003;display:block}
+
+/* daily brief */
+#brief[hidden]{display:none}
+.blist{margin:6px 0 12px;padding-left:20px}.blist li{margin:5px 0;line-height:1.5}
+#briefbody h4{margin:14px 0 2px;font-size:15px}
+.cite{font-size:11px;font-weight:600;padding:1px 6px;margin-left:2px;border-radius:9px;background:var(--line);color:var(--mute);text-decoration:none;white-space:nowrap}
+.cite:hover{background:var(--green);color:#fff}.cite.bad{background:var(--red);color:#fff}

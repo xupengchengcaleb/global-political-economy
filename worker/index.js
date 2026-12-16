@@ -5,8 +5,10 @@
 //   GET /predictions?q=&must=&n=&to=  prediction-market odds from Polymarket           (cached 60s)
 // Browsers can't call these upstream sources directly (no CORS), so this proxies and caches.
 
+import { FEEDS, WATCHLIST, feedsFor, parseFeed, matchesCountry } from "../scripts/sources.mjs";
+
 const MARKET_TTL = 60, NEWS_TTL = 3600, PRED_TTL = 60;
-const CACHE_VERSION = "v4";
+const CACHE_VERSION = "v5";
 
 const GROUPS = {
   "Equity indices": [["^GSPC", "S&P 500"], ["^IXIC", "Nasdaq"], ["^DJI", "Dow Jones"], ["^FTSE", "FTSE 100"], ["^GDAXI", "DAX"], ["^FCHI", "CAC 40"], ["^N225", "Nikkei 225"], ["000001.SS", "Shanghai Comp."], ["^NSEI", "Nifty 50"], ["^BVSP", "Bovespa"]],
@@ -29,13 +31,13 @@ const CORS = { "Access-Control-Allow-Origin": "*", "Access-Control-Allow-Methods
 
 // ---------- markets ----------
 async function quote(sym) {
-  const r = await fetch(`https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(sym)}?range=1mo&interval=1d`, { headers: { "User-Agent": "Mozilla/5.0" } });
+  const r = await fetch(`https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(sym)}?range=1d&interval=15m`, { headers: { "User-Agent": "Mozilla/5.0" } });
   if (!r.ok) throw new Error(`${sym}: HTTP ${r.status}`);
   const res = (await r.json()).chart.result[0];
   const closes = res.indicators.quote[0].close.filter(v => v != null);
-  // regularMarketPrice is the live price; closes[] is daily history for the sparkline
+  // regularMarketPrice is the live price; closes[] are today's 15-minute bars for the sparkline
   const last = res.meta.regularMarketPrice ?? closes[closes.length - 1];
-  const prev = res.meta.chartPreviousClose ?? closes[closes.length - 2] ?? last;
+  const prev = res.meta.chartPreviousClose ?? closes[0] ?? last;
   return { v: +last.toFixed(4), chg: +(((last - prev) / prev) * 100).toFixed(2), spark: [...closes.slice(0, -1), last].map(v => +v.toFixed(4)) };
 }
 
@@ -63,7 +65,7 @@ function classify(title) {
 }
 
 async function rss(url) {
-  const r = await fetch(url, { headers: { "User-Agent": "Mozilla/5.0" } });
+  const r = await fetch(url, { headers: { "User-Agent": "Mozilla/5.0" }, cf: { cacheTtl: 1800, cacheEverything: true } });
   if (!r.ok) throw new Error(url.split("/")[2] + " HTTP " + r.status);
   const xml = await r.text();
   return [...xml.matchAll(/<item>([^]*?)<\/item>/g)].map(m => m[1]);
@@ -81,25 +83,48 @@ async function fromGuardian(id) {
   return items.map(it => ({ head: tag(it, "title"), url: tag(it, "link"), source: "The Guardian", date: new Date(tag(it, "pubDate")) }));
 }
 
-async function countryNews(id, name) {
-  const sources = [fromBing(name)];
+// Curated outlets (scripts/sources.mjs): every feed is fetched at most once per invocation and cached at the edge.
+const feedMemo = new Map();
+function curatedFeed(id) {
+  if (!feedMemo.has(id)) feedMemo.set(id, (async () => {
+    const r = await fetch(FEEDS[id].url, { headers: { "User-Agent": "Mozilla/5.0" }, cf: { cacheTtl: 1800, cacheEverything: true } });
+    if (!r.ok) throw new Error(id + " HTTP " + r.status);
+    return parseFeed(await r.text()).map(i => ({ head: i.head, summary: i.summary, url: i.url, source: FEEDS[id].name, date: i.date && !isNaN(i.date) ? i.date : null, nodate: !!FEEDS[id].nodate }));
+  })());
+  return feedMemo.get(id);
+}
+async function fromCurated(id, name, region) {
+  const w = WATCHLIST[id], aliases = w ? w.aliases : [name], reg = w ? w.region : region;
+  const settled = await Promise.allSettled(feedsFor(id, reg).map(curatedFeed));
+  return settled.flatMap(r => (r.status === "fulfilled" ? r.value : []))
+    .filter(i => matchesCountry(i, aliases))
+    .map(i => ({ ...i, date: i.date || new Date() }));   // undated feeds (Nikkei) are stamped now
+}
+
+async function countryNews(id, name, region) {
+  const curated = await fromCurated(id, name, region);
+  // Bing is now only a fallback for thinly covered countries (it is an unofficial endpoint).
+  const sources = curated.length >= 8 ? [] : [fromBing(name)];
   if (GUARDIAN[id]) sources.push(fromGuardian(id));
   const results = await Promise.allSettled(sources);
-  const all = results.flatMap(r => (r.status === "fulfilled" ? r.value : []));
-  if (!all.length) throw new Error(results.map(r => r.reason && r.reason.message).join("; "));
+  const all = [...curated, ...results.flatMap(r => (r.status === "fulfilled" ? r.value : []))];
+  if (!all.length) throw new Error(results.map(r => r.reason && r.reason.message).join("; ") || "no headlines");
   const seen = new Set(), now = Date.now();
+  // Rank by recency, but cap each outlet so no single source (e.g. a regional feed) dominates the list.
+  const perSource = {};
   return all
     .filter(n => n.head && n.url && !isNaN(n.date) && now - n.date < MAX_AGE_MS)
     .sort((x, y) => y.date - x.date)
     .filter(n => { const k = n.head.toLowerCase().slice(0, 60); return seen.has(k) ? false : (seen.add(k), true); })
-    .slice(0, 10)
+    .filter(n => (perSource[n.source] = (perSource[n.source] || 0) + 1) <= 3)
+    .slice(0, 12)
     .map(n => ({ head: n.head, url: n.url, source: n.source, date: n.date.toISOString(), type: classify(n.head) }));
 }
 
 async function news() {
   const countries = {}, errors = {};
   await Promise.all(Object.entries(COUNTRY_QUERIES).map(async ([id, name]) => {
-    try { countries[id] = await countryNews(id, name); } catch (e) { errors[id] = e.message; countries[id] = []; }
+    try { countries[id] = await countryNews(id, name, WATCHLIST[id] && WATCHLIST[id].region); } catch (e) { errors[id] = e.message; countries[id] = []; }
   }));
   return { asof: new Date().toISOString(), countries, errors };
 }
@@ -162,7 +187,7 @@ export default {
       if (u.pathname === "/markets") return await cached(request, ctx, MARKET_TTL, markets);
       if (u.pathname === "/news") {
         const name = (p.get("name") || "").slice(0, 60);
-        if (name) return await cached(request, ctx, NEWS_TTL, async () => ({ asof: new Date().toISOString(), items: await countryNews(p.get("id") || "", name) }));
+        if (name) return await cached(request, ctx, NEWS_TTL, async () => ({ asof: new Date().toISOString(), items: await countryNews(p.get("id") || "", name, (p.get("region") || "").slice(0, 40)) }));
         return await cached(request, ctx, NEWS_TTL, news);
       }
       if (u.pathname === "/predictions") {
