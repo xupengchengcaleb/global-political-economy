@@ -98,7 +98,7 @@ $("#foot").outerHTML = footer();
 // Markets
 function renderMarkets(live) {
   if (!window.MARKETS) { $("#mgrid").innerHTML = `<div class="card mini">Market data not loaded.</div>`; return; }
-  $("#asof").innerHTML = (live ? `<span class="dot"></span>Live, updates every minute · ` : "Snapshot (live feed not connected) · ") + "markets as of " + new Date(MARKETS.asof).toLocaleTimeString() + ".";
+  $("#asof").innerHTML = (live ? `<span class="dot"></span>Live, updates every minute · ` : "Daily snapshot, 1-day moves · ") + "markets as of " + new Date(MARKETS.asof).toLocaleTimeString() + ".";
   const KEY_SYMS = ["^GSPC", "^IXIC", "BZ=F", "GC=F", "DX-Y.NYB", "^TNX", "^VIX", "BTC-USD"];
   const flat = Object.values(MARKETS.groups).flat();
   $("#ticker").innerHTML = KEY_SYMS.map(k => flat.find(m => m.sym === k)).filter(m => m && m.v != null).map(m => {
@@ -108,7 +108,9 @@ function renderMarkets(live) {
   $("#mgrid").innerHTML = Object.entries(MARKETS.groups).map(([g, items]) => `<div class="card"><h3>${esc(g)}</h3>${items.map(marketRow).join("")}</div>`).join("");
 }
 renderMarkets(false);
-poll(async () => { window.MARKETS = await api("/markets"); renderMarkets(true); }, MARKET_MS);
+// Only trust Worker quotes that are marked as 1-day data (older deployments returned 1-month changes under a "daily" label);
+// otherwise the page keeps the daily snapshot that the workflow refreshes (scripts/fetch-markets.mjs).
+poll(async () => { const d = await api("/markets"); if (d.range === "1d") { window.MARKETS = d; renderMarkets(true); } }, MARKET_MS);
 
 // Conflict sections
 $("#creview").textContent = CONFLICTS_REVIEWED + ".";

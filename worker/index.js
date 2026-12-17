@@ -48,7 +48,7 @@ async function markets() {
       try { return { sym, name, ...(await quote(sym)) }; } catch { return { sym, name, v: null }; }
     }));
   }));
-  return { asof: new Date().toISOString(), groups };
+  return { asof: new Date().toISOString(), range: "1d", groups };   // range marks 1-day data: the site ignores older Worker versions that returned 1-month changes
 }
 
 // ---------- news ----------
