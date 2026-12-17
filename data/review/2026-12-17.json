@@ -1,0 +1,151 @@
+{
+ "date": "2026-12-17",
+ "rater": "Claude AI audit; human verification of a sample pending",
+ "brief": [
+  {
+   "id": "0",
+   "where": "Overview",
+   "text": "S&P 500 rose 1.17% while the DAX fell 1.27%.",
+   "verdict": "ok",
+   "note": "",
+   "rater": "Claude (AI audit against full source text)"
+  },
+  {
+   "id": "1",
+   "where": "Overview",
+   "text": "India and the EU signed a landmark trade deal, described as the 'mother of all deals,' covering about two billion people.",
+   "verdict": "uns",
+   "note": "\"about two billion people\" is not in the cited BBC item (it is in other items)",
+   "rater": "Claude (AI audit against full source text)"
+  },
+  {
+   "id": "2",
+   "where": "Overview",
+   "text": "The US Senate passed a bill banning Chinese automakers in the U.S. through at least 2042.",
+   "verdict": "ok",
+   "note": "",
+   "rater": "Claude (AI audit against full source text)"
+  },
+  {
+   "id": "3",
+   "where": "Overview",
+   "text": "Japan's ruling coalition approved changes to key security documents to bolster deterrence amid a deteriorating regional security environment.",
+   "verdict": "ok",
+   "note": "",
+   "rater": "Claude (AI audit against full source text)"
+  },
+  {
+   "id": "4",
+   "where": "Overview",
+   "text": "The VIX (fear gauge) dropped 6.42%, indicating a decrease in market volatility.",
+   "verdict": "ok",
+   "note": "",
+   "rater": "Claude (AI audit against full source text)"
+  },
+  {
+   "id": "5",
+   "where": "china",
+   "text": "A US congressional report flags forced labour issues linked to Chinese imports, calling for restrictions.",
+   "verdict": "ok",
+   "note": "",
+   "rater": "Claude (AI audit against full source text)"
+  },
+  {
+   "id": "6",
+   "where": "usa",
+   "text": "India and the EU signed a landmark trade deal, reshaping ties amid Trump's global tariff wars.",
+   "verdict": "ok",
+   "note": "",
+   "rater": "Claude (AI audit against full source text)"
+  },
+  {
+   "id": "7",
+   "where": "usa",
+   "text": "The Senate passed a bill that bans Chinese automakers in the U.S. through at least 2042.",
+   "verdict": "ok",
+   "note": "",
+   "rater": "Claude (AI audit against full source text)"
+  },
+  {
+   "id": "8",
+   "where": "russia",
+   "text": "Vulnerable girls in Ukraine are reportedly being groomed by Russia to poison soldiers, with around 60 victims identified.",
+   "verdict": "ok",
+   "note": "",
+   "rater": "Claude (AI audit against full source text)"
+  },
+  {
+   "id": "9",
+   "where": "japan",
+   "text": "The ruling coalition in Japan approved changes to three key security documents to enhance deterrence capabilities.",
+   "verdict": "ok",
+   "note": "",
+   "rater": "Claude (AI audit against full source text)"
+  },
+  {
+   "id": "10",
+   "where": "japan",
+   "text": "Japan and Taiwan agreed to strengthen their supply chain cooperation, highlighting efforts to enhance regional collaboration.",
+   "verdict": "ok",
+   "note": "",
+   "rater": "Claude (AI audit against full source text)"
+  },
+  {
+   "id": "11",
+   "where": "france",
+   "text": "France's top court rejected Marine Le Pen's challenge in a graft case, impacting her presidential campaign.",
+   "verdict": "ok",
+   "note": "",
+   "rater": "Claude (AI audit against full source text)"
+  },
+  {
+   "id": "12",
+   "where": "india",
+   "text": "India and the EU have finalized a trade deal that will include cooperation in various sectors, impacting two billion people.",
+   "verdict": "uns",
+   "note": "\"cooperation in various sectors\" is not stated in the cited Al Jazeera item",
+   "rater": "Claude (AI audit against full source text)"
+  },
+  {
+   "id": "13",
+   "where": "india",
+   "text": "India condemned an 'accidental' Israeli strike on a UN post in Syria that resulted in three Nepalese fatalities.",
+   "verdict": "ok",
+   "note": "",
+   "rater": "Claude (AI audit against full source text)"
+  },
+  {
+   "id": "14",
+   "where": "uk",
+   "text": "UK markets expect interest rate hikes from the Bank of England and the ECB, responding to economic conditions.",
+   "verdict": "ok",
+   "note": "",
+   "rater": "Claude (AI audit against full source text)"
+  },
+  {
+   "id": "15",
+   "where": "brazil",
+   "text": "Nothing material in today's sources.",
+   "verdict": "ok",
+   "note": "",
+   "rater": "Claude (AI audit against full source text)"
+  },
+  {
+   "id": "16",
+   "where": "nigeria",
+   "text": "Nigeria's government is facing ongoing tensions around its cybercrime law, which has led to the detention of journalists.",
+   "verdict": "ok",
+   "note": "",
+   "rater": "Claude (AI audit against full source text)"
+  },
+  {
+   "id": "17",
+   "where": "germany",
+   "text": "Germany forecasts potential snowfall for Christmas Day, indicating weather patterns this holiday season.",
+   "verdict": "ok",
+   "note": "faithful but irrelevant to reader profile (Christmas snow forecast)",
+   "rater": "Claude (AI audit against full source text)"
+  }
+ ],
+ "ranking": []
+}

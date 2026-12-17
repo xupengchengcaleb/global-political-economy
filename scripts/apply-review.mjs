@@ -6,7 +6,7 @@ const f = process.argv[2]; if (!f) { console.error("usage: node scripts/apply-re
 const R = JSON.parse(readFileSync(f, "utf8"));
 const done = R.brief.filter(b => b.verdict), count = v => done.filter(b => b.verdict === v).length;
 const errors = count("uns") + count("bad") + count("oth");
-const summary = `${done.length}/${R.brief.length} bullets reviewed: ${count("ok")} correct, ${count("uns")} not in source, ${count("bad")} wrong, ${count("oth")} misleading`;
+const summary = (R.rater ? `[${R.rater}] ` : "") + `${done.length}/${R.brief.length} bullets reviewed: ${count("ok")} correct, ${count("uns")} not in source, ${count("bad")} wrong, ${count("oth")} misleading`;
 mkdirSync(new URL("../data/review/", import.meta.url), { recursive: true });
 writeFileSync(new URL(`../data/review/${R.date}.json`, import.meta.url), JSON.stringify(R, null, 1) + "\n");
 const log = new URL("../data/briefs/log.csv", import.meta.url);

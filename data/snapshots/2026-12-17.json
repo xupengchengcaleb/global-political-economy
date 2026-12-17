@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "asof": "2026-12-17T05:48:51.567Z",
+ "asof": "2026-12-17T06:44:00.214Z",
  "markets": {
   "^GSPC": {
    "name": "S&P 500",
@@ -41,20 +41,20 @@
   "^N225": {
    "name": "Nikkei 225",
    "group": "Equity indices",
-   "v": 59651.09,
-   "chg": 2.79
+   "v": 59689.06,
+   "chg": 2.85
   },
   "000001.SS": {
    "name": "Shanghai Comp.",
    "group": "Equity indices",
-   "v": 3619.117,
-   "chg": -0.08
+   "v": 3617.512,
+   "chg": -0.13
   },
   "^NSEI": {
    "name": "Nifty 50",
    "group": "Equity indices",
-   "v": 25564.05,
-   "chg": -0.4
+   "v": 25642.2,
+   "chg": -0.1
   },
   "^BVSP": {
    "name": "Bovespa",
@@ -65,74 +65,74 @@
   "CL=F": {
    "name": "WTI crude",
    "group": "Commodities",
-   "v": 79.95,
-   "chg": 2.06
+   "v": 79.89,
+   "chg": 1.98
   },
   "BZ=F": {
    "name": "Brent crude",
    "group": "Commodities",
-   "v": 86.4,
-   "chg": 0.26
+   "v": 86.36,
+   "chg": 0.21
   },
   "NG=F": {
    "name": "Natural gas",
    "group": "Commodities",
-   "v": 3.933,
-   "chg": 0.92
+   "v": 3.879,
+   "chg": -0.46
   },
   "GC=F": {
    "name": "Gold",
    "group": "Commodities",
-   "v": 3698.6,
-   "chg": 1.64
+   "v": 3702,
+   "chg": 1.74
   },
   "SI=F": {
    "name": "Silver",
    "group": "Commodities",
-   "v": 43.195,
-   "chg": 4.38
+   "v": 43.37,
+   "chg": 4.81
   },
   "HG=F": {
    "name": "Copper",
    "group": "Commodities",
-   "v": 5.438,
-   "chg": 4.13
+   "v": 5.453,
+   "chg": 4.41
   },
   "ZW=F": {
    "name": "Wheat",
    "group": "Commodities",
-   "v": 551,
-   "chg": 0.87
+   "v": 551.25,
+   "chg": 0.92
   },
   "DX-Y.NYB": {
    "name": "US Dollar Index",
    "group": "Currencies",
-   "v": 106.488,
+   "v": 106.494,
    "chg": -0.12
   },
   "EURUSD=X": {
    "name": "EUR/USD",
    "group": "Currencies",
-   "v": 1.068,
-   "chg": -0.74
+   "v": 1.0683,
+   "chg": -0.71
   },
   "USDJPY=X": {
    "name": "USD/JPY",
    "group": "Currencies",
-   "v": 162.104,
-   "chg": 0.19
+   "v": 162.084,
+   "chg": 0.18
   },
   "USDCNY=X": {
    "name": "USD/CNY",
    "group": "Currencies",
-   "v": 6.7145,
-   "chg": 0.21
+   "v": 6.713,
+   "chg": 0.19
   },
   "GBPUSD=X": {
    "name": "GBP/USD",
    "group": "Currencies",
-   "v": 1.2768,
-   "chg": -0.57
+   "v": 1.2771,
+   "chg": -0.54
   },
   "^TNX": {
    "name": "US 10Y yield",
@@ -149,8 +149,8 @@
   "BTC-USD": {
    "name": "Bitcoin",
    "group": "Rates & risk",
-   "v": 44937.39,
-   "chg": 1.59
+   "v": 45103.7,
+   "chg": 1.97
   }
  },
  "countries": {
@@ -159,6 +159,14 @@
    "news": [
     {
      "id": "china-1",
+     "head": "China’s Geely Holding explores 2 Volvo factory deals to widen global footprint",
+     "summary": "Geely Holding Group, an automotive conglomerate controlled by Chinese billionaire Li Shufu, has taken a step forward in restructuring its global operations as it holds talks with Swedish subsidiary Volvo Cars over potential deals involving two factories in Europe and China. Volvo said in a statement on Tuesday that it was discussing possible transactions involving its factories in Ghent, Belgium, ",
+     "url": "https://www.scmp.com/business/china-business/article/3378416/chinas-geely-holding-explores-two-volvo-factory-deals-widen-global-footprint",
+     "source": "SCMP",
+     "date": "2026-12-17T06:04:19.000Z"
+    },
+    {
+     "id": "china-2",
      "head": "China seeks stability in North Korea after Kim Jong-il’s death in 2011 – SCMP archive",
      "summary": "This article was first published on December 20, 2011. NORTH KOREA CAN STAY UNITED – BEIJING Following the death of Kim Jong-il from a heart attack, unconfirmed reports say President Hu Jintao will attend the funeral in Pyongyang on December 28 by Cary Huang in Beijing China will do whatever it can to pre-empt political instability in North Korea and retain its influence over its communist ally af",
      "url": "https://www.scmp.com/news/china/diplomacy/article/3378261/china-seeks-stability-north-korea-after-kim-jong-ils-death-2011-scmp-archive",
@@ -166,7 +174,7 @@
      "date": "2026-12-17T05:30:07.000Z"
     },
     {
-     "id": "china-2",
+     "id": "china-3",
      "head": "US congressional report flags Labubu in push for broader China forced-labour crackdown",
      "summary": "A US congressional report released on Thursday renews familiar criticisms of Beijing’s human rights record while warning that forced labour may be linked to viral consumer goods such as Labubu dolls. It also calls for sweeping restrictions on Chinese imports and businesses. The 25th annual report of the Congressional-Executive Commission on China documents what the commission describes as deepenin",
      "url": "https://www.scmp.com/news/us/article/3378387/us-congressional-report-flags-labubu-push-broader-china-forced-labour-crackdown",
@@ -174,7 +182,7 @@
      "date": "2026-12-17T05:00:08.000Z"
     },
     {
-     "id": "china-3",
+     "id": "china-4",
      "head": "Former marine extradited to US over China pilot training allegations",
      "summary": "Daniel Duggan has been held in custody in Australia for four years while fighting his extradition.",
      "url": "https://www.aljazeera.com/news/2026/12/17/former-marine-extradited-to-us-over-china-pilot-training-allegations?traffic_source=rss",
@@ -182,7 +190,7 @@
      "date": "2026-12-17T04:47:38.000Z"
     },
     {
-     "id": "china-4",
+     "id": "china-5",
      "head": "SHKP’s choice of mainland Chinese partner part of winning transit system bid: official",
      "summary": "Partnering with a mainland Chinese transit operator and minimising impact on residents are key reasons a developer-led consortium won Hong Kong’s first elevated smart mass transit system contract, the government has said. Michael Leung Chung-lap, project manager at the East Development Office of the Civil Engineering and Development Department, said on Thursday that the government considered a wid",
      "url": "https://www.scmp.com/news/hong-kong/transport/article/3378410/shkps-choice-mainland-chinese-partner-part-winning-transit-system-bid-official",
@@ -190,7 +198,7 @@
      "date": "2026-12-17T04:43:52.000Z"
     },
     {
-     "id": "china-5",
+     "id": "china-6",
      "head": "Familiar face Hua Chunying to return as Chinese foreign ministry spokeswoman",
      "summary": "Chinese foreign vice-minister Hua Chunying will return to her role as ministry spokeswoman after stepping down from the position last year. Hua is listed in the job with three others in an official government agency spokesperson directory for 2027. She will continue to serve as a vice-minister of foreign affairs – one of three vice-ministers at the ministry. Some ministries have added vice-ministe",
      "url": "https://www.scmp.com/news/china/diplomacy/article/3378407/familiar-face-hua-chunying-return-chinese-foreign-ministry-spokeswoman",
@@ -198,7 +206,7 @@
      "date": "2026-12-17T04:21:35.000Z"
     },
     {
-     "id": "china-6",
+     "id": "china-7",
      "head": "J-20 designers win legal battle over vertical take-off aircraft at China’s supreme court",
      "summary": "The institute behind China’s backbone J-20 stealth fighter has won a patent battle at the country’s highest court over a vertical take-off and landing aircraft design, after an inventor challenged the technology’s originality through a series of legal proceedings. In a final judgment dated November 25, the Supreme People’s Court dismissed an appeal by Fu Xiaopeng, who had sought to invalidate all ",
      "url": "https://www.scmp.com/news/china/science/article/3378401/j-20-designers-win-legal-battle-over-vertical-take-aircraft-chinas-supreme-court",
@@ -206,7 +214,7 @@
      "date": "2026-12-17T04:00:17.000Z"
     },
     {
-     "id": "china-7",
+     "id": "china-8",
      "head": "Liaoning sets record for China’s longest aircraft carrier deployment",
      "summary": "The Liaoning has set a record for the longest deployment by a Chinese aircraft carrier, spending at least two months at sea since mid-October. Military analysts said the deployment was mainly designed to test the psychological limits of the personnel on board, a lesson drawn from the USS Abraham Lincoln’s 265 consecutive days at sea during the Iran war. That lengthy deployment underscored the psyc",
      "url": "https://www.scmp.com/news/china/military/article/3378348/liaoning-sets-record-chinas-longest-aircraft-carrier-deployment",
@@ -214,7 +222,7 @@
      "date": "2026-12-17T03:00:08.000Z"
     },
     {
-     "id": "china-8",
+     "id": "china-9",
      "head": "Chinese man keeps handing out cash to elderly recyclers after US$1.5m lottery win",
      "summary": "A Chinese lottery winner who took home nearly 10 million yuan (US$1.5 million) five years ago has been handing out cash to rubbish collectors on the street as his own way of doing charity work. The 28-year-old man from central China’s Jiangxi province, who goes by the nickname Le, said he randomly gives money to elderly rubbish collectors he spots on the street. In videos posted to his personal ac",
      "url": "https://www.scmp.com/news/people-culture/trending-china/article/3378213/chinese-man-keeps-handing-out-cash-elderly-recyclers-after-us15m-lottery-win",
@@ -222,7 +230,7 @@
      "date": "2026-12-17T02:00:10.000Z"
     },
     {
-     "id": "china-9",
+     "id": "china-10",
      "head": "Young Chinese migrants no longer content to be silent ‘model minority’",
      "summary": "When Tommy Cen was young and living in Venezuela with his family, he was bullied in school. His parents, Chinese immigrants who owned a grocery store, believed that staying out of trouble was the most important thing. Cen received many lectures on the subject and acted accordingly. However, the bullying continued and, eventually, Cen fought back. The bully stopped, and even shook Cen’s hand and hu",
      "url": "https://www.scmp.com/opinion/china-opinion/article/3378095/young-chinese-migrants-no-longer-content-be-silent-model-minority",
@@ -230,7 +238,7 @@
      "date": "2026-12-17T01:30:06.000Z"
     },
     {
-     "id": "china-10",
+     "id": "china-11",
      "head": "Young Africans hired to play video games for Chinese players",
      "summary": "Delta Force players in China pay young African gamers to play the boring bits of the game.",
      "url": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o?at_medium=RSS&at_campaign=rss",
@@ -238,20 +246,12 @@
      "date": "2026-12-17T01:28:36.000Z"
     },
     {
-     "id": "china-11",
+     "id": "china-12",
      "head": "Canada spy chief says threats rising from Russia, Iran and China, without naming India",
      "summary": "Former Prime Minister Justin Trudeau alleged India was involved in assassinating a Canadian Sikh separatist in 2023.",
      "url": "https://www.japantimes.co.jp/news/2026/12/17/world/politics/canada-spy-russia-iran-china-india/",
      "source": "Japan Times",
      "date": "2026-12-17T01:09:00.000Z"
-    },
-    {
-     "id": "china-12",
-     "head": "Chinese rig tests new depths. Could it be the first to drill in the Mariana Trench?",
-     "summary": "Chinese scientists have completed offshore sea trials for the world’s first full-ocean-depth seabed core drilling rig system, which could one day operate in the deepest part of the ocean, according to a report from Science and Technology Daily on Tuesday. The rig collected samples from test holes at more than 7,700 metres (25,300 feet) below the surface of the Pacific Ocean, surpassing the record ",
-     "url": "https://www.scmp.com/news/china/science/article/3378344/chinese-rig-tests-new-depths-could-it-be-first-drill-mariana-trench",
-     "source": "SCMP",
-     "date": "2026-12-17T01:00:15.000Z"
     }
    ],
    "odds": [
@@ -270,7 +270,7 @@
     {
      "title": "Will China invade Taiwan by December 31, 2027?",
      "url": "https://polymarket.com/event/will-china-invade-taiwan-by-december-31-2027",
-     "volume": 4267717,
+     "volume": 4267718,
      "end": "2028-01-01T04:59:00Z",
      "outcomes": [
       {
@@ -298,14 +298,22 @@
    "news": [
     {
      "id": "usa-1",
-     "head": "Trump vetoes Epstein files bill minutes before deadline",
-     "summary": "The Epstein Files Transparency Act II was set to automatically passed into law early Thursday before President Donald Trump vetoed the bill that was overwhelmingly approved by Congress. The bill calls for the release of more files on the late convicted sex offender Jeffrey Epstein.",
-     "url": "https://www.france24.com/en/americas/20261217-trump-vetoes-epstein-files-bill-minutes-before-deadline",
-     "source": "France 24",
-     "date": "2026-12-17T05:45:15.000Z"
+     "head": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+     "summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
+     "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "date": "2026-12-17T06:22:05.000Z"
     },
     {
      "id": "usa-2",
+     "head": "Trump vetoes Epstein files bill minutes before deadline",
+     "summary": "The bill would have become a law compelling his administration to release more files connected to the late sex offender.",
+     "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "date": "2026-12-17T06:10:50.000Z"
+    },
+    {
+     "id": "usa-3",
      "head": "Huang told Congress of more relationships with foreigners than previously disclosed",
      "summary": "Nvidia chief executive Jensen Huang acknowledged during a classified US congressional hearing having had relations with more foreign nationals than he had previously admitted, the BBC reported, after a source confirmed information first published by The New York Times.",
      "url": "https://en.mercopress.com/2026/12/17/huang-told-congress-of-more-relationships-with-foreigners-than-previously-disclosed?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
@@ -313,7 +321,7 @@
      "date": "2026-12-17T05:39:00.000Z"
     },
     {
-     "id": "usa-3",
+     "id": "usa-4",
      "head": "Trump vetoes Epstein Bill minutes before midnight deadline",
      "summary": "The bill would have allowed victims of Epstein the right to obtain full records about themselves, including FBI reports.",
      "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill?traffic_source=rss",
@@ -321,7 +329,7 @@
      "date": "2026-12-17T05:09:15.000Z"
     },
     {
-     "id": "usa-4",
+     "id": "usa-5",
      "head": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
      "summary": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
      "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
@@ -329,7 +337,7 @@
      "date": "2026-12-17T03:28:01.000Z"
     },
     {
-     "id": "usa-5",
+     "id": "usa-6",
      "head": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
      "summary": "U.S. and South Korean officials have denied a Financial Times report that Washington sought a 15% stake in Samsung Electronics before an August 2025 summit.",
      "url": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
@@ -337,7 +345,7 @@
      "date": "2026-12-17T01:34:16.000Z"
     },
     {
-     "id": "usa-6",
+     "id": "usa-7",
      "head": "Microsoft and Amazon join Trump's voluntary AI safety pact",
      "summary": "Amazon and Microsoft joined six other tech companies in a White House pact that calls for internal AI safety teams, independent audits and board oversight.",
      "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
@@ -345,7 +353,7 @@
      "date": "2026-12-17T01:22:57.000Z"
     },
     {
-     "id": "usa-7",
+     "id": "usa-8",
      "head": "Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready",
      "summary": "India is one of the world's most attractive aviation growth markets, yet one of the most challenging in which to generate sustainable profitability.",
      "url": "https://www.cnbc.com/2026/12/17/trump-boeing-airbus-india-aviation-.html",
@@ -353,7 +361,7 @@
      "date": "2026-12-17T01:14:18.000Z"
     },
     {
-     "id": "usa-8",
+     "id": "usa-9",
      "head": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
      "summary": "The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.",
      "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
@@ -361,7 +369,7 @@
      "date": "2026-12-17T00:52:38.000Z"
     },
     {
-     "id": "usa-9",
+     "id": "usa-10",
      "head": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
      "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
      "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
@@ -369,7 +377,7 @@
      "date": "2026-12-17T00:18:13.000Z"
     },
     {
-     "id": "usa-10",
+     "id": "usa-11",
      "head": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
      "summary": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.",
      "url": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
@@ -377,20 +385,12 @@
      "date": "2026-12-16T23:48:39.000Z"
     },
     {
-     "id": "usa-11",
+     "id": "usa-12",
      "head": "Cuba frees 700 prisoners as Trump turns up pressure",
      "summary": "Cuba has pardoned over 700 prisoners, including political detainees, in a major government clemency move amid increasing US political pressure and military threats",
      "url": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
      "source": "NPR",
      "date": "2026-12-16T23:35:16.000Z"
-    },
-    {
-     "id": "usa-12",
-     "head": "US Supreme Court to review E Jean Carroll judgement against Trump",
-     "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
-     "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "date": "2026-12-16T21:50:42.000Z"
     }
    ],
    "odds": [
@@ -410,7 +410,7 @@
       },
       {
        "label": "December 31, 2026",
-       "p": 0.055
+       "p": 0.095
       }
      ]
     }
@@ -540,7 +540,7 @@
     {
      "title": "NATO x Russia military clash by...?",
      "url": "https://polymarket.com/event/nato-x-russia-military-clash-in-2025",
-     "volume": 14296032,
+     "volume": 14296033,
      "end": "2027-01-03T04:59:00Z",
      "outcomes": [
       {
@@ -552,16 +552,16 @@
     {
      "title": "Russia military action against EU country by...?",
      "url": "https://polymarket.com/event/russia-military-action-against-eu-country-byptptpt",
-     "volume": 3040899,
+     "volume": 3041263,
      "end": "2028-01-01T04:59:00Z",
      "outcomes": [
       {
        "label": "December 31, 2027",
-       "p": 0.385
+       "p": 0.38
       },
       {
        "label": "December 31, 2026",
-       "p": 0.0545
+       "p": 0.0565
       }
      ]
     }
@@ -572,6 +572,14 @@
    "news": [
     {
      "id": "japan-1",
+     "head": "‘The world is still catching up’ to Japanese stationery",
+     "summary": "Through Sunday, the Bungu Joshi Haku convention offers looks at why Japan's writing implements are winning fans around the world.",
+     "url": "https://www.japantimes.co.jp/life/2026/12/17/style-design/stationery-japan-notebooks-convention/",
+     "source": "Japan Times",
+     "date": "2026-12-17T05:55:00.000Z"
+    },
+    {
+     "id": "japan-2",
      "head": "Ruling coalition approves changes to Japan’s three key security documents",
      "summary": "The overhaul comes a year ahead of schedule as Tokyo seeks to bolster deterrence in a deteriorating regional security environment.",
      "url": "https://www.japantimes.co.jp/news/2026/12/17/japan/politics/security-documents-preview/",
@@ -579,7 +587,7 @@
      "date": "2026-12-17T05:42:00.000Z"
     },
     {
-     "id": "japan-2",
+     "id": "japan-3",
      "head": "Japan police arrest 5 men over soldier’s death in unsanctioned training",
      "summary": "Police announced on Thursday they arrested one former member and four service members of Japan’s military in connection with the death of an army lieutenant in what officials say was an unsanctioned off-base training session that may have involved hazing. Nagano prefectural police said they arrested the five men on suspicion of assault in the case. Ryo Abe, a 35-year-old former soldier and busines",
      "url": "https://www.scmp.com/news/asia/east-asia/article/3378422/japan-police-arrest-5-men-over-soldiers-death-unsanctioned-training",
@@ -587,7 +595,15 @@
      "date": "2026-12-17T05:22:03.000Z"
     },
     {
-     "id": "japan-3",
+     "id": "japan-4",
+     "head": "Japan’s Mars-bound probe captures first snaps of red planet",
+     "summary": "The images, taken on Nov. 26, show a number of celestial bodies, including Mars, Jupiter and Uranus.",
+     "url": "https://www.japantimes.co.jp/news/2026/12/17/japan/science-health/jaxa-mars-photos/",
+     "source": "Japan Times",
+     "date": "2026-12-17T05:00:00.000Z"
+    },
+    {
+     "id": "japan-5",
      "head": "Japanese police propose fitting GPS trackers to high-risk stalkers",
      "summary": "A Japanese police panel proposed on Thursday that known high-risk stalkers be required to wear GPS tracking devices for six months – with an alert being sent to their victims and police if an offender comes within 1km (0.6 miles) of a target or somewhere they frequent. In a report released the same day, the National Police Agency panel also called for stalkers to be required to take a programme in",
      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3378409/japanese-police-propose-fitting-gps-trackers-high-risk-stalkers",
@@ -595,7 +611,7 @@
      "date": "2026-12-17T04:39:35.000Z"
     },
     {
-     "id": "japan-4",
+     "id": "japan-6",
      "head": "Tokyo could see first snowfall of the season this weekend",
      "summary": "The snow could be enough to lightly coat grass and rooftops, although significant accumulation in urban areas remains unlikely currently.",
      "url": "https://www.japantimes.co.jp/news/2026/12/17/japan/potential-tokyo-snowfall/",
@@ -603,7 +619,7 @@
      "date": "2026-12-17T03:43:00.000Z"
     },
     {
-     "id": "japan-5",
+     "id": "japan-7",
      "head": "Global funds favor Japan stocks as 2027 playbooks move beyond AI",
      "summary": "The shift underscores how global investors are rethinking Asia after a tech-led rally gave way to a selloff.",
      "url": "https://www.japantimes.co.jp/business/2026/12/17/economy/global-funds-favor-japan-stocks/",
@@ -611,7 +627,7 @@
      "date": "2026-12-17T02:05:00.000Z"
     },
     {
-     "id": "japan-6",
+     "id": "japan-8",
      "head": "High school pitcher Shoki Oda expected to remain in Japan with Yomiuri",
      "summary": "The Yokohama High School ace pitcher had announced his intention to sign with an MLB team directly out of high school in October.",
      "url": "https://www.japantimes.co.jp/sports/2026/12/17/baseball/japanese-baseball/shoki-oda-yomiuri-giants/",
@@ -619,7 +635,7 @@
      "date": "2026-12-17T01:44:00.000Z"
     },
     {
-     "id": "japan-7",
+     "id": "japan-9",
      "head": "Altria and Japan Tobacco sweeten Imperial bid to £28.5 billion",
      "summary": "The three companies are contending with a global decline in smoking and aiming to boost their prospects in alternative products.",
      "url": "https://www.japantimes.co.jp/business/2026/12/17/companies/imperial-brands-new-acquisition-offer/",
@@ -627,7 +643,7 @@
      "date": "2026-12-17T01:36:00.000Z"
     },
     {
-     "id": "japan-8",
+     "id": "japan-10",
      "head": "Japan’s internet went global in 2026. Things got weird.",
      "summary": "From viral music hits and unlikely international friendships to meme wars and a purple rabbit, Japan's online culture had quite a year.",
      "url": "https://www.japantimes.co.jp/life/2026/12/17/digital/internet-memes-2026-viral/",
@@ -635,7 +651,7 @@
      "date": "2026-12-17T01:21:00.000Z"
     },
     {
-     "id": "japan-9",
+     "id": "japan-11",
      "head": "Japan and Taiwan agree to strengthen their supply chain cooperation",
      "summary": "Other areas of future cooperation could include disaster risk reduction, according to the agreement.",
      "url": "https://www.japantimes.co.jp/business/2026/12/17/economy/japan-taiwan-supply-chain-cooperation/",
@@ -643,28 +659,12 @@
      "date": "2026-12-17T01:07:00.000Z"
     },
     {
-     "id": "japan-10",
+     "id": "japan-12",
      "head": "‘I love your country’: Meloni’s young daughter writes to leaders of South Korea, Japan",
      "summary": "K-pop diplomacy enjoyed a rare shining moment at the G20 summit in Miami, as South Korean President Lee Jae Myung lit up over a gift from Italian Prime Minister Giorgia Meloni. On Tuesday, the final day of the G20 summit in the US state of Florida, Meloni personally handed Lee a drawing and a handwritten Korean note from her 10-year-old daughter, Ginevra Giambruno, a K-pop fan. Sketched on dotted ",
      "url": "https://www.scmp.com/news/china/diplomacy/article/3378380/i-love-your-country-melonis-k-pop-loving-daughter-writes-lee-korean",
      "source": "SCMP",
      "date": "2026-12-16T18:18:36.000Z"
-    },
-    {
-     "id": "japan-11",
-     "head": "Infant’s dismembered body found at Tokyo house a day after woman gave birth",
-     "summary": "An infant’s dismembered body was found on Wednesday at a house in Tokyo shared by several people, including a Nepali woman in her 20s believed to be the child’s mother, police said. Police officers found the remains after receiving an emergency call at around 12.05pm in which someone at the residence in the Japanese capital’s Kita ward requested an ambulance in a foreign language. They are investi",
-     "url": "https://www.scmp.com/news/asia/east-asia/article/3378364/infants-dismembered-body-found-tokyo-house-day-after-woman-gave-birth",
-     "source": "SCMP",
-     "date": "2026-12-16T13:41:40.000Z"
-    },
-    {
-     "id": "japan-12",
-     "head": "Beyond the hype: The race to bring robots into everyday life in Asia",
-     "summary": "Singapore’s Punggol is testing robots for everyday work as Japan and South Korea target a wider rollout and China’s robotics industry faces a shakeout.",
-     "url": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html",
-     "source": "CNBC",
-     "date": "2026-12-17T03:40:41.000Z"
     }
    ],
    "odds": [
@@ -683,7 +683,7 @@
     {
      "title": "Bank of Japan Decision in December?",
      "url": "https://polymarket.com/event/bank-of-japan-decision-in-december-20260918",
-     "volume": 1072417,
+     "volume": 1093778,
      "end": "2026-12-18T00:00:00Z",
      "outcomes": [
       {
@@ -691,16 +691,16 @@
        "p": 0.9975
       },
       {
-       "label": "50+ bps increase",
-       "p": 0.002
+       "label": "50+ bps decrease",
+       "p": 0.0025
       },
       {
        "label": "No change",
-       "p": 0.0015
+       "p": 0.002
       },
       {
-       "label": "50+ bps decrease",
-       "p": 0.0005
+       "label": "50+ bps increase",
+       "p": 0.0015
       }
      ]
     },
@@ -799,6 +799,14 @@
     },
     {
      "id": "france-9",
+     "head": "Luis Enrique claims 14th PSG trophy: 'We have to perform at the highest level'",
+     "summary": "PSG beat South-African club Mamelodi Sundowns to retain their Intercontinental Cup title. Overwhelmed by PSG's dominant performance, the \"Brazilians\" were forced to defend against their relentless attacks. Luis Enrique ended 2026 with a fifth title, his 14th with the French capital club.",
+     "url": "https://www.france24.com/en/tv-shows/sports/20261217-luis-enrique-claims-14th-psg-trophy-we-have-to-perform-at-the-highest-level",
+     "source": "France 24",
+     "date": "2026-12-17T06:18:44.000Z"
+    },
+    {
+     "id": "france-10",
      "head": "Madrid celebrates Christmas with monumental nativity by José Luis Mayo in Retiro Park",
      "summary": "The display in Retiro Park brings together 152 figures, 10–35 cm tall, showing key scenes from Jesus's birth. Made by renowned artisan José Luis Mayo, it has been exhibited in France and honoured in Germany.",
      "url": "https://www.euronews.com/2026/12/17/madrid-celebrates-christmas-with-monumental-nativity-by-jose-luis-mayo-in-retiro-park",
@@ -806,7 +814,7 @@
      "date": "2026-12-17T04:57:20.000Z"
     },
     {
-     "id": "france-10",
+     "id": "france-11",
      "head": "PSG beat Sundowns to retain Intercontinental Cup title",
      "summary": "Paris Saint Germain have defended their Fifa Intercontinental Cup title after beating Sundowns in Doha.",
      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/psg-beat-sundowns-to-retain-intercontinental-cup-title?traffic_source=rss",
@@ -814,32 +822,24 @@
      "date": "2026-12-17T03:48:46.000Z"
     },
     {
-     "id": "france-11",
+     "id": "france-12",
      "head": "Uganda arrests former army chief on subversion charges",
      "summary": "In tonight's edition, Uganda arrests a former army chief turned opposition figure on subversion charges. Also, in DRC, rebels from the FRN group, formerly known as the M23, have advanced to within a few kilometers of the town of Uvira. And a gloomy outcome for South Africa's Mamelodi Sundowns after the squad loses 2-0 to France's PSG in the final for the FIFA Intercontinental Cup.",
      "url": "https://www.france24.com/en/uganda-arrests-former-army-chief-on-subversion-charges",
      "source": "France 24",
      "date": "2026-12-16T21:33:18.000Z"
-    },
-    {
-     "id": "france-12",
-     "head": "Exiled Russian film director Andrey Zvyagintsev granted Moldovan citizenship",
-     "summary": "The award-winning filmmaker, whose latest film 'Minotaur' will represent France at the 2027 Oscars, was designated a \"foreign agent\" by Moscow in September.",
-     "url": "https://www.euronews.com/2026/12/16/exiled-russian-film-director-andrey-zvyagintsev-granted-moldovan-citizenship",
-     "source": "Euronews",
-     "date": "2026-12-16T20:54:19.000Z"
     }
    ],
    "odds": [
     {
      "title": "Next French Presidential Election",
      "url": "https://polymarket.com/event/next-french-presidential-election",
-     "volume": 207337822,
+     "volume": 207346651,
      "end": "2027-04-19T03:59:00Z",
      "outcomes": [
       {
        "label": "Marine Le Pen",
-       "p": 0.4525
+       "p": 0.4535
       },
       {
        "label": "David Lisnard",
@@ -863,7 +863,7 @@
      "outcomes": [
       {
        "label": "December 31",
-       "p": 0.0065
+       "p": 0.007
       }
      ]
     },
@@ -898,6 +898,22 @@
    "news": [
     {
      "id": "india-1",
+     "head": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+     "summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
+     "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "date": "2026-12-17T06:22:05.000Z"
+    },
+    {
+     "id": "india-2",
+     "head": "‘A historic turning point’ in India-EU relations, says Modi as FTA is signed",
+     "summary": "Deal will cover about two billion people and a quarter of global GDP; India joins €93.5 billion Horizon Europe programme; PM Modi says India and Europe working to bring world together",
+     "url": "https://www.thehindu.com/news/national/a-historic-turning-point-in-india-eu-relations-says-modi-as-fta-is-signed/article71824303.ece",
+     "source": "The Hindu",
+     "date": "2026-12-17T06:21:07.000Z"
+    },
+    {
+     "id": "india-3",
      "head": "Indian national arrested in U.S. on charges of ‘human smuggling’",
      "summary": "The accused coordinated border crossings with co-conspirators through encrypted messages",
      "url": "https://www.thehindu.com/news/international/indian-national-arrested-in-us-on-charges-of-human-smuggling/article71825753.ece",
@@ -905,7 +921,7 @@
      "date": "2026-12-17T05:24:54.000Z"
     },
     {
-     "id": "india-2",
+     "id": "india-4",
      "head": "India has protected itself from future policy & tariff changes in both EU and U.S. deals",
      "summary": "The EU is currently in the process of framing or implementing several environmental measures that could affect trade in the future, while the U.S. still has to finalise its baseline tariffs",
      "url": "https://www.thehindu.com/business/Economy/india-has-protected-itself-from-future-policy-tariff-changes-in-both-eu-and-us-deals/article71823497.ece",
@@ -913,7 +929,7 @@
      "date": "2026-12-17T04:09:01.000Z"
     },
     {
-     "id": "india-3",
+     "id": "india-5",
      "head": "India and EU sign trade deal covering 2 billion people",
      "summary": "India and the European Union have signed a landmark free trade agreement covering a market of two billion people.",
      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/india-and-eu-sign-trade-deal-covering-2-billion-people?traffic_source=rss",
@@ -921,7 +937,7 @@
      "date": "2026-12-17T03:35:09.000Z"
     },
     {
-     "id": "india-4",
+     "id": "india-6",
      "head": "India condemns ‘accidental’ Israeli strike on UN post in Syria; three Nepalese personnel killed",
      "summary": "Respecting the sanctity and inviolability of UN promises and personnel is fundamental for international peace and security, the MEA's statement said without mentioning Israel",
      "url": "https://www.thehindu.com/news/national/india-condemns-accidental-israeli-strike-on-un-post-in-syria-three-nepalese-personnel-killed/article71825420.ece",
@@ -929,7 +945,7 @@
      "date": "2026-12-17T02:27:17.000Z"
     },
     {
-     "id": "india-5",
+     "id": "india-7",
      "head": "Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready",
      "summary": "India is one of the world's most attractive aviation growth markets, yet one of the most challenging in which to generate sustainable profitability.",
      "url": "https://www.cnbc.com/2026/12/17/trump-boeing-airbus-india-aviation-.html",
@@ -937,15 +953,7 @@
      "date": "2026-12-17T01:14:18.000Z"
     },
     {
-     "id": "india-6",
-     "head": "‘A historic turning point’ in India-EU relations, says Modi as FTA is signed",
-     "summary": "Deal will cover about two billion people and a quarter of global GDP; India joins €93.5 billion Horizon Europe programme; PM Modi says India and Europe working to bring world together",
-     "url": "https://www.thehindu.com/news/national/a-historic-turning-point-in-india-eu-relations-says-modi-as-fta-is-signed/article71824303.ece",
-     "source": "The Hindu",
-     "date": "2026-12-17T01:09:28.000Z"
-    },
-    {
-     "id": "india-7",
+     "id": "india-8",
      "head": "Canada spy chief says threats rising from Russia, Iran and China; does not list India",
      "summary": "Dan Rogers, director of the Canadian Security Intelligence Service, in an ‌annual speech said while Canada has been less directly affected by hybrid ‌attacks ⁠Russia has conducted in Europe",
      "url": "https://www.thehindu.com/news/international/canada-spy-chief-says-threats-rising-from-russia-iran-and-china-does-not-list-india/article71824684.ece",
@@ -953,7 +961,7 @@
      "date": "2026-12-16T23:37:44.000Z"
     },
     {
-     "id": "india-8",
+     "id": "india-9",
      "head": "PM Modi four-nation tour HIGHLIGHTS: ‘A historic turning point’ in India-EU relations, says PM as FTA is signed",
      "summary": "The India-EU FTA, which was described by European Commission President Ursula von der Leyen as the “mother of all deals”, will bring together about two billion people and a quarter of global GDP",
      "url": "https://www.thehindu.com/news/national/pm-modi-four-nation-tour-narendra-modi-in-brussels-after-concluding-us-visit-live-updates-december-16-2026/article71820733.ece",
@@ -961,7 +969,7 @@
      "date": "2026-12-16T22:39:31.000Z"
     },
     {
-     "id": "india-9",
+     "id": "india-10",
      "head": "EU, India sign 'mother of all trade deals'",
      "summary": "The EU and India have signed what they've dubbed 'the mother of all trade deals.' The pact has been two decades in the making, but took on new urgency as both sides try to reduce their dependence on the US and China. The trade deal opens new opportunities for electrical equipment, autos, textiles, and the agrifood industry. Also in the show - the UK unveils a new funding overhaul for public broadc",
      "url": "https://www.france24.com/en/eu-india-sign-mother-of-all-trade-deals",
@@ -969,7 +977,7 @@
      "date": "2026-12-16T21:56:57.000Z"
     },
     {
-     "id": "india-10",
+     "id": "india-11",
      "head": "European Union and India sign 'landmark' trade deal",
      "summary": "The agreement signed between India and the EU will regulate free trade among approximately 2 billion people, accounting for about 25% of the global GDP.",
      "url": "https://www.dw.com/en/european-union-and-india-sign-landmark-trade-deal/live-80235556?maca=en-rss-en-all-1573-rdf",
@@ -977,20 +985,12 @@
      "date": "2026-12-16T16:12:00.000Z"
     },
     {
-     "id": "india-11",
+     "id": "india-12",
      "head": "India agrees to spend $500 billion to buy American products: Trump",
      "summary": "India and the U.S. issued a joint statement on December 14, announcing “substantial conclusion” of the negotiations",
      "url": "https://www.thehindu.com/news/international/india-agrees-to-spend-500-billion-to-buy-american-products-says-trump/article71820808.ece",
      "source": "The Hindu",
      "date": "2026-12-16T15:44:52.000Z"
-    },
-    {
-     "id": "india-12",
-     "head": "Several labour-surplus Indian sectors to see immediate duty-free access under EU FTA",
-     "summary": "The India-EU FTA will see the immediate removal of duties on 90.7% of the value of what India exports to the EU and 30% of what the EU exports to India",
-     "url": "https://www.thehindu.com/business/Economy/several-labour-surplus-indian-sectors-to-see-immediate-duty-free-access-under-eu-fta/article71823355.ece",
-     "source": "The Hindu",
-     "date": "2026-12-16T15:34:29.000Z"
     }
    ],
    "odds": [
@@ -1014,7 +1014,7 @@
      "outcomes": [
       {
        "label": "Modi out by December 31, 2026?",
-       "p": 0.004
+       "p": 0.0045
       }
      ]
     },
@@ -1117,19 +1117,19 @@
     },
     {
      "id": "uk-11",
-     "head": "Chris Mason: Burnham and Johnson in row over UK's position on Ukraine",
-     "summary": "A two-word phrase is at the heart of the back and forth between the UK's current and former prime minister, writes BBC political editor Chris Mason.",
-     "url": "https://www.bbc.co.uk/news/articles/cky86z8jyp3zo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Politics",
-     "date": "2026-12-15T05:50:23.000Z"
-    },
-    {
-     "id": "uk-12",
      "head": "Far-right Tommy Robinson avoids jail for harassing journalists",
      "summary": "British anti-Islam activist Tommy Robinson has avoided jail after being found guilty of harassing two journalists.",
      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/far-right-tommy-robinson-avoids-jail-for-harassing-journalists?traffic_source=rss",
      "source": "Al Jazeera",
      "date": "2026-12-17T02:20:35.000Z"
+    },
+    {
+     "id": "uk-12",
+     "head": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+     "summary": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
+     "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+     "source": "CNBC",
+     "date": "2026-12-17T00:01:01.000Z"
     }
    ],
    "odds": [
@@ -1244,7 +1244,7 @@
       },
       {
        "label": "5.50-5.99%",
-       "p": 0.0875
+       "p": 0.09
       },
       {
        "label": "4.50-4.99%",
@@ -1391,7 +1391,7 @@
      "outcomes": [
       {
        "label": "Uba Sani",
-       "p": 0.83
+       "p": 0.825
       },
       {
        "label": "Mohammed Ashiru Isa",
@@ -1403,7 +1403,7 @@
       },
       {
        "label": "Danjuma Laah",
-       "p": 0.025
+       "p": 0.0245
       }
      ]
     },
@@ -1462,6 +1462,14 @@
    "news": [
     {
      "id": "germany-1",
+     "head": "Will it snow on Christmas Day in Europe? German and Austrian cities forecast to see snowfall",
+     "summary": "Weather forecasts point to a snowy Christmas in parts of Europe, despite decades of rising winter temperatures.",
+     "url": "https://www.euronews.com/2026/12/17/will-it-snow-on-christmas-day-in-europe-german-and-austrian-cities-forecast-to-see-snowfal",
+     "source": "Euronews",
+     "date": "2026-12-17T06:02:57.000Z"
+    },
+    {
+     "id": "germany-2",
      "head": "EVs are booming in Europe, but German carmakers are falling behind",
      "summary": "Germany's car industry risks being left behind in the shift to electric mobility, despite record EV registrations. The challenge is to secure a place in the automotive value chain — but where?",
      "url": "https://www.dw.com/en/evs-are-booming-in-europe-but-german-carmakers-are-falling-behind/a-80221229?maca=en-rss-en-all-1573-rdf",
@@ -1469,7 +1477,7 @@
      "date": "2026-12-16T09:39:00.000Z"
     },
     {
-     "id": "germany-2",
+     "id": "germany-3",
      "head": "Thyssenkrupp imports Amazon tin to Germany amid mining pollution probe",
      "summary": "Indigenous communities in Brazil's Amazon fear their lands are being polluted by a nearby tin mine. DW found Thyssenkrupp continued importing tin from its operator even as authorities investigated suspected pollution.",
      "url": "https://www.dw.com/en/thyssenkrupp-imports-amazon-tin-to-germany-amid-mining-pollution-probe/a-80231242?maca=en-rss-en-all-1573-rdf",
@@ -1477,7 +1485,15 @@
      "date": "2026-12-16T08:44:00.000Z"
     },
     {
-     "id": "germany-3",
+     "id": "germany-4",
+     "head": "AfD control of eastern state tests postwar consensus in Germany",
+     "summary": "Questions of identity, migration and democratic values have turned into major talking points as the rise of the Alternative for Germany party marks a sharp turn from the postwar consensus.",
+     "url": "https://www.dw.com/en/afd-control-of-eastern-state-tests-postwar-consensus-in-germany/a-80229498?maca=en-rss-en-all-1573-rdf",
+     "source": "DW",
+     "date": "2026-12-15T22:06:00.000Z"
+    },
+    {
+     "id": "germany-5",
      "head": "How Germany wants to attract more people to voluntary service",
      "summary": "Each year, tens of thousands of young people in Germany participate in voluntary service programs. The number could be higher if conditions were better, but the government's reform plans have met met with skepticism.",
      "url": "https://www.dw.com/en/how-germany-wants-to-attract-more-people-to-voluntary-service/a-80220322?maca=en-rss-en-all-1573-rdf",
@@ -1485,7 +1501,7 @@
      "date": "2026-12-15T19:15:00.000Z"
     },
     {
-     "id": "germany-4",
+     "id": "germany-6",
      "head": "Police partially clear Berlin anarchist squat, Rigaer Strasse 94",
      "summary": "The partial clearance comes after a legal battle that lasted years. Authorities deem the Rigaer Strasse 94 squat as a hub for the city's extreme-left anarchist scene. More than 50 people were detained in the operation.",
      "url": "https://www.dw.com/en/police-partially-clear-berlin-anarchist-squat-rigaer-strasse-94/a-80229621?maca=en-rss-en-all-1573-rdf",
@@ -1493,7 +1509,7 @@
      "date": "2026-12-15T17:59:00.000Z"
     },
     {
-     "id": "germany-5",
+     "id": "germany-7",
      "head": "Madrid celebrates Christmas with monumental nativity by José Luis Mayo in Retiro Park",
      "summary": "The display in Retiro Park brings together 152 figures, 10–35 cm tall, showing key scenes from Jesus's birth. Made by renowned artisan José Luis Mayo, it has been exhibited in France and honoured in Germany.",
      "url": "https://www.euronews.com/2026/12/17/madrid-celebrates-christmas-with-monumental-nativity-by-jose-luis-mayo-in-retiro-park",
@@ -1501,7 +1517,7 @@
      "date": "2026-12-17T04:57:20.000Z"
     },
     {
-     "id": "germany-6",
+     "id": "germany-8",
      "head": "Shamonda: A cattle virus has infected humans for the first time",
      "summary": "A virus that circulates in European cattle has infected humans for the first time, killing one person in France in October. Antibodies have since been found in five blood donors in Germany.",
      "url": "https://www.dw.com/en/shamonda-a-cattle-virus-has-infected-humans-for-the-first-time/a-80237807?maca=en-rss-en-all-1573-rdf",
@@ -1509,7 +1525,7 @@
      "date": "2026-12-16T17:42:00.000Z"
     },
     {
-     "id": "germany-7",
+     "id": "germany-9",
      "head": "Saxony-Anhalt initiates withdrawal from interstate broadcasting treaties",
      "summary": "The state parliament of Saxony-Anhalt, with the backing of the AfD and BSW, has moved to terminate the interstate broadcasting treaties, potentially reshaping Germany’s media landscape and calling the future of the licence fee into question.",
      "url": "https://www.euronews.com/2026/12/16/saxony-anhalt-parliament-backs-afd-move-to-quit-public-broadcasting-treaties",
@@ -1517,7 +1533,7 @@
      "date": "2026-12-16T16:16:40.000Z"
     },
     {
-     "id": "germany-8",
+     "id": "germany-10",
      "head": "EU sanctions bar Russia's flag and anthem at sports events",
      "summary": "EU sanctions appear to rule out Russia's participation in the Men’s Ice Hockey Championship in Germany. There are fears of their impact on Munich's Olympic bid.",
      "url": "https://www.dw.com/en/eu-sanctions-bar-russia-s-flag-and-anthem-at-sports-events/a-80220089?maca=en-rss-en-all-1573-rdf",
@@ -1525,7 +1541,7 @@
      "date": "2026-12-15T10:52:00.000Z"
     },
     {
-     "id": "germany-9",
+     "id": "germany-11",
      "head": "Saxony-Anhalt's AfD government moves to defund public broadcaster",
      "summary": "Just days after assuming control, the far-right Alternative for Germany government in Saxony-Anhalt has begun its long-cherished plan to cancel the state's contract with the regional public broadcaster.",
      "url": "https://www.dw.com/en/saxony-anhalt-s-afd-government-moves-to-defund-public-broadcaster/a-80227523?maca=en-rss-en-all-1573-rdf",
@@ -1550,7 +1566,7 @@
       },
       {
        "label": "March 31, 2027",
-       "p": 0.065
+       "p": 0.0645
       },
       {
        "label": "December 31, 2026",
@@ -1566,11 +1582,11 @@
      "outcomes": [
       {
        "label": "Elif Eralp",
-       "p": 0.924
+       "p": 0.9205
       },
       {
        "label": "Stefan Evers",
-       "p": 0.053
+       "p": 0.059
       },
       {
        "label": "Steffen Krach",
@@ -1614,25 +1630,25 @@
  },
  "feedsOk": [
   "aljazeera",
-  "france24",
+  "dw",
   "npr",
   "cnbc",
+  "france24",
   "economist",
   "nikkei",
   "moscowtimes",
-  "mercopress",
   "meduza",
   "euronews",
+  "japantimes",
   "toi",
   "hindu",
   "africanews",
-  "marketwatch",
   "bbc-world",
   "bbc-biz",
   "bbc-uk-pol",
+  "mercopress",
   "scmp",
-  "japantimes",
-  "premiumtimes",
-  "dw"
+  "marketwatch",
+  "premiumtimes"
  ]
 }

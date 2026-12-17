@@ -1,0 +1,191 @@
+{
+ "date": "2026-12-16",
+ "rater": "Claude AI audit; human verification of a sample pending",
+ "brief": [
+  {
+   "id": "0",
+   "where": "Overview",
+   "text": "The S&P 500 rose 1.17% to 6974.08, while the DAX fell 1.27% to 24823.37.",
+   "verdict": "ok",
+   "note": "",
+   "rater": "Claude (AI audit against full source text)"
+  },
+  {
+   "id": "1",
+   "where": "Overview",
+   "text": "Japan's trade deficit widened, with imports up 27.5% and exports up 11.5%.",
+   "verdict": "ok",
+   "note": "",
+   "rater": "Claude (AI audit against full source text)"
+  },
+  {
+   "id": "2",
+   "where": "Overview",
+   "text": "China's President Xi Jinping hinted at easing chip exports during recent talks with President Trump, sparking cautious optimism.",
+   "verdict": "bad",
+   "note": "Trump (not Xi) hinted at easing chip exports: role swap",
+   "rater": "Claude (AI audit against full source text)"
+  },
+  {
+   "id": "3",
+   "where": "Overview",
+   "text": "India and the EU signed a landmark free trade agreement projected to cover two billion people and a quarter of global GDP.",
+   "verdict": "ok",
+   "note": "",
+   "rater": "Claude (AI audit against full source text)"
+  },
+  {
+   "id": "4",
+   "where": "Overview",
+   "text": "Nigeria experienced a nationwide blackout following the collapse of its national grid.",
+   "verdict": "ok",
+   "note": "",
+   "rater": "Claude (AI audit against full source text)"
+  },
+  {
+   "id": "5",
+   "where": "china",
+   "text": "Chinese President Xi Jinping departed from Miami after discussing protectionism and tariffs at the G20 summit.",
+   "verdict": "ok",
+   "note": "",
+   "rater": "Claude (AI audit against full source text)"
+  },
+  {
+   "id": "6",
+   "where": "china",
+   "text": "A House committee in the US Congress emphasizes its ongoing tough stance on China during a hearing.",
+   "verdict": "ok",
+   "note": "",
+   "rater": "Claude (AI audit against full source text)"
+  },
+  {
+   "id": "7",
+   "where": "usa",
+   "text": "The US Supreme Court will review a case involving defamation claims against President Trump.",
+   "verdict": "ok",
+   "note": "",
+   "rater": "Claude (AI audit against full source text)"
+  },
+  {
+   "id": "8",
+   "where": "usa",
+   "text": "The Pentagon has not denied reports of a troop buildup at Guantanamo Bay.",
+   "verdict": "ok",
+   "note": "",
+   "rater": "Claude (AI audit against full source text)"
+  },
+  {
+   "id": "9",
+   "where": "russia",
+   "text": "Former CIA officer suggests that NATO actions have encouraged Russia's tactics, highlighting a need for effective consequences against Russia.",
+   "verdict": "ok",
+   "note": "",
+   "rater": "Claude (AI audit against full source text)"
+  },
+  {
+   "id": "10",
+   "where": "russia",
+   "text": "Putin's timeline for seizing Donbas has slipped to mid-2027, amid claims he is not interested in peace.",
+   "verdict": "ok",
+   "note": "",
+   "rater": "Claude (AI audit against full source text)"
+  },
+  {
+   "id": "11",
+   "where": "japan",
+   "text": "Japan's Prime Minister Takaichi briefed President Trump on Japan’s defense spending compliance.",
+   "verdict": "ok",
+   "note": "",
+   "rater": "Claude (AI audit against full source text)"
+  },
+  {
+   "id": "12",
+   "where": "japan",
+   "text": "Japan's enrollment in schools has dropped to record lows for 37 consecutive years.",
+   "verdict": "ok",
+   "note": "faithful but irrelevant to reader profile (school enrollment)",
+   "rater": "Claude (AI audit against full source text)"
+  },
+  {
+   "id": "13",
+   "where": "france",
+   "text": "A French court is poised to rule on Marine Le Pen’s embezzlement appeal as the presidential election nears.",
+   "verdict": "ok",
+   "note": "",
+   "rater": "Claude (AI audit against full source text)"
+  },
+  {
+   "id": "14",
+   "where": "india",
+   "text": "India signed a free trade agreement with the EU, removing duties on 90.7% of Indian exports to the EU.",
+   "verdict": "ok",
+   "note": "",
+   "rater": "Claude (AI audit against full source text)"
+  },
+  {
+   "id": "15",
+   "where": "india",
+   "text": "India has ensured protection against future policy changes in its deals with the EU and the US.",
+   "verdict": "ok",
+   "note": "",
+   "rater": "Claude (AI audit against full source text)"
+  },
+  {
+   "id": "16",
+   "where": "uk",
+   "text": "UK Prime Minister Burnham is set to unveil a 10-year AI strategy amid rising cost concerns.",
+   "verdict": "ok",
+   "note": "",
+   "rater": "Claude (AI audit against full source text)"
+  },
+  {
+   "id": "17",
+   "where": "brazil",
+   "text": "Brazil and India celebrated an increase in bilateral trade, reaching US$ 15.2 billion in 2025, a 25.4% increase.",
+   "verdict": "ok",
+   "note": "",
+   "rater": "Claude (AI audit against full source text)"
+  },
+  {
+   "id": "18",
+   "where": "brazil",
+   "text": "Brazil refused to sign the G20 Doral Declaration due to climate considerations.",
+   "verdict": "ok",
+   "note": "",
+   "rater": "Claude (AI audit against full source text)"
+  },
+  {
+   "id": "19",
+   "where": "nigeria",
+   "text": "Nigeria's national grid collapse led to a nationwide blackout following issues with its transmission lines.",
+   "verdict": "ok",
+   "note": "",
+   "rater": "Claude (AI audit against full source text)"
+  },
+  {
+   "id": "20",
+   "where": "nigeria",
+   "text": "Dangote Refinery operated at 107% capacity as the country's petrol receipts saw a 14% rise in November.",
+   "verdict": "ok",
+   "note": "",
+   "rater": "Claude (AI audit against full source text)"
+  },
+  {
+   "id": "21",
+   "where": "germany",
+   "text": "Thyssenkrupp continues to import tin from Brazil amid a mining pollution probe.",
+   "verdict": "ok",
+   "note": "",
+   "rater": "Claude (AI audit against full source text)"
+  },
+  {
+   "id": "22",
+   "where": "germany",
+   "text": "Germany's car industry may lag in the electric vehicle market despite record EV registrations.",
+   "verdict": "ok",
+   "note": "",
+   "rater": "Claude (AI audit against full source text)"
+  }
+ ],
+ "ranking": []
+}

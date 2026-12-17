@@ -3,94 +3,89 @@
  "prevDate": "2026-12-16",
  "provider": "openai",
  "model": "gpt-4o-mini",
- "generatedAt": "2026-12-17T06:20:31.433Z",
+ "generatedAt": "2026-12-17T06:44:28.954Z",
  "usage": {
-  "input_tokens": 11959,
-  "output_tokens": 792,
-  "costUSD": 0.0023,
-  "seconds": 12.8
+  "input_tokens": 12048,
+  "output_tokens": 628,
+  "costUSD": 0.0022,
+  "seconds": 9.3
  },
  "checks": {
-  "bullets": 23,
-  "dropped": 2,
-  "countryMismatch": 1,
+  "bullets": 18,
+  "dropped": 0,
+  "countryMismatch": 0,
   "statusMismatch": 0,
   "missingCountries": 0,
   "uncited": 0,
-  "badCites": 1,
+  "badCites": 0,
   "unsupportedNums": 0,
-  "singleSource": 13,
-  "distinctSources": 11,
+  "singleSource": 12,
+  "distinctSources": 10,
   "newsOutlets": 16
  },
- "headline": "Political and economic updates for December 17, 2026",
+ "headline": "Major trade deal signed between India and EU",
  "overview": [
   {
-   "text": "S&P 500 rose 1.17% [M:^GSPC] while the FTSE 100 fell 1.02% [M:^FTSE] and the DAX declined 1.27% [M:^GDAXI]."
+   "text": "S&P 500 rose 1.17% [M:^GSPC] while the DAX fell 1.27% [M:^GDAXI]."
   },
   {
-   "text": "Trump vetoed the Epstein files bill before the deadline, which would have released more information related to Epstein's case [usa-1][usa-3]."
+   "text": "India and the EU signed a landmark trade deal, described as the 'mother of all deals,' covering about two billion people [india-1]."
   },
   {
-   "text": "China's Liaoning aircraft carrier has set a record for its longest deployment at sea since mid-October, focusing on personnel endurance [china-7]."
+   "text": "The US Senate passed a bill banning Chinese automakers in the U.S. through at least 2042 [usa-9]."
   },
   {
-   "text": "India and the EU signed a significant trade agreement, termed by Modi as a 'historic turning point' for relations, covering approximately two billion people [india-3][india-6]."
+   "text": "Japan's ruling coalition approved changes to key security documents to bolster deterrence amid a deteriorating regional security environment [japan-2]."
   },
   {
-   "text": "Japan is implementing changes to its key security documents amid escalating regional tensions [japan-1]."
+   "text": "The VIX (fear gauge) dropped 6.42%, indicating a decrease in market volatility [M:^VIX]."
   }
  ],
  "countries": {
   "china": [
    {
-    "text": "China's Liaoning sets a record for the longest aircraft carrier deployment at sea since mid-October [china-7]."
+    "text": "A US congressional report flags forced labour issues linked to Chinese imports, calling for restrictions [china-3]."
    }
   ],
   "usa": [
    {
-    "text": "Trump vetoed the Epstein files bill shortly before the deadline, which aimed to make more files regarding Epstein available [usa-1][usa-3]."
+    "text": "India and the EU signed a landmark trade deal, reshaping ties amid Trump's global tariff wars [usa-1]."
    },
    {
-    "text": "Nvidia's CEO Huang acknowledged he had more relationships with foreign nationals than previously disclosed during a congressional hearing [usa-2]."
-   },
-   {
-    "text": "The Senate passed a bill banning Chinese automakers in the U.S. through at least 2042, restricting certain technologies [usa-8]."
+    "text": "The Senate passed a bill that bans Chinese automakers in the U.S. through at least 2042 [usa-9]."
    }
   ],
   "russia": [
    {
-    "text": "New files reveal Tony Blair's efforts to build a relationship with Putin from 1999 [russia-1]."
-   },
-   {
-    "text": "Vulnerable girls in Ukraine have reportedly been groomed by Russia to poison soldiers [russia-2]."
+    "text": "Vulnerable girls in Ukraine are reportedly being groomed by Russia to poison soldiers, with around 60 victims identified [russia-2]."
    }
   ],
   "japan": [
    {
-    "text": "Japan's ruling coalition approved changes to three key security documents to strengthen deterrence in response to regional threats [japan-1]."
+    "text": "The ruling coalition in Japan approved changes to three key security documents to enhance deterrence capabilities [japan-2]."
    },
    {
-    "text": "Japan police arrested five military members over the death of a soldier during unsanctioned training [japan-2]."
+    "text": "Japan and Taiwan agreed to strengthen their supply chain cooperation, highlighting efforts to enhance regional collaboration [japan-11]."
    }
   ],
   "france": [
    {
-    "text": "France’s top court rejected Marine Le Pen's challenge in a graft case, impacting her campaign ahead of the presidential election [france-1][france-2]."
-   },
-   {
-    "text": "PSG won the Intercontinental Cup title against Sundowns, defending their championship [france-10]."
+    "text": "France's top court rejected Marine Le Pen's challenge in a graft case, impacting her presidential campaign [france-1]."
    }
   ],
   "india": [
    {
-    "text": "India and the EU have signed a landmark free trade agreement, covering a market of two billion people [india-3][india-6]."
+    "text": "India and the EU have finalized a trade deal that will include cooperation in various sectors, impacting two billion people [india-5]."
    },
    {
-    "text": "An Indian national has been arrested in the U.S. on human smuggling charges [india-1]."
+    "text": "India condemned an 'accidental' Israeli strike on a UN post in Syria that resulted in three Nepalese fatalities [india-6]."
    }
   ],
-  "uk": [],
+  "uk": [
+   {
+    "text": "UK markets expect interest rate hikes from the Bank of England and the ECB, responding to economic conditions [uk-12]."
+   }
+  ],
   "brazil": [
    {
     "text": "Nothing material in today's sources."
@@ -98,87 +93,61 @@
   ],
   "nigeria": [
    {
-    "text": "Nigeria's authorities have detained or charged at least 18 journalists under its amended Cybercrimes Act since February 2024 [nigeria-1]."
-   },
-   {
-    "text": "Enugu Air has resumed its flights to London after receiving UK regulatory approval [nigeria-9]."
+    "text": "Nigeria's government is facing ongoing tensions around its cybercrime law, which has led to the detention of journalists [nigeria-1]."
    }
   ],
   "germany": [
    {
-    "text": "Nothing material in today's sources."
+    "text": "Germany forecasts potential snowfall for Christmas Day, indicating weather patterns this holiday season [germany-1]."
    }
   ]
  },
  "gaps": [
-  "No updates on Brazil or Germany in today's sources."
+  "What specific details the US congressional report provided regarding the forced-labour crackdown in China."
  ],
+ "droppedBullets": [],
  "sources": {
   "M:^GSPC": {
    "text": "S&P 500: 6974.08 (+1.17% 1-day), +0.00% vs prev snapshot",
-   "source": "Yahoo Finance"
-  },
-  "M:^FTSE": {
-   "text": "FTSE 100: 10496.61 (-1.02% 1-day), +0.00% vs prev snapshot",
    "source": "Yahoo Finance"
   },
   "M:^GDAXI": {
    "text": "DAX: 24823.37 (-1.27% 1-day), +0.00% vs prev snapshot",
    "source": "Yahoo Finance"
   },
-  "usa-1": {
-   "text": "Trump vetoes Epstein files bill minutes before deadline",
-   "full": "Trump vetoes Epstein files bill minutes before deadline The Epstein Files Transparency Act II was set to automatically passed into law early Thursday before President Donald Trump vetoed the bill that was overwhelmingly approved by Congress. The bill calls for the release of more files on the late convicted sex offender Jeffrey Epstein.",
-   "url": "https://www.france24.com/en/americas/20261217-trump-vetoes-epstein-files-bill-minutes-before-deadline",
-   "source": "France 24"
+  "india-1": {
+   "text": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+   "full": "India and EU sign 'mother of all deals' as Trump reshapes global trade India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
+   "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business"
   },
-  "usa-3": {
-   "text": "Trump vetoes Epstein Bill minutes before midnight deadline",
-   "full": "Trump vetoes Epstein Bill minutes before midnight deadline The bill would have allowed victims of Epstein the right to obtain full records about themselves, including FBI reports.",
-   "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill?traffic_source=rss",
-   "source": "Al Jazeera"
-  },
-  "china-7": {
-   "text": "Liaoning sets record for China’s longest aircraft carrier deployment",
-   "full": "Liaoning sets record for China’s longest aircraft carrier deployment The Liaoning has set a record for the longest deployment by a Chinese aircraft carrier, spending at least two months at sea since mid-October. Military analysts said the deployment was mainly designed to test the psychological limits of the personnel on board, a lesson drawn from the USS Abraham Lincoln’s 265 consecutive days at sea during the Iran war. That lengthy deployment underscored the psyc",
-   "url": "https://www.scmp.com/news/china/military/article/3378348/liaoning-sets-record-chinas-longest-aircraft-carrier-deployment",
-   "source": "SCMP"
-  },
-  "india-3": {
-   "text": "India and EU sign trade deal covering 2 billion people",
-   "full": "India and EU sign trade deal covering 2 billion people India and the European Union have signed a landmark free trade agreement covering a market of two billion people.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/india-and-eu-sign-trade-deal-covering-2-billion-people?traffic_source=rss",
-   "source": "Al Jazeera"
-  },
-  "india-6": {
-   "text": "‘A historic turning point’ in India-EU relations, says Modi as FTA is signed",
-   "full": "‘A historic turning point’ in India-EU relations, says Modi as FTA is signed Deal will cover about two billion people and a quarter of global GDP; India joins €93.5 billion Horizon Europe programme; PM Modi says India and Europe working to bring world together",
-   "url": "https://www.thehindu.com/news/national/a-historic-turning-point-in-india-eu-relations-says-modi-as-fta-is-signed/article71824303.ece",
-   "source": "The Hindu"
-  },
-  "japan-1": {
-   "text": "Ruling coalition approves changes to Japan’s three key security documents",
-   "full": "Ruling coalition approves changes to Japan’s three key security documents The overhaul comes a year ahead of schedule as Tokyo seeks to bolster deterrence in a deteriorating regional security environment.",
-   "url": "https://www.japantimes.co.jp/news/2026/12/17/japan/politics/security-documents-preview/",
-   "source": "Japan Times"
-  },
-  "usa-2": {
-   "text": "Huang told Congress of more relationships with foreigners than previously disclosed",
-   "full": "Huang told Congress of more relationships with foreigners than previously disclosed Nvidia chief executive Jensen Huang acknowledged during a classified US congressional hearing having had relations with more foreign nationals than he had previously admitted, the BBC reported, after a source confirmed information first published by The New York Times.",
-   "url": "https://en.mercopress.com/2026/12/17/huang-told-congress-of-more-relationships-with-foreigners-than-previously-disclosed?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "source": "MercoPress"
-  },
-  "usa-8": {
+  "usa-9": {
    "text": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
    "full": "Senate passes bill banning Chinese automakers in U.S. through at least 2042 The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.",
    "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
    "source": "CNBC"
   },
-  "russia-1": {
-   "text": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
-   "full": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
-   "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News"
+  "japan-2": {
+   "text": "Ruling coalition approves changes to Japan’s three key security documents",
+   "full": "Ruling coalition approves changes to Japan’s three key security documents The overhaul comes a year ahead of schedule as Tokyo seeks to bolster deterrence in a deteriorating regional security environment.",
+   "url": "https://www.japantimes.co.jp/news/2026/12/17/japan/politics/security-documents-preview/",
+   "source": "Japan Times"
+  },
+  "M:^VIX": {
+   "text": "VIX (fear gauge): 23.77 (-6.42% 1-day), +0.98% vs prev snapshot",
+   "source": "Yahoo Finance"
+  },
+  "china-3": {
+   "text": "US congressional report flags Labubu in push for broader China forced-labour crackdown",
+   "full": "US congressional report flags Labubu in push for broader China forced-labour crackdown A US congressional report released on Thursday renews familiar criticisms of Beijing’s human rights record while warning that forced labour may be linked to viral consumer goods such as Labubu dolls. It also calls for sweeping restrictions on Chinese imports and businesses. The 25th annual report of the Congressional-Executive Commission on China documents what the commission describes as deepenin",
+   "url": "https://www.scmp.com/news/us/article/3378387/us-congressional-report-flags-labubu-push-broader-china-forced-labour-crackdown",
+   "source": "SCMP"
+  },
+  "usa-1": {
+   "text": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+   "full": "India and EU sign 'mother of all deals' as Trump reshapes global trade India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
+   "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business"
   },
   "russia-2": {
    "text": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
@@ -186,11 +155,11 @@
    "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News"
   },
-  "japan-2": {
-   "text": "Japan police arrest 5 men over soldier’s death in unsanctioned training",
-   "full": "Japan police arrest 5 men over soldier’s death in unsanctioned training Police announced on Thursday they arrested one former member and four service members of Japan’s military in connection with the death of an army lieutenant in what officials say was an unsanctioned off-base training session that may have involved hazing. Nagano prefectural police said they arrested the five men on suspicion of assault in the case. Ryo Abe, a 35-year-old former soldier and busines",
-   "url": "https://www.scmp.com/news/asia/east-asia/article/3378422/japan-police-arrest-5-men-over-soldiers-death-unsanctioned-training",
-   "source": "SCMP"
+  "japan-11": {
+   "text": "Japan and Taiwan agree to strengthen their supply chain cooperation",
+   "full": "Japan and Taiwan agree to strengthen their supply chain cooperation Other areas of future cooperation could include disaster risk reduction, according to the agreement.",
+   "url": "https://www.japantimes.co.jp/business/2026/12/17/economy/japan-taiwan-supply-chain-cooperation/",
+   "source": "Japan Times"
   },
   "france-1": {
    "text": "France’s top court rejects Marine Le Pen’s graft case challenge",
@@ -198,23 +167,23 @@
    "url": "https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge?traffic_source=rss",
    "source": "Al Jazeera"
   },
-  "france-2": {
-   "text": "France's top court rejects Marine Le Pen appeal in embezzlement case",
-   "full": "France's top court rejects Marine Le Pen appeal in embezzlement case The decision is a setback for the far-right presidential front-runner ahead of next year's election. Le Pen wants her conviction last year over a fake jobs scam in the European Parliament overturned.",
-   "url": "https://www.dw.com/en/france-s-top-court-rejects-marine-le-pen-appeal-in-embezzlement-case/a-80246171?maca=en-rss-en-all-1573-rdf",
-   "source": "DW"
-  },
-  "france-10": {
-   "text": "PSG beat Sundowns to retain Intercontinental Cup title",
-   "full": "PSG beat Sundowns to retain Intercontinental Cup title Paris Saint Germain have defended their Fifa Intercontinental Cup title after beating Sundowns in Doha.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/psg-beat-sundowns-to-retain-intercontinental-cup-title?traffic_source=rss",
+  "india-5": {
+   "text": "India and EU sign trade deal covering 2 billion people",
+   "full": "India and EU sign trade deal covering 2 billion people India and the European Union have signed a landmark free trade agreement covering a market of two billion people.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/india-and-eu-sign-trade-deal-covering-2-billion-people?traffic_source=rss",
    "source": "Al Jazeera"
   },
-  "india-1": {
-   "text": "Indian national arrested in U.S. on charges of ‘human smuggling’",
-   "full": "Indian national arrested in U.S. on charges of ‘human smuggling’ The accused coordinated border crossings with co-conspirators through encrypted messages",
-   "url": "https://www.thehindu.com/news/international/indian-national-arrested-in-us-on-charges-of-human-smuggling/article71825753.ece",
+  "india-6": {
+   "text": "India condemns ‘accidental’ Israeli strike on UN post in Syria; three Nepalese personnel killed",
+   "full": "India condemns ‘accidental’ Israeli strike on UN post in Syria; three Nepalese personnel killed Respecting the sanctity and inviolability of UN promises and personnel is fundamental for international peace and security, the MEA's statement said without mentioning Israel",
+   "url": "https://www.thehindu.com/news/national/india-condemns-accidental-israeli-strike-on-un-post-in-syria-three-nepalese-personnel-killed/article71825420.ece",
    "source": "The Hindu"
+  },
+  "uk-12": {
+   "text": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+   "full": "Europe’s major central banks poised to follow the Fed with year-end rate hikes Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
+   "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+   "source": "CNBC"
   },
   "nigeria-1": {
    "text": "How Nigeria’s cybercrime law keeps journalists in and out of jail",
@@ -222,11 +191,11 @@
    "url": "https://www.premiumtimesng.com/news/headlines/933048-how-nigerias-cybercrime-law-keeps-journalists-in-and-out-of-jail.html",
    "source": "Premium Times"
   },
-  "nigeria-9": {
-   "text": "Enugu Air gets UK permission to resume London flights",
-   "full": "Enugu Air gets UK permission to resume London flights Enugu Air resumed its London operations on Thursday, but suffered a setback after UK authorities raised concerns regarding the airline’s code-share agreement with Omniblu The post Enugu Air gets UK permission to resume London flights appeared first on Premium Times Nigeria .",
-   "url": "https://www.premiumtimesng.com/news/top-news/933054-enugu-air-gets-uk-permission-to-resume-london-flights.html",
-   "source": "Premium Times"
+  "germany-1": {
+   "text": "Will it snow on Christmas Day in Europe? German and Austrian cities forecast to see snowfall",
+   "full": "Will it snow on Christmas Day in Europe? German and Austrian cities forecast to see snowfall Weather forecasts point to a snowy Christmas in parts of Europe, despite decades of rising winter temperatures.",
+   "url": "https://www.euronews.com/2026/12/17/will-it-snow-on-christmas-day-in-europe-german-and-austrian-cities-forecast-to-see-snowfal",
+   "source": "Euronews"
   }
  }
 }

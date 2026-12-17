@@ -1,0 +1,257 @@
+{
+ "date": "2026-12-17",
+ "rater": "Claude (second rater, AI score hidden while labelling); human spot-check pending",
+ "brief": [],
+ "ranking": [
+  {
+   "url": "https://www.euronews.com/2026/12/16/ukraine-russia-prisoner-exchange-ends-in-belarus-overseen-by-us-envoys",
+   "head": "Ukraine-Russia prisoner exchange ends in Belarus overseen by US envoys",
+   "important": true
+  },
+  {
+   "url": "https://en.mercopress.com/2026/12/17/huang-told-congress-of-more-relationships-with-foreigners-than-previously-disclosed?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "head": "Huang told Congress of more relationships with foreigners than previously disclosed",
+   "important": false
+  },
+  {
+   "url": "https://www.dw.com/en/serbia-deals-with-aftermath-of-baric-disaster-in-a-power-vacuum/a-80230013?maca=en-rss-en-all-1573-rdf",
+   "head": "Serbia deals with aftermath of Baric disaster in a power vacuum",
+   "important": false
+  },
+  {
+   "url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261216-did-trump-really-say-he-has-no-respect-for-emmanuel-macron-at-the-g20",
+   "head": "Did Trump really say he has 'no respect' for Emmanuel Macron at the G20?",
+   "important": false
+  },
+  {
+   "url": "https://www.france24.com/en/france/20261216-tribute-french-holocaust-survivor-ginette-kolinka-exposes-dark-history-le-pen-far-right-cannot-shake-off",
+   "head": "Tribute to French Holocaust survivor exposes a dark history Le Pen’s far right cannot shake off",
+   "important": false
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+   "head": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+   "important": true
+  },
+  {
+   "url": "https://www.aljazeera.com/economy/2026/12/17/bbc-to-be-funded-by-all-uk-households-under-reduced-tv-licence-fee?traffic_source=rss",
+   "head": "BBC to be funded by all UK households under reduced TV licence fee",
+   "important": false
+  },
+  {
+   "url": "https://www.scmp.com/news/china/politics/article/3378308/reunified-taiwan-could-keep-its-electoral-practices-mainland-academics-suggest",
+   "head": "A reunified Taiwan could keep its electoral practices, mainland Chinese academics suggest",
+   "important": false
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
+   "head": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
+   "important": false
+  },
+  {
+   "url": "https://meduza.io/en/feature/2026/12/16/russian-appeals-court-upholds-the-16-year-treason-sentence-for-the-belgian-russian-motorcyclist-who-rode-to-st-petersburg-to-visit-his-sick-father-these-are-his-letters-from-jail",
+   "head": "Russian appeals court upholds the 16-year treason sentence for the Belgian–Russian motorcyclist who rode to St. Petersburg to visit his sick father. These are his letters from jail.",
+   "important": false
+  },
+  {
+   "url": "https://asia.nikkei.com/economy/trade/taiwan-and-japan-sign-strategic-economic-deal-amid-china-tensions",
+   "head": "Taiwan and Japan sign strategic economic deal amid China tensions",
+   "important": true
+  },
+  {
+   "url": "https://www.scmp.com/news/asia/australasia/article/3378396/auckland-mayor-apologises-threat-kill-journalist-over-useful-idiot-jibe",
+   "head": "New Zealand mayor apologises for threat to kill journalist over ‘useful idiot’ jibe",
+   "important": false
+  },
+  {
+   "url": "https://www.france24.com/en/hybrid-war-we-have-to-have-consequences-that-matter-to-russia-former-cia-officer-says",
+   "head": "Hybrid war: 'we have to have consequences that matter to Russia', former CIA officer says",
+   "important": false
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/17/iraqs-al-zaidi-wins-support-with-bid-to-tackle-corruption-and-armed-groups?traffic_source=rss",
+   "head": "Iraq’s al-Zaidi wins support with bid to tackle corruption and armed groups",
+   "important": false
+  },
+  {
+   "url": "https://www.thehindu.com/news/international/indian-national-arrested-in-us-on-charges-of-human-smuggling/article71825753.ece",
+   "head": "Indian national arrested in U.S. on charges of ‘human smuggling’",
+   "important": false
+  },
+  {
+   "url": "https://www.thehindu.com/news/international/presidents-of-maldives-bangladesh-discuss-revitalising-saarc/article71821394.ece",
+   "head": "Maldives, Bangladesh discuss revitalising SAARC",
+   "important": false
+  },
+  {
+   "url": "https://www.dw.com/en/cocaine-consumption-on-the-rise-in-europe-us-australia/a-80231650?maca=en-rss-en-all-1573-rdf",
+   "head": "Cocaine consumption on the rise in Europe, US, Australia",
+   "important": false
+  },
+  {
+   "url": "https://www.scmp.com/news/us/article/3378387/us-congressional-report-flags-labubu-push-broader-china-forced-labour-crackdown",
+   "head": "US congressional report flags Labubu in push for broader China forced-labour crackdown",
+   "important": true
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/12/17/why-are-the-houthis-targeting-yemens-coastguard?traffic_source=rss",
+   "head": "Why are the Houthis targeting Yemen’s coastguard?",
+   "important": false
+  },
+  {
+   "url": "https://meduza.io/en/news/2026/12/16/russia-and-ukraine-complete-largest-prisoner-exchange-of-the-war",
+   "head": "Russia and Ukraine complete largest prisoner exchange of the war",
+   "important": true
+  },
+  {
+   "url": "https://www.euronews.com/2026/12/16/british-man-jailed-over-plot-to-attack-soldiers-and-behead-royal-family-members",
+   "head": "British man jailed over plot to attack soldiers and behead royal family members",
+   "important": false
+  },
+  {
+   "url": "https://en.mercopress.com/2026/12/16/argentina-admitted-to-chile-it-erred-on-joint-control-of-the-strait-of-magellan?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "head": "Argentina admitted to Chile it erred on 'joint control' of the Strait of Magellan",
+   "important": false
+  },
+  {
+   "url": "https://asia.nikkei.com/politics/south-korea-can-t-shake-shadow-of-2024-martial-law-decree",
+   "head": "South Korea can't shake shadow of 2024 martial law decree",
+   "important": false
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+   "head": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+   "important": true
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
+   "head": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
+   "important": false
+  },
+  {
+   "url": "https://meduza.io/en/news/2026/12/17/sebastian-stan-who-portrayed-trump-in-the-apprentice-will-play-volodymyr-zelensky-in-a-film-based-on-time-journalist-simon-shuster-s-book-about-ukraine-s-president",
+   "head": "Sebastian Stan, who portrayed Trump in ‘The Apprentice,’ will play Volodymyr Zelensky in a film based on Time journalist Simon Shuster’s book about Ukraine’s president",
+   "important": false
+  },
+  {
+   "url": "https://www.thehindu.com/news/international/pakistan-military-says-10-civilians-killed-in-militant-attack/article71824191.ece",
+   "head": "Pakistan military says 10 civilians killed in militant attack",
+   "important": false
+  },
+  {
+   "url": "https://www.euronews.com/2026/12/16/macron-hits-back-at-trump-ukraine-will-not-accept-capitulation-or-loss-of-sovereignty",
+   "head": "Macron hits back at Trump: 'Ukraine will not accept capitulation or loss of sovereignty'",
+   "important": true
+  },
+  {
+   "url": "https://www.thehindu.com/business/Economy/india-has-protected-itself-from-future-policy-tariff-changes-in-both-eu-and-us-deals/article71823497.ece",
+   "head": "India has protected itself from future policy & tariff changes in both EU and U.S. deals",
+   "important": true
+  },
+  {
+   "url": "https://www.euronews.com/video/2026/12/16/uk-banksy-confirms-new-mural-on-the-side-of-a-shop-in-wales",
+   "head": "UK: Banksy confirms new mural on the side of a shop in Wales",
+   "important": false
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss",
+   "head": "Israeli attack on UN troops raises questions over Syria mission",
+   "important": true
+  },
+  {
+   "url": "https://en.mercopress.com/2026/12/16/cyberattack-leaves-brazil-s-main-port-limping-during-several-days-in-november?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "head": "Cyberattack leaves Brazil’s main port ‘limping’ during several days in November",
+   "important": false
+  },
+  {
+   "url": "https://www.scmp.com/news/china/diplomacy/article/3378261/china-seeks-stability-north-korea-after-kim-jong-ils-death-2011-scmp-archive",
+   "head": "China seeks stability in North Korea after Kim Jong-il’s death in 2011 – SCMP archive",
+   "important": false
+  },
+  {
+   "url": "https://www.dw.com/en/could-us-president-trump-push-for-military-intervention-in-cuba/a-80242821?maca=en-rss-en-all-1573-rdf",
+   "head": "Could US President Trump push for military intervention in Cuba?",
+   "important": true
+  },
+  {
+   "url": "https://www.themoscowtimes.com/2026/12/16/russia-and-ukraine-begin-second-day-of-major-pow-exchange-a812538",
+   "head": "Russia and Ukraine Begin Second Day of Major POW Exchange",
+   "important": true
+  },
+  {
+   "url": "https://asia.nikkei.com/business/markets/currencies/indonesia-raises-rates-for-fifth-time-this-year-as-rupiah-slumps",
+   "head": "Indonesia raises rates for fifth time this year as rupiah slumps",
+   "important": true
+  },
+  {
+   "url": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html",
+   "head": "Beyond the hype: The race to bring robots into everyday life in Asia",
+   "important": false
+  },
+  {
+   "url": "https://en.mercopress.com/2026/12/17/ancap-to-appeal-ruling-suspending-uruguay-s-offshore-oil-exploration?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "head": "Ancap to appeal ruling suspending Uruguay's offshore oil exploration",
+   "important": false
+  },
+  {
+   "url": "http://www.africanews.com/2026/12/15/iran-says-strait-of-hormuz-could-reopen-if-us-abides-by-pakistan-brokered-deal/",
+   "head": "Iran says Strait of Hormuz could reopen if US abides by Pakistan-brokered deal",
+   "important": true
+  },
+  {
+   "url": "http://www.africanews.com/2026/12/15/ghana-bill-raises-minimum-prison-term-for-same-sex-activity/",
+   "head": "Ghana bill raises minimum prison term for same-sex activity",
+   "important": false
+  },
+  {
+   "url": "https://www.france24.com/en/eu-india-sign-mother-of-all-trade-deals",
+   "head": "EU, India sign 'mother of all trade deals'",
+   "important": true
+  },
+  {
+   "url": "https://www.dw.com/en/catalan-separatist-puigdemont-lands-in-spain-as-power-shifts-in-madrid/a-80207334?maca=en-rss-en-all-1573-rdf",
+   "head": "Catalan separatist Puigdemont lands in Spain as power shifts in Madrid",
+   "important": false
+  },
+  {
+   "url": "https://asia.nikkei.com/business/automobiles/eu-weighs-excluding-japan-south-korea-auto-parts-from-ev-incentives",
+   "head": "EU weighs excluding Japan, South Korea auto parts from EV incentives",
+   "important": true
+  },
+  {
+   "url": "https://www.dw.com/en/guggenheim-abu-dhabi-opens-after-two-decades-in-the-making/a-80178826?maca=en-rss-en-all-1573-rdf",
+   "head": "Guggenheim Abu Dhabi opens after two decades in the making",
+   "important": false
+  },
+  {
+   "url": "https://www.economist.com/finance-and-economics/2026/12/10/war-or-no-war-abu-dhabi-wants-to-be-the-capital-of-capital",
+   "head": "War or no war, Abu Dhabi wants to be the capital of capital",
+   "important": false
+  },
+  {
+   "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378426/2-men-allegedly-slashed-2-attackers-sheung-shui-over-money-dispute",
+   "head": "2 men allegedly slashed by 2 attackers in Sheung Shui over money dispute",
+   "important": false
+  },
+  {
+   "url": "http://www.africanews.com/2026/12/16/south-sudan-people-with-disabilities-rally-to-tackle-gender-based-violence/",
+   "head": "South Sudan: People with disabilities rally to tackle gender-based violence",
+   "important": false
+  },
+  {
+   "url": "http://www.africanews.com/2026/12/16/new-claims-in-belgian-corruption-probe-against-tshisekedi-associates/",
+   "head": "New claims in Belgian corruption probe against Tshisekedi associates",
+   "important": false
+  },
+  {
+   "url": "https://www.france24.com/en/middle-east/20261216-israeli-says-military-inadvertently-hit-un-post-in-syria-killing-two-peacekeepers",
+   "head": "🔴 Israeli military 'inadvertently' hit UN post in Syria, killing four peacekeepers",
+   "important": true
+  },
+  {
+   "url": "https://www.euronews.com/2026/12/16/uk-far-right-activist-tommy-robinson-given-suspended-jail-term-for-harassing-journalists",
+   "head": "UK far-right activist Tommy Robinson given suspended jail term for harassing journalists",
+   "important": false
+  }
+ ]
+}
