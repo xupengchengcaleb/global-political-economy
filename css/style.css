@@ -173,3 +173,4 @@ details.sec:not([open])>summary::after{transform:rotate(-90deg)}
 details.sec[open]>summary h2{margin-bottom:12px}
 details.sec>summary:hover h2{color:var(--link)}
 details.sec{padding-bottom:6px}
+.stale{background:#f5b83d26;border:1px solid var(--amber);color:var(--amber);border-radius:10px;padding:8px 14px;margin:0 0 10px;font-size:14px}.stale[hidden]{display:none}

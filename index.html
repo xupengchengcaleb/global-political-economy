@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Global Political Economy</title>
+<link rel="alternate" type="application/rss+xml" title="Daily brief" href="feed.xml">
 <link rel="stylesheet" href="css/style.css?v=20261218"></head>
 <body>
 <div id="top"></div>
@@ -8,9 +9,10 @@
   <div class="hero">
     <div>
       <h1>Global Political Economy</h1>
-      <p class="sub">Markets, conflict, trade and politics for 173 countries, with an AI-ranked news feed. <span id="asof"></span></p>
+      <p class="sub">Markets, conflict, trade and politics for 173 countries, with an AI-ranked news feed. <span id="asof"></span> <a href="feed.xml">RSS</a> · <a href="review.html">Review &amp; evaluate</a></p>
     </div>
   </div>
+  <div id="stale" class="stale" hidden></div>
   <div id="ticker" class="ticker"></div>
   <nav class="tabs" id="tabs" aria-label="Sections">
     <button data-tab="overview">Overview</button><button data-tab="news">News</button><button data-tab="markets">Markets</button><button data-tab="conflict">Conflict</button><button data-tab="countries">Countries</button>
@@ -67,6 +69,14 @@
 <script>
 $("#top").outerHTML = topbar("home"); wireSearch();
 $("#foot").outerHTML = footer();
+
+// Staleness warning: the daily job can fail silently, so say so on the page
+(function stale() {
+  const days = iso => (Date.now() - new Date(iso)) / 864e5, msgs = [];
+  if (window.BRIEF && days(BRIEF.generatedAt || BRIEF.date) > 2) msgs.push(`the daily brief is ${Math.floor(days(BRIEF.generatedAt || BRIEF.date))} days old`);
+  if (window.HEADLINES && days(HEADLINES.asof) > 2) msgs.push(`headlines are ${Math.floor(days(HEADLINES.asof))} days old`);
+  if (msgs.length) { $("#stale").hidden = false; $("#stale").textContent = "Heads up: " + msgs.join(" and ") + ". The daily update job may have failed."; }
+})();
 
 // Daily brief (AI-written from the dated snapshots; see scripts/make-brief.mjs)
 (function renderBrief() {

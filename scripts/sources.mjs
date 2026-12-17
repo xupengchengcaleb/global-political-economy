@@ -54,19 +54,10 @@ export const COUNTRY_FEEDS = {
   japan: ["japantimes", "nikkei"], china: ["scmp", "nikkei"], brazil: ["mercopress"], france: ["euronews"], germany: ["euronews"]
 };
 
-// Countries the daily brief covers. id matches js/data.js. Aliases are matched case-insensitively as whole words.
-export const WATCHLIST = {
-  china:   { name: "China",          region: "East Asia",          aliases: ["China", "Chinese", "Beijing", "Xi Jinping", "yuan", "renminbi"] },
-  usa:     { name: "United States",  region: "North America",      aliases: ["United States", "U.S.", "US economy", "Washington", "White House", "Trump", "Federal Reserve", "Congress", "Pentagon"] },
-  russia:  { name: "Russia",         region: "Eastern Europe",     aliases: ["Russia", "Russian", "Moscow", "Putin", "Kremlin"] },
-  japan:   { name: "Japan",          region: "East Asia",          aliases: ["Japan", "Japanese", "Tokyo", "Bank of Japan", "yen"] },
-  france:  { name: "France",         region: "Western Europe",     aliases: ["France", "French", "Paris", "Macron", "Élysée"] },
-  india:   { name: "India",          region: "South Asia",         aliases: ["India", "Indian", "New Delhi", "Modi", "rupee"] },
-  uk:      { name: "United Kingdom", region: "Western Europe",     aliases: ["United Kingdom", "UK", "Britain", "British", "London", "Downing Street", "Bank of England", "Starmer"] },
-  brazil:  { name: "Brazil",         region: "South America",      aliases: ["Brazil", "Brazilian", "Brasília", "Lula"] },
-  nigeria: { name: "Nigeria",        region: "Sub-Saharan Africa", aliases: ["Nigeria", "Nigerian", "Abuja", "Lagos", "Tinubu", "naira"] },
-  germany: { name: "Germany",        region: "Western Europe",     aliases: ["Germany", "German", "Berlin", "Bundesbank", "Merz", "Bundestag"] }
-};
+// Countries the daily brief covers and who it is written for: edit watchlist.json (not this file).
+import cfg from "../watchlist.json" with { type: "json" };
+export const WATCHLIST = cfg.countries;
+export const READER = cfg.reader;
 
 export function feedsFor(id, region) {
   const ids = new Set([...GLOBAL_FEEDS, ...(REGION_FEEDS[region] || []), ...(COUNTRY_FEEDS[id] || [])]);

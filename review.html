@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Review · Global Political Economy</title>
+<link rel="stylesheet" href="css/style.css?v=20261218">
+<style>
+.vbtns{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.vbtns button{background:var(--panel2);border:1px solid var(--line);color:var(--text);border-radius:14px;padding:4px 12px;font:inherit;font-size:13px;cursor:pointer}
+.vbtns button.on.ok{background:var(--green);color:#04130b;border-color:var(--green)}
+.vbtns button.on.uns{background:var(--amber);color:#1a1200;border-color:var(--amber)}
+.vbtns button.on.bad{background:var(--red);color:#fff;border-color:var(--red)}
+.vbtns button.on.oth{background:var(--blue);color:#fff;border-color:var(--blue)}
+.vbtns button.on.imp{background:var(--green);color:#04130b;border-color:var(--green)}
+.vbtns button.on.no{background:var(--mute);color:var(--bg);border-color:var(--mute)}
+.ritem{padding:14px 0;border-bottom:1px solid var(--line)}.ritem:last-child{border:0}
+.ritem input{width:100%;margin-top:8px;background:var(--panel2);border:1px solid var(--line);color:var(--text);border-radius:8px;padding:6px 10px;font:inherit;font-size:13px}
+.prog{height:6px;background:var(--panel2);border-radius:3px;overflow:hidden;margin:6px 0 14px}.prog i{display:block;height:100%;background:var(--green)}
+.drop{opacity:.85;border-left:3px solid var(--red);padding-left:12px}
+.actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:12px 0}
+.actions button{background:var(--text);color:var(--bg);border:0;border-radius:18px;padding:8px 18px;font-weight:700;cursor:pointer;font:inherit}
+</style></head>
+<body>
+<div id="top"></div>
+<main class="wrap">
+  <h1 style="font-size:28px">Review &amp; evaluate</h1>
+  <p class="sub">Ten minutes a day here produces the evidence for the "how do you know it works" slide. Your answers are saved in this browser; download the file when you finish and run <code>node scripts/apply-review.mjs &lt;file&gt;</code> and <code>node scripts/eval-ranking.mjs &lt;file&gt;</code>.</p>
+  <nav class="tabs" id="rtabs"><button data-t="brief" class="on">1. Brief bullets</button><button data-t="rank">2. Headline ranking</button></nav>
+  <section id="r-brief"></section>
+  <section id="r-rank" hidden></section>
+  <div class="actions"><button id="dl">Download review file (.json)</button><span class="mini" id="saved"></span></div>
+</main>
+<div id="foot"></div>
+<script src="js/config.js?v=20261218"></script><script src="js/world.js?v=20261218"></script><script src="js/data.js?v=20261218"></script><script src="js/headlines.js?v=20261218"></script><script src="js/brief.js?v=20261218"></script><script src="js/app.js?v=20261218"></script>
+<script>
+$("#top").outerHTML = topbar(""); wireSearch(); $("#foot").outerHTML = footer();
+const B = window.BRIEF, DATE = B ? B.date : new Date().toISOString().slice(0, 10), KEY = "gpe-review-" + DATE;
+let R = { date: DATE, brief: {}, ranking: {} };
+try { R = JSON.parse(localStorage.getItem(KEY)) || R; } catch {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(R)); } catch {} $("#saved").textContent = "saved " + new Date().toLocaleTimeString(); };
+
+// ---- 1. brief bullets ----
+const bullets = B ? [...B.overview.map((b, i) => ({ id: "o" + i, where: "Overview", ...b })), ...Object.entries(B.countries).flatMap(([c, bs]) => bs.map((b, i) => ({ id: c + i, where: c, ...b })))] : [];
+const cite = t => esc(t).replace(/\[([^\]]+)\]/g, (m, id) => { const s = B.sources[id.replace(/&#39;/g, "'")]; return s ? `<a class="cite" href="${esc(s.url || "#")}" target="_blank" rel="noopener" title="${esc(s.text)}">${esc(s.source)}</a>` : ""; });
+const VERD = [["ok", "✓ Correct"], ["uns", "Not in source"], ["bad", "Wrong fact/number/country"], ["oth", "Misleading / other"]];
+function drawBrief() {
+  const done = bullets.filter(b => R.brief[b.id]).length;
+  $("#r-brief").innerHTML = !B ? `<div class="card mini">No brief yet.</div>` : `
+    <div class="card"><b>${esc(B.date)} · ${bullets.length} published bullets</b> <span class="mini">${done} reviewed</span>
+    <div class="prog"><i style="width:${bullets.length ? done / bullets.length * 100 : 0}%"></i></div>
+    <p class="mini" style="margin-top:0">For each bullet open its source link(s). Mark it <b>Correct</b> only if the source really says it.</p>
+    ${bullets.map(b => { const v = R.brief[b.id] || {}; return `<div class="ritem" data-id="${b.id}"><span class="chip">${esc(b.where)}</span> ${cite(b.text)}
+      <div class="vbtns">${VERD.map(([k, l]) => `<button class="${k}${v.v === k ? " on" : ""}" data-v="${k}">${l}</button>`).join("")}</div>
+      <input placeholder="note (optional): what exactly was wrong?" value="${esc(v.note || "")}"></div>`; }).join("")}</div>
+    ${B.droppedBullets && B.droppedBullets.length ? `<h2 style="margin-top:24px">Removed by the automatic checker (${B.droppedBullets.length})</h2><div class="card">${B.droppedBullets.map(d => `<div class="ritem drop">${esc(d.text)}<div class="mini">Removed: ${esc(d.reason)}</div></div>`).join("")}<p class="mini">Were any of these actually fine? That is the checker's false-positive rate: note it in your results.</p></div>` : ""}`;
+}
+$("#r-brief").addEventListener("click", e => { const b = e.target.closest(".vbtns button"); if (!b) return; const id = b.closest(".ritem").dataset.id; R.brief[id] = { ...(R.brief[id] || {}), v: b.dataset.v }; save(); const y = scrollY; drawBrief(); scrollTo(0, y); });
+$("#r-brief").addEventListener("input", e => { if (e.target.tagName !== "INPUT") return; const id = e.target.closest(".ritem").dataset.id; R.brief[id] = { ...(R.brief[id] || {}), note: e.target.value }; save(); });
+
+// ---- 2. headline ranking sample (50, fixed per day so the sample is stable) ----
+function sample() {
+  const seen = new Map(); Object.values(window.HEADLINES ? HEADLINES.items : {}).flat().forEach(n => { if (!seen.has(n.url)) seen.set(n.url, n); });
+  let h = 0; for (const ch of DATE) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
+  const rnd = () => (h = (h * 1664525 + 1013904223) >>> 0) / 4294967296;
+  const arr = [...seen.values()]; for (let i = arr.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [arr[i], arr[j]] = [arr[j], arr[i]]; }
+  return arr.slice(0, 50);
+}
+const S = sample();
+function drawRank() {
+  const done = S.filter(n => R.ranking[n.url] != null).length;
+  $("#r-rank").innerHTML = `<div class="card"><b>Is this headline important?</b> <span class="mini">${done}/${S.length} labelled</span>
+    <div class="prog"><i style="width:${done / S.length * 100}%"></i></div>
+    <p class="mini" style="margin-top:0">Important = a reader of global politics/economics should know it today: war and security shocks, trade/tariff/sanctions moves, major policy or central-bank decisions, big market events. Label from the headline only; the AI's score is hidden on purpose.</p>
+    ${S.map(n => `<div class="ritem" data-u="${esc(n.url)}"><a href="${esc(n.url)}" target="_blank" rel="noopener"><b>${esc(n.head)}</b></a> <span class="mini">${esc(n.source)}</span>
+      <div class="vbtns"><button class="imp${R.ranking[n.url] === true ? " on" : ""}" data-l="1">Important</button><button class="no${R.ranking[n.url] === false ? " on" : ""}" data-l="0">Not important</button></div></div>`).join("")}</div>`;
+}
+$("#r-rank").addEventListener("click", e => { const b = e.target.closest(".vbtns button"); if (!b) return; R.ranking[b.closest(".ritem").dataset.u] = b.dataset.l === "1"; save(); const y = scrollY; drawRank(); scrollTo(0, y); });
+
+$("#rtabs").addEventListener("click", e => { const t = e.target.dataset.t; if (!t) return; document.querySelectorAll("#rtabs button").forEach(b => b.classList.toggle("on", b.dataset.t === t)); $("#r-brief").hidden = t !== "brief"; $("#r-rank").hidden = t !== "rank"; });
+$("#dl").addEventListener("click", () => {
+  const out = { date: DATE, brief: bullets.map(b => ({ id: b.id, where: b.where, text: b.text, verdict: (R.brief[b.id] || {}).v || null, note: (R.brief[b.id] || {}).note || "" })),
+    ranking: S.map(n => ({ url: n.url, head: n.head, important: R.ranking[n.url] ?? null })) };
+  const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(out, null, 1)], { type: "application/json" })); a.download = "review-" + DATE + ".json"; a.click();
+});
+drawBrief(); drawRank();
+</script></body></html>
