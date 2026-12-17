@@ -1,53 +1,51 @@
 {
-  "headline": "Market Movements and Political Updates",
+  "headline": "Political and Economic Updates Across Major Economies",
   "overview": [
-    "S&P 500 rose 1.17% [M:^GSPC], while the DAX fell 1.27% [M:^GDAXI].",
-    "India and the EU signed a landmark free trade agreement covering 2 billion people [india-3].",
-    "Enugu Air resumed its London operations but faces concerns from UK authorities [nigeria-1].",
-    "Japanese police arrested five military members in connection with a soldier's death [japan-1].",
-    "VIX (fear gauge) fell 6.42% [M:^VIX], indicating reduced investor anxiety."
+    "The S&P 500 rose 1.17% [M:^GSPC], while the DAX fell 1.27% [M:^GDAXI].",
+    "China and the EU signed a landmark free trade agreement covering about two billion people [india-3][india-6].",
+    "Japan's ruling coalition approved significant changes to key security documents, ahead of schedule [japan-1].",
+    "In Nigeria, Enugu Air has resumed London flights amidst regulatory scrutiny [nigeria-9].",
+    "Former President Trump's veto of the Epstein Files Transparency Act has sparked controversy [usa-1][usa-3]."
   ],
   "countries": {
     "china": [
-      "China seeks stability in North Korea amid political transitions [china-1].",
-      "Chinese President Xi Jinping returned to Beijing after attending a private dinner in Miami with US President Trump [china-2]."
+      "A US congressional report has flagged potential forced labor linked to viral consumer goods from China, calling for tighter import restrictions [china-2].",
+      "China's Liaoning aircraft carrier has set a record for the longest deployment, staying at sea for at least two months [china-7]."
     ],
     "usa": [
-      "Trump vetoed a bill regarding files related to Jeffrey Epstein [usa-3][usa-4].",
-      "The Senate passed a bill banning Chinese automakers in the U.S. through at least 2042 [usa-11]."
+      "Trump vetoed the Epstein Files Transparency Act, which would have allowed more files regarding Jeffrey Epstein to be released [usa-1][usa-3].",
+      "The Senate passed a bill banning Chinese automakers in the U.S. until at least 2042 [usa-8]."
     ],
     "russia": [
-      "UK documents reveal Tony Blair's interest in building relations with Putin in 1999 [russia-1].",
-      "Vulnerable girls have been groomed by Russia to poison Ukrainian soldiers, involving around 60 victims [russia-2]."
+      "New files reveal that former Prime Minister Tony Blair was keen to build a relationship with Putin [russia-1].",
+      "Vulnerable Ukrainian soldiers have reportedly been groomed by Russian operatives to poison their compatriots [russia-2]."
     ],
     "japan": [
-      "Police arrested five men over a soldier’s death in unsanctioned training [japan-1].",
-      "Japanese police proposed GPS trackers for known high-risk stalkers [japan-2]."
+      "Japan's ruling coalition has approved changes to three key security documents to bolster national defense and deter threats [japan-1].",
+      "Five individuals were arrested in connection to the death of a Japanese soldier during unsanctioned training [japan-2]."
     ],
     "france": [
-      "France’s top court rejected Marine Le Pen’s graft case challenge [france-3].",
-      "Paris Saint-Germain retained their Intercontinental Cup title by defeating Sundowns [france-2]."
+      "France's top court rejected Marine Le Pen's appeal regarding her embezzlement conviction, which could impact her upcoming campaign [france-1][france-2]."
     ],
     "india": [
-      "An Indian national was arrested in the U.S. on charges of human smuggling [india-1].",
-      "India's trade agreement with the EU signifies a milestone in bilateral relations [india-3]."
+      "India and the EU signed a historic trade agreement covering two billion people, enhancing economic ties between the regions [india-3][india-6].",
+      "An Indian national has been arrested in the U.S. on charges of human smuggling [india-1]."
     ],
     "uk": [
-      "The BBC will now be funded by all UK households under a revised TV licence fee [uk-1].",
-      "Far-right activist Tommy Robinson has avoided jail after being found guilty of harassing journalists [uk-2]."
+      "The BBC will now be funded by all UK households under a reduced TV license fee structure, replacing the old system [uk-1]."
     ],
     "brazil": [
-      "Brazil's Indigenous leader Chief Raoni was laid to rest in the Amazon following a significant life of advocacy [brazil-1]."
+      "Nothing material in today's sources."
     ],
     "nigeria": [
-      "Political leaders in Nigeria have warned against escalating violence ahead of the 2027 elections [nigeria-2].",
-      "Enugu Air resumed flights to London but is facing regulatory scrutiny [nigeria-1]."
+      "Nigeria's Enugu Air has received UK permission to resume flights to London following a code-share agreement issue [nigeria-9].",
+      "Academics and political leaders in Nigeria have warned against escalating violence as the country prepares for the 2027 elections [nigeria-10]."
     ],
     "germany": [
-      "A monumental nativity scene by José Luis Mayo is being celebrated in Madrid and has been honoured in Germany [germany-1]."
+      "Saxony-Anhalt's state parliament is moving to withdraw from interstate broadcasting treaties, impacting media regulations [germany-7]."
     ]
   },
   "gaps": [
-    "No new updates from Brazil, which has faced significant political developments recently."
+    "Details on market impacts related to specific events, such as the Trump veto, remain unclear."
   ]
 }

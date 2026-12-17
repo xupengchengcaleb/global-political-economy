@@ -3,119 +3,113 @@
  "prevDate": "2026-12-16",
  "provider": "openai",
  "model": "gpt-4o-mini",
- "generatedAt": "2026-12-17T05:45:05.001Z",
+ "generatedAt": "2026-12-17T05:49:04.373Z",
  "usage": {
-  "input_tokens": 12201,
-  "output_tokens": 689,
+  "input_tokens": 11959,
+  "output_tokens": 724,
   "costUSD": 0.0022,
-  "seconds": 11
+  "seconds": 12.7
  },
  "checks": {
-  "bullets": 23,
+  "bullets": 21,
   "missingCountries": 0,
   "uncited": 0,
   "badCites": 0,
   "unsupportedNums": 0,
-  "singleSource": 17,
-  "distinctSources": 9,
-  "newsOutlets": 14
+  "singleSource": 12,
+  "distinctSources": 11,
+  "newsOutlets": 16
  },
- "headline": "Market Movements and Political Updates",
+ "headline": "Political and Economic Updates Across Major Economies",
  "overview": [
   {
-   "text": "S&P 500 rose 1.17% [M:^GSPC], while the DAX fell 1.27% [M:^GDAXI]."
+   "text": "The S&P 500 rose 1.17% [M:^GSPC], while the DAX fell 1.27% [M:^GDAXI]."
   },
   {
-   "text": "India and the EU signed a landmark free trade agreement covering 2 billion people [india-3]."
+   "text": "China and the EU signed a landmark free trade agreement covering about two billion people [india-3][india-6]."
   },
   {
-   "text": "Enugu Air resumed its London operations but faces concerns from UK authorities [nigeria-1]."
+   "text": "Japan's ruling coalition approved significant changes to key security documents, ahead of schedule [japan-1]."
   },
   {
-   "text": "Japanese police arrested five military members in connection with a soldier's death [japan-1]."
+   "text": "In Nigeria, Enugu Air has resumed London flights amidst regulatory scrutiny [nigeria-9]."
   },
   {
-   "text": "VIX (fear gauge) fell 6.42% [M:^VIX], indicating reduced investor anxiety."
+   "text": "Former President Trump's veto of the Epstein Files Transparency Act has sparked controversy [usa-1][usa-3]."
   }
  ],
  "countries": {
   "china": [
    {
-    "text": "China seeks stability in North Korea amid political transitions [china-1]."
+    "text": "A US congressional report has flagged potential forced labor linked to viral consumer goods from China, calling for tighter import restrictions [china-2]."
    },
    {
-    "text": "Chinese President Xi Jinping returned to Beijing after attending a private dinner in Miami with US President Trump [china-2]."
+    "text": "China's Liaoning aircraft carrier has set a record for the longest deployment, staying at sea for at least two months [china-7]."
    }
   ],
   "usa": [
    {
-    "text": "Trump vetoed a bill regarding files related to Jeffrey Epstein [usa-3][usa-4]."
+    "text": "Trump vetoed the Epstein Files Transparency Act, which would have allowed more files regarding Jeffrey Epstein to be released [usa-1][usa-3]."
    },
    {
-    "text": "The Senate passed a bill banning Chinese automakers in the U.S. through at least 2042 [usa-11]."
+    "text": "The Senate passed a bill banning Chinese automakers in the U.S. until at least 2042 [usa-8]."
    }
   ],
   "russia": [
    {
-    "text": "UK documents reveal Tony Blair's interest in building relations with Putin in 1999 [russia-1]."
+    "text": "New files reveal that former Prime Minister Tony Blair was keen to build a relationship with Putin [russia-1]."
    },
    {
-    "text": "Vulnerable girls have been groomed by Russia to poison Ukrainian soldiers, involving around 60 victims [russia-2]."
+    "text": "Vulnerable Ukrainian soldiers have reportedly been groomed by Russian operatives to poison their compatriots [russia-2]."
    }
   ],
   "japan": [
    {
-    "text": "Police arrested five men over a soldier’s death in unsanctioned training [japan-1]."
+    "text": "Japan's ruling coalition has approved changes to three key security documents to bolster national defense and deter threats [japan-1]."
    },
    {
-    "text": "Japanese police proposed GPS trackers for known high-risk stalkers [japan-2]."
+    "text": "Five individuals were arrested in connection to the death of a Japanese soldier during unsanctioned training [japan-2]."
    }
   ],
   "france": [
    {
-    "text": "France’s top court rejected Marine Le Pen’s graft case challenge [france-3]."
-   },
-   {
-    "text": "Paris Saint-Germain retained their Intercontinental Cup title by defeating Sundowns [france-2]."
+    "text": "France's top court rejected Marine Le Pen's appeal regarding her embezzlement conviction, which could impact her upcoming campaign [france-1][france-2]."
    }
   ],
   "india": [
    {
-    "text": "An Indian national was arrested in the U.S. on charges of human smuggling [india-1]."
+    "text": "India and the EU signed a historic trade agreement covering two billion people, enhancing economic ties between the regions [india-3][india-6]."
    },
    {
-    "text": "India's trade agreement with the EU signifies a milestone in bilateral relations [india-3]."
+    "text": "An Indian national has been arrested in the U.S. on charges of human smuggling [india-1]."
    }
   ],
   "uk": [
    {
-    "text": "The BBC will now be funded by all UK households under a revised TV licence fee [uk-1]."
-   },
-   {
-    "text": "Far-right activist Tommy Robinson has avoided jail after being found guilty of harassing journalists [uk-2]."
+    "text": "The BBC will now be funded by all UK households under a reduced TV license fee structure, replacing the old system [uk-1]."
    }
   ],
   "brazil": [
    {
-    "text": "Brazil's Indigenous leader Chief Raoni was laid to rest in the Amazon following a significant life of advocacy [brazil-1]."
+    "text": "Nothing material in today's sources."
    }
   ],
   "nigeria": [
    {
-    "text": "Political leaders in Nigeria have warned against escalating violence ahead of the 2027 elections [nigeria-2]."
+    "text": "Nigeria's Enugu Air has received UK permission to resume flights to London following a code-share agreement issue [nigeria-9]."
    },
    {
-    "text": "Enugu Air resumed flights to London but is facing regulatory scrutiny [nigeria-1]."
+    "text": "Academics and political leaders in Nigeria have warned against escalating violence as the country prepares for the 2027 elections [nigeria-10]."
    }
   ],
   "germany": [
    {
-    "text": "A monumental nativity scene by José Luis Mayo is being celebrated in Madrid and has been honoured in Germany [germany-1]."
+    "text": "Saxony-Anhalt's state parliament is moving to withdraw from interstate broadcasting treaties, impacting media regulations [germany-7]."
    }
   ]
  },
  "gaps": [
-  "No new updates from Brazil, which has faced significant political developments recently."
+  "Details on market impacts related to specific events, such as the Trump veto, remain unclear."
  ],
  "sources": {
   "M:^GSPC": {
@@ -131,41 +125,42 @@
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/india-and-eu-sign-trade-deal-covering-2-billion-people?traffic_source=rss",
    "source": "Al Jazeera"
   },
-  "nigeria-1": {
+  "india-6": {
+   "text": "‘A historic turning point’ in India-EU relations, says Modi as FTA is signed",
+   "url": "https://www.thehindu.com/news/national/a-historic-turning-point-in-india-eu-relations-says-modi-as-fta-is-signed/article71824303.ece",
+   "source": "The Hindu"
+  },
+  "japan-1": {
+   "text": "Ruling coalition approves changes to Japan’s three key security documents",
+   "url": "https://www.japantimes.co.jp/news/2026/12/17/japan/politics/security-documents-preview/",
+   "source": "Japan Times"
+  },
+  "nigeria-9": {
    "text": "Enugu Air gets UK permission to resume London flights",
    "url": "https://www.premiumtimesng.com/news/top-news/933054-enugu-air-gets-uk-permission-to-resume-london-flights.html",
    "source": "Premium Times"
   },
-  "japan-1": {
-   "text": "Japan police arrest 5 men over soldier’s death in unsanctioned training",
-   "url": "https://www.scmp.com/news/asia/east-asia/article/3378422/japan-police-arrest-5-men-over-soldiers-death-unsanctioned-training",
-   "source": "SCMP"
-  },
-  "M:^VIX": {
-   "text": "VIX (fear gauge): 23.77 (-6.42% 1-day), +0.98% vs prev snapshot",
-   "source": "Yahoo Finance"
-  },
-  "china-1": {
-   "text": "China seeks stability in North Korea after Kim Jong-il’s death in 2011 – SCMP archive",
-   "url": "https://www.scmp.com/news/china/diplomacy/article/3378261/china-seeks-stability-north-korea-after-kim-jong-ils-death-2011-scmp-archive",
-   "source": "SCMP"
-  },
-  "china-2": {
-   "text": "How was Xi seen off in Miami after his private dinner with Trump?",
-   "url": "https://www.scmp.com/news/china/diplomacy/article/3378414/how-was-xi-seen-miami-after-his-private-dinner-trump",
-   "source": "SCMP"
+  "usa-1": {
+   "text": "Trump vetoes Epstein files bill minutes before deadline",
+   "url": "https://www.france24.com/en/americas/20261217-trump-vetoes-epstein-files-bill-minutes-before-deadline",
+   "source": "France 24"
   },
   "usa-3": {
-   "text": "Trump vetoes Epstein Bill",
+   "text": "Trump vetoes Epstein Bill minutes before midnight deadline",
    "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill?traffic_source=rss",
    "source": "Al Jazeera"
   },
-  "usa-4": {
-   "text": "Trump vetoes Epstein files bill minutes before deadline",
-   "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News"
+  "china-2": {
+   "text": "US congressional report flags Labubu in push for broader China forced-labour crackdown",
+   "url": "https://www.scmp.com/news/us/article/3378387/us-congressional-report-flags-labubu-push-broader-china-forced-labour-crackdown",
+   "source": "SCMP"
   },
-  "usa-11": {
+  "china-7": {
+   "text": "Liaoning sets record for China’s longest aircraft carrier deployment",
+   "url": "https://www.scmp.com/news/china/military/article/3378348/liaoning-sets-record-chinas-longest-aircraft-carrier-deployment",
+   "source": "SCMP"
+  },
+  "usa-8": {
    "text": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
    "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
    "source": "CNBC"
@@ -181,19 +176,19 @@
    "source": "BBC News"
   },
   "japan-2": {
-   "text": "Japanese police propose fitting GPS trackers to high-risk stalkers",
-   "url": "https://www.scmp.com/news/asia/southeast-asia/article/3378409/japanese-police-propose-fitting-gps-trackers-high-risk-stalkers",
+   "text": "Japan police arrest 5 men over soldier’s death in unsanctioned training",
+   "url": "https://www.scmp.com/news/asia/east-asia/article/3378422/japan-police-arrest-5-men-over-soldiers-death-unsanctioned-training",
    "source": "SCMP"
   },
-  "france-3": {
+  "france-1": {
    "text": "France’s top court rejects Marine Le Pen’s graft case challenge",
    "url": "https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge?traffic_source=rss",
    "source": "Al Jazeera"
   },
   "france-2": {
-   "text": "PSG beat Sundowns to retain Intercontinental Cup title",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/psg-beat-sundowns-to-retain-intercontinental-cup-title?traffic_source=rss",
-   "source": "Al Jazeera"
+   "text": "France's top court rejects Marine Le Pen appeal in embezzlement case",
+   "url": "https://www.dw.com/en/france-s-top-court-rejects-marine-le-pen-appeal-in-embezzlement-case/a-80246171?maca=en-rss-en-all-1573-rdf",
+   "source": "DW"
   },
   "india-1": {
    "text": "Indian national arrested in U.S. on charges of ‘human smuggling’",
@@ -205,24 +200,14 @@
    "url": "https://www.aljazeera.com/economy/2026/12/17/bbc-to-be-funded-by-all-uk-households-under-reduced-tv-licence-fee?traffic_source=rss",
    "source": "Al Jazeera"
   },
-  "uk-2": {
-   "text": "Far-right Tommy Robinson avoids jail for harassing journalists",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/far-right-tommy-robinson-avoids-jail-for-harassing-journalists?traffic_source=rss",
-   "source": "Al Jazeera"
-  },
-  "brazil-1": {
-   "text": "Brazil’s Indigenous leader Chief Raoni laid to rest in Amazon rainforest",
-   "url": "https://www.france24.com/en/americas/20261216-brazil-chief-raoni-amazon-funeral",
-   "source": "France 24"
-  },
-  "nigeria-2": {
+  "nigeria-10": {
    "text": "Academics, political leaders warn against escalating violence ahead of 2027 polls",
    "url": "https://www.premiumtimesng.com/news/more-news/933053-academics-political-leaders-warn-against-escalating-violence-ahead-of-2027-polls.html",
    "source": "Premium Times"
   },
-  "germany-1": {
-   "text": "Madrid celebrates Christmas with monumental nativity by José Luis Mayo in Retiro Park",
-   "url": "https://www.euronews.com/2026/12/17/madrid-celebrates-christmas-with-monumental-nativity-by-jose-luis-mayo-in-retiro-park",
+  "germany-7": {
+   "text": "Saxony-Anhalt initiates withdrawal from interstate broadcasting treaties",
+   "url": "https://www.euronews.com/2026/12/16/saxony-anhalt-parliament-backs-afd-move-to-quit-public-broadcasting-treaties",
    "source": "Euronews"
   }
  }
