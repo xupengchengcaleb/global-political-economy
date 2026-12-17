@@ -67,6 +67,10 @@ Return ONLY JSON: {"headline": string, "overview": [{"text": string}], "countrie
 "overview": 3-5 bullets on cross-country themes and the biggest market moves. "countries": 1-3 bullets per watchlist country, using every country id given. "gaps": things the sources could not tell you (e.g. why a market moved).`;
 const USER = `Today is ${date}. Previous snapshot: ${prevDate || "none (first run: do not describe changes over time)"}.\n\nFACTS\n${factsText}`;
 
+// Spend guard: one paid call per date. Re-running needs --force.
+if (!dry && !process.argv.includes("--force") && existsSync(new URL(`../data/briefs/${date}.json`, import.meta.url))) {
+  console.log(`brief for ${date} already exists; not calling the API again (use --force to regenerate)`); process.exit(0);
+}
 if (dry) { console.log(SYSTEM + "\n\n" + USER); console.log(`\n--- dry run: ${USER.length} chars, ${Object.keys(facts).length} facts`); process.exit(0); }
 const KEY = PROVIDER === "openai" ? process.env.OPENAI_API_KEY : process.env.ANTHROPIC_API_KEY;
 if (!KEY) throw new Error((PROVIDER === "openai" ? "OPENAI_API_KEY" : "ANTHROPIC_API_KEY") + " is not set (use --dry-run to inspect the prompt)");
