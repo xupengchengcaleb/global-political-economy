@@ -19,3 +19,5 @@ node scripts/fetch-snapshot.mjs
 ANTHROPIC_API_KEY=... node scripts/make-brief.mjs      # --dry-run prints the prompt without calling the API
 ```
 Market sparklines and change are now 1-day (15-minute bars).
+
+Site headlines: `node scripts/fetch-headlines.mjs` writes `js/headlines.js` (all countries, ~20 outlets, rebuilt daily). The Worker's news is only a fallback for countries with no curated headlines.

@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Global Political Economy</title>
-<link rel="stylesheet" href="css/style.css?v=20261216"></head>
+<link rel="stylesheet" href="css/style.css?v=20261217"></head>
 <body>
 <div id="top"></div>
 <main class="wrap">
@@ -48,7 +48,7 @@
   </section>
 </main>
 <div id="foot"></div>
-<script src="js/config.js?v=20261216"></script><script src="js/world.js?v=20261216"></script><script src="js/data.js?v=20261216"></script><script src="js/live.js?v=20261216"></script><script src="js/markets.js?v=20261216"></script><script src="js/conflicts.js?v=20261216"></script><script src="js/brief.js?v=20261216"></script><script src="js/app.js?v=20261216"></script>
+<script src="js/config.js?v=20261217"></script><script src="js/world.js?v=20261217"></script><script src="js/data.js?v=20261217"></script><script src="js/live.js?v=20261217"></script><script src="js/markets.js?v=20261217"></script><script src="js/conflicts.js?v=20261217"></script><script src="js/headlines.js?v=20261217"></script><script src="js/brief.js?v=20261217"></script><script src="js/app.js?v=20261217"></script>
 <script>
 $("#top").outerHTML = topbar("home"); wireSearch();
 $("#foot").outerHTML = footer();
@@ -116,15 +116,18 @@ $("#rank").innerHTML = biggest.map(c => {
 const TYPES = ["All", "Geopolitics", "Politics", "Economy", "Problem", "Breakthrough"];
 let cur = "All";
 function renderFeed() {
-  const all = COUNTRIES.flatMap(c => c.news.map(n => ({ n, c })))
+  // all tracked countries; one story appears once, and no outlet may fill more than 6 slots
+  const seenU = new Set(), perSrc = {};
+  const all = ALL.flatMap(c => c.news.map(n => ({ n, c })))
     .sort((a, b) => (b.n.date ? +new Date(b.n.date) : 0) - (a.n.date ? +new Date(a.n.date) : 0));
   $("#filters").innerHTML = TYPES.map(t => `<button class="${t === cur ? "on" : ""}" data-t="${t}">${t}</button>`).join("")
-    + `<span class="mini" style="align-self:center;margin-left:auto">${window.NEWS_LIVE ? `<span class="dot"></span>Live headlines, refreshed hourly · updated ${new Date(NEWS_LIVE).toLocaleTimeString()}` : "Sample entries (live feed not connected)"}</span>`;
-  $("#feed").innerHTML = all.filter(x => cur === "All" || x.n.type === cur).slice(0, 40).map(x => newsCard(x.n, x.c)).join("") || `<p class="mini">Nothing in this category.</p>`;
+    + `<span class="mini" style="align-self:center;margin-left:auto">${window.NEWS_LIVE ? (window.NEWS_SRC === "snapshot" ? `<span class="dot"></span>Headlines from ${NEWS_OUTLETS} outlets, refreshed daily · updated ${new Date(NEWS_LIVE).toLocaleString()}` : `<span class="dot"></span>Live headlines, refreshed hourly · updated ${new Date(NEWS_LIVE).toLocaleTimeString()}`) : "Sample entries (live feed not connected)"}</span>`;
+  $("#feed").innerHTML = all.filter(x => cur === "All" || x.n.type === cur)
+    .filter(x => { const k = x.n.url || x.n.head; if (seenU.has(k)) return false; seenU.add(k); return !x.n.source || (perSrc[x.n.source] = (perSrc[x.n.source] || 0) + 1) <= 6; }).slice(0, 40).map(x => newsCard(x.n, x.c)).join("") || `<p class="mini">Nothing in this category.</p>`;
 }
 $("#filters").addEventListener("click", e => { const t = e.target.dataset.t; if (t) { cur = t; renderFeed(); } });
 renderFeed();
-poll(async () => { liveNews(await api("/news")); renderFeed(); }, NEWS_MS);
+poll(async () => { liveNews(await api("/news")); renderFeed(); }, NEWS_MS);   // fallback for the 10 full profiles only if no curated headlines
 
 // Comparison table (sortable)
 let sortK = "gdp", dir = -1;

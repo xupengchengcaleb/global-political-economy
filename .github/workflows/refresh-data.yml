@@ -22,6 +22,9 @@ jobs:
         continue-on-error: true   # unofficial Yahoo endpoint: keep last good snapshot if it fails
       - run: node scripts/fetch-imf.mjs
         continue-on-error: true   # keep last good IMF data if the API is down
+      - name: Rebuild site headlines (all countries, curated outlets)
+        run: node scripts/fetch-headlines.mjs
+        continue-on-error: true
       - name: Save today's snapshot (headlines, odds, quotes)
         run: node scripts/fetch-snapshot.mjs
       - name: Write the daily brief
@@ -41,5 +44,5 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add js/markets.js js/live.js js/brief.js data/
+          git add js/markets.js js/live.js js/brief.js js/headlines.js data/
           git diff --cached --quiet || (git commit -m "Daily refresh: markets, snapshot, brief" && git push)

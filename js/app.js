@@ -46,7 +46,7 @@ const MARKET_MS = 60 * 1000, NEWS_MS = 60 * 60 * 1000;
 function liveNews(data) {
   COUNTRIES.forEach(c => {
     const items = data.countries[c.id];
-    if (items && items.length) c.news = items;
+    if (items && items.length && !c.fromSnapshot) c.news = items;
   });
   window.NEWS_LIVE = data.asof;
 }
@@ -192,6 +192,12 @@ window.ALL = WORLD.map(w => {
     summary: p ? p.summary : `${w.name} is in ${w.region}. This page shows live macro data from the IMF, current headlines and prediction markets.`
   };
 });
+// Curated headlines (scripts/fetch-headlines.mjs, rebuilt daily from ~20 outlets). The Worker is only a fallback for countries without any.
+(function mergeHeadlines() {
+  const H = window.HEADLINES; if (!H) return;
+  ALL.forEach(c => { const it = H.items[c.id]; if (it && it.length) { c.news = it; c.fromSnapshot = true; } });
+  window.NEWS_LIVE = H.asof; window.NEWS_SRC = "snapshot"; window.NEWS_OUTLETS = H.feeds.length;
+})();
 const byId = id => ALL.find(c => c.id === id);
 // stat value or an em dash when the indicator isn't available
 const statVal = (c, d) => (c.stats[d.k] == null ? "—" : d.fmt(c.stats[d.k]));
