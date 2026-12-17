@@ -72,12 +72,16 @@ if (!dry && !process.argv.includes("--force") && existsSync(new URL(`../data/bri
   console.log(`brief for ${date} already exists; not calling the API again (use --force to regenerate)`); process.exit(0);
 }
 if (dry) { console.log(SYSTEM + "\n\n" + USER); console.log(`\n--- dry run: ${USER.length} chars, ${Object.keys(facts).length} facts`); process.exit(0); }
-const KEY = PROVIDER === "openai" ? process.env.OPENAI_API_KEY : process.env.ANTHROPIC_API_KEY;
+const KEY = process.argv.includes("--from-file") ? "n/a" : PROVIDER === "openai" ? process.env.OPENAI_API_KEY : process.env.ANTHROPIC_API_KEY;
 if (!KEY) throw new Error((PROVIDER === "openai" ? "OPENAI_API_KEY" : "ANTHROPIC_API_KEY") + " is not set (use --dry-run to inspect the prompt)");
 
 const t0 = Date.now();
+// --from-file <brief.json>: run the same checks and outputs on a brief written elsewhere (no API call, no cost).
+const fromFile = process.argv.includes("--from-file") ? process.argv[process.argv.indexOf("--from-file") + 1] : null;
 let raw, usage;
-if (PROVIDER === "openai") {
+if (fromFile) {
+  raw = readFileSync(fromFile, "utf8"); usage = {};
+} else if (PROVIDER === "openai") {
   const res = await fetch("https://api.openai.com/v1/chat/completions", {
     method: "POST", headers: { Authorization: "Bearer " + KEY, "content-type": "application/json" },
     body: JSON.stringify({ model: MODEL, max_completion_tokens: 4000, response_format: { type: "json_object" },
@@ -120,7 +124,7 @@ const checks = { bullets: bullets.length, uncited, badCites, unsupportedNums, si
   newsOutlets: new Set(Object.values(snap.countries).flatMap(c => c.news.map(n => n.source))).size };
 
 const used = new Set(bullets.flatMap(b => b.cites));
-const out = { date, prevDate, provider: PROVIDER, model: MODEL, generatedAt: new Date().toISOString(), usage: { ...usage, costUSD: +cost.toFixed(4), seconds: +secs.toFixed(1) },
+const out = { date, prevDate, provider: fromFile ? "manual" : PROVIDER, model: fromFile ? (json.model || "manual") : MODEL, generatedAt: new Date().toISOString(), usage: { ...usage, costUSD: +cost.toFixed(4), seconds: +secs.toFixed(1) },
   checks, ...json, sources: Object.fromEntries([...used].filter(i => facts[i]).map(i => [i, facts[i]])) };
 mkdirSync(new URL("../data/briefs/", import.meta.url), { recursive: true });
 writeFileSync(new URL(`../data/briefs/${date}.json`, import.meta.url), JSON.stringify(out, null, 1) + "\n");

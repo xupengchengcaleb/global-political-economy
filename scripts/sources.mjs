@@ -63,7 +63,7 @@ export const WATCHLIST = {
   france:  { name: "France",         region: "Western Europe",     aliases: ["France", "French", "Paris", "Macron", "Élysée"] },
   india:   { name: "India",          region: "South Asia",         aliases: ["India", "Indian", "New Delhi", "Modi", "rupee"] },
   uk:      { name: "United Kingdom", region: "Western Europe",     aliases: ["United Kingdom", "UK", "Britain", "British", "London", "Downing Street", "Bank of England", "Starmer"] },
-  brazil:  { name: "Brazil",         region: "South America",      aliases: ["Brazil", "Brazilian", "Brasília", "Lula", "real"] },
+  brazil:  { name: "Brazil",         region: "South America",      aliases: ["Brazil", "Brazilian", "Brasília", "Lula"] },
   nigeria: { name: "Nigeria",        region: "Sub-Saharan Africa", aliases: ["Nigeria", "Nigerian", "Abuja", "Lagos", "Tinubu", "naira"] },
   germany: { name: "Germany",        region: "Western Europe",     aliases: ["Germany", "German", "Berlin", "Bundesbank", "Merz", "Bundestag"] }
 };
@@ -79,7 +79,8 @@ export function decode(s) {
   return String(s || "")
     .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1")
     .replace(/&(lt|gt|quot|apos|amp|nbsp|#39);/g, m => ENT[m])
-    .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n));
+    .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n))
+    .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)));
 }
 export function stripHtml(s) {
   // decode twice: some feeds entity-encode their HTML (&lt;img ...&gt;) inside the description
