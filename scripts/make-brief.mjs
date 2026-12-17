@@ -63,8 +63,9 @@ Hard rules:
 5. Prefer items not marked [already in previous snapshot]; say what is new. Mention paywalled items only as headline signal.
 6. If a country has no meaningful items, write exactly: "Nothing material in today's sources."
 7. If only one outlet supports a claim, say "per <outlet>" in the sentence.
-Return ONLY JSON: {"headline": string, "overview": [{"text": string}], "countries": {"<country id>": [{"text": string}]}, "gaps": [string]}
-"overview": 3-5 bullets on cross-country themes and the biggest market moves. "countries": 1-3 bullets per watchlist country, using every country id given. "gaps": things the sources could not tell you (e.g. why a market moved).`;
+Return ONLY JSON in exactly this shape (example values):
+{"headline": "one line", "overview": [{"text": "S&P 500 rose 1.17% [M:^GSPC] while the DAX fell 1.27% [M:^GDAXI]."}], "countries": {"china": [{"text": "Per SCMP, ... [china-3]"}], "usa": [{"text": "... [usa-1][usa-2]"}]}, "gaps": ["what the sources could not tell you"]}
+Requirements: "overview" has 3-5 bullets. "countries" MUST contain EVERY country id listed in the FACTS block (${Object.keys(snap.countries).join(", ")}), each with 1-3 bullets; never skip a country. EVERY bullet, including each overview bullet, ends with at least one [id] citation. Never use "former", "ex-" or any title or status that is not stated in a cited item. Do not repeat a bullet.`;
 const USER = `Today is ${date}. Previous snapshot: ${prevDate || "none (first run: do not describe changes over time)"}.\n\nFACTS\n${factsText}`;
 
 // Spend guard: one paid call per date. Re-running needs --force.
@@ -106,12 +107,22 @@ if (fromFile) {
   raw = api.content.filter(b => b.type === "text").map(b => b.text).join("");
   usage = api.usage || {};
 }
+// keep the raw model output: it is evaluation evidence, and a parse failure then never wastes a paid call
+mkdirSync(new URL("../data/briefs/raw/", import.meta.url), { recursive: true });
+if (!fromFile) writeFileSync(new URL(`../data/briefs/raw/${date}.txt`, import.meta.url), raw);
 const json = JSON.parse(raw.slice(raw.indexOf("{"), raw.lastIndexOf("}") + 1));
+// Smaller models drift from the schema: accept strings or {text} and single objects, and fill missing parts.
+const asBullets = v => (Array.isArray(v) ? v : v == null ? [] : [v]).map(b => (typeof b === "string" ? { text: b } : { text: String(b.text ?? b.summary ?? b.bullet ?? "") })).filter(b => b.text);
+json.overview = asBullets(json.overview);
+json.countries = Object.fromEntries(Object.entries(json.countries || {}).map(([k, v]) => [k, asBullets(v)]));
+json.gaps = (Array.isArray(json.gaps) ? json.gaps : json.gaps ? [json.gaps] : []).map(String);
+json.headline = String(json.headline || "");
 const secs = (Date.now() - t0) / 1000;
 
 // ---- automatic checks (the manual review columns in log.csv are for you) ----
 const bullets = [...json.overview.map(b => ({ ...b, where: "overview" })), ...Object.entries(json.countries).flatMap(([id, bs]) => bs.map(b => ({ ...b, where: id })))];
 const factNums = new Set((factsText.match(/-?\d+(?:\.\d+)?/g) || []).map(Number));
+const missingCountries = Object.keys(snap.countries).filter(id => !(json.countries[id] || []).length);
 let badCites = 0, uncited = 0, unsupportedNums = 0, singleSource = 0;
 const outlets = new Set();
 for (const b of bullets) {
@@ -125,7 +136,7 @@ for (const b of bullets) {
   for (const n of nums) if (!factNums.has(n) && !factNums.has(-n) && ![...factNums].some(f => Math.abs(Math.abs(f) - n) < 0.011)) unsupportedNums++;
 }
 const cost = ((usage.input_tokens || 0) * PRICE_IN + (usage.output_tokens || 0) * PRICE_OUT) / 1e6;
-const checks = { bullets: bullets.length, uncited, badCites, unsupportedNums, singleSource, distinctSources: outlets.size,
+const checks = { bullets: bullets.length, missingCountries: missingCountries.length, uncited, badCites, unsupportedNums, singleSource, distinctSources: outlets.size,
   newsOutlets: new Set(Object.values(snap.countries).flatMap(c => c.news.map(n => n.source))).size };
 
 const used = new Set(bullets.flatMap(b => b.cites));
@@ -136,6 +147,6 @@ writeFileSync(new URL(`../data/briefs/${date}.json`, import.meta.url), JSON.stri
 writeFileSync(new URL("../js/brief.js", import.meta.url), "window.BRIEF = " + JSON.stringify(out) + ";\n");
 
 const logUrl = new URL("../data/briefs/log.csv", import.meta.url);
-if (!existsSync(logUrl)) writeFileSync(logUrl, "date,model,input_tokens,output_tokens,cost_usd,seconds,bullets,uncited,bad_cites,unsupported_numbers,single_source,outlets_in_inputs,outlets_cited,manual_reviewed,manual_errors_found,manual_notes\n");
-appendFileSync(logUrl, [date, MODEL, usage.input_tokens, usage.output_tokens, cost.toFixed(4), secs.toFixed(1), checks.bullets, uncited, badCites, unsupportedNums, singleSource, checks.newsOutlets, checks.distinctSources, "", "", ""].join(",") + "\n");
+if (!existsSync(logUrl)) writeFileSync(logUrl, "date,model,input_tokens,output_tokens,cost_usd,seconds,bullets,missing_countries,uncited,bad_cites,unsupported_numbers,single_source,outlets_in_inputs,outlets_cited,manual_reviewed,manual_errors_found,manual_notes\n");
+appendFileSync(logUrl, [date, MODEL, usage.input_tokens, usage.output_tokens, cost.toFixed(4), secs.toFixed(1), checks.bullets, missingCountries.length, uncited, badCites, unsupportedNums, singleSource, checks.newsOutlets, checks.distinctSources, "", "", ""].join(",") + "\n");
 console.log(`brief ${date}:`, checks, `cost $${cost.toFixed(4)} in ${secs.toFixed(1)}s`);

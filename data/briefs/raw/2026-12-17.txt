@@ -1,0 +1,53 @@
+{
+  "headline": "Market Movements and Political Updates",
+  "overview": [
+    "S&P 500 rose 1.17% [M:^GSPC], while the DAX fell 1.27% [M:^GDAXI].",
+    "India and the EU signed a landmark free trade agreement covering 2 billion people [india-3].",
+    "Enugu Air resumed its London operations but faces concerns from UK authorities [nigeria-1].",
+    "Japanese police arrested five military members in connection with a soldier's death [japan-1].",
+    "VIX (fear gauge) fell 6.42% [M:^VIX], indicating reduced investor anxiety."
+  ],
+  "countries": {
+    "china": [
+      "China seeks stability in North Korea amid political transitions [china-1].",
+      "Chinese President Xi Jinping returned to Beijing after attending a private dinner in Miami with US President Trump [china-2]."
+    ],
+    "usa": [
+      "Trump vetoed a bill regarding files related to Jeffrey Epstein [usa-3][usa-4].",
+      "The Senate passed a bill banning Chinese automakers in the U.S. through at least 2042 [usa-11]."
+    ],
+    "russia": [
+      "UK documents reveal Tony Blair's interest in building relations with Putin in 1999 [russia-1].",
+      "Vulnerable girls have been groomed by Russia to poison Ukrainian soldiers, involving around 60 victims [russia-2]."
+    ],
+    "japan": [
+      "Police arrested five men over a soldier’s death in unsanctioned training [japan-1].",
+      "Japanese police proposed GPS trackers for known high-risk stalkers [japan-2]."
+    ],
+    "france": [
+      "France’s top court rejected Marine Le Pen’s graft case challenge [france-3].",
+      "Paris Saint-Germain retained their Intercontinental Cup title by defeating Sundowns [france-2]."
+    ],
+    "india": [
+      "An Indian national was arrested in the U.S. on charges of human smuggling [india-1].",
+      "India's trade agreement with the EU signifies a milestone in bilateral relations [india-3]."
+    ],
+    "uk": [
+      "The BBC will now be funded by all UK households under a revised TV licence fee [uk-1].",
+      "Far-right activist Tommy Robinson has avoided jail after being found guilty of harassing journalists [uk-2]."
+    ],
+    "brazil": [
+      "Brazil's Indigenous leader Chief Raoni was laid to rest in the Amazon following a significant life of advocacy [brazil-1]."
+    ],
+    "nigeria": [
+      "Political leaders in Nigeria have warned against escalating violence ahead of the 2027 elections [nigeria-2].",
+      "Enugu Air resumed flights to London but is facing regulatory scrutiny [nigeria-1]."
+    ],
+    "germany": [
+      "A monumental nativity scene by José Luis Mayo is being celebrated in Madrid and has been honoured in Germany [germany-1]."
+    ]
+  },
+  "gaps": [
+    "No new updates from Brazil, which has faced significant political developments recently."
+  ]
+}

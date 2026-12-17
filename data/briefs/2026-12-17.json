@@ -1,0 +1,229 @@
+{
+ "date": "2026-12-17",
+ "prevDate": "2026-12-16",
+ "provider": "openai",
+ "model": "gpt-4o-mini",
+ "generatedAt": "2026-12-17T05:45:05.001Z",
+ "usage": {
+  "input_tokens": 12201,
+  "output_tokens": 689,
+  "costUSD": 0.0022,
+  "seconds": 11
+ },
+ "checks": {
+  "bullets": 23,
+  "missingCountries": 0,
+  "uncited": 0,
+  "badCites": 0,
+  "unsupportedNums": 0,
+  "singleSource": 17,
+  "distinctSources": 9,
+  "newsOutlets": 14
+ },
+ "headline": "Market Movements and Political Updates",
+ "overview": [
+  {
+   "text": "S&P 500 rose 1.17% [M:^GSPC], while the DAX fell 1.27% [M:^GDAXI]."
+  },
+  {
+   "text": "India and the EU signed a landmark free trade agreement covering 2 billion people [india-3]."
+  },
+  {
+   "text": "Enugu Air resumed its London operations but faces concerns from UK authorities [nigeria-1]."
+  },
+  {
+   "text": "Japanese police arrested five military members in connection with a soldier's death [japan-1]."
+  },
+  {
+   "text": "VIX (fear gauge) fell 6.42% [M:^VIX], indicating reduced investor anxiety."
+  }
+ ],
+ "countries": {
+  "china": [
+   {
+    "text": "China seeks stability in North Korea amid political transitions [china-1]."
+   },
+   {
+    "text": "Chinese President Xi Jinping returned to Beijing after attending a private dinner in Miami with US President Trump [china-2]."
+   }
+  ],
+  "usa": [
+   {
+    "text": "Trump vetoed a bill regarding files related to Jeffrey Epstein [usa-3][usa-4]."
+   },
+   {
+    "text": "The Senate passed a bill banning Chinese automakers in the U.S. through at least 2042 [usa-11]."
+   }
+  ],
+  "russia": [
+   {
+    "text": "UK documents reveal Tony Blair's interest in building relations with Putin in 1999 [russia-1]."
+   },
+   {
+    "text": "Vulnerable girls have been groomed by Russia to poison Ukrainian soldiers, involving around 60 victims [russia-2]."
+   }
+  ],
+  "japan": [
+   {
+    "text": "Police arrested five men over a soldier’s death in unsanctioned training [japan-1]."
+   },
+   {
+    "text": "Japanese police proposed GPS trackers for known high-risk stalkers [japan-2]."
+   }
+  ],
+  "france": [
+   {
+    "text": "France’s top court rejected Marine Le Pen’s graft case challenge [france-3]."
+   },
+   {
+    "text": "Paris Saint-Germain retained their Intercontinental Cup title by defeating Sundowns [france-2]."
+   }
+  ],
+  "india": [
+   {
+    "text": "An Indian national was arrested in the U.S. on charges of human smuggling [india-1]."
+   },
+   {
+    "text": "India's trade agreement with the EU signifies a milestone in bilateral relations [india-3]."
+   }
+  ],
+  "uk": [
+   {
+    "text": "The BBC will now be funded by all UK households under a revised TV licence fee [uk-1]."
+   },
+   {
+    "text": "Far-right activist Tommy Robinson has avoided jail after being found guilty of harassing journalists [uk-2]."
+   }
+  ],
+  "brazil": [
+   {
+    "text": "Brazil's Indigenous leader Chief Raoni was laid to rest in the Amazon following a significant life of advocacy [brazil-1]."
+   }
+  ],
+  "nigeria": [
+   {
+    "text": "Political leaders in Nigeria have warned against escalating violence ahead of the 2027 elections [nigeria-2]."
+   },
+   {
+    "text": "Enugu Air resumed flights to London but is facing regulatory scrutiny [nigeria-1]."
+   }
+  ],
+  "germany": [
+   {
+    "text": "A monumental nativity scene by José Luis Mayo is being celebrated in Madrid and has been honoured in Germany [germany-1]."
+   }
+  ]
+ },
+ "gaps": [
+  "No new updates from Brazil, which has faced significant political developments recently."
+ ],
+ "sources": {
+  "M:^GSPC": {
+   "text": "S&P 500: 6974.08 (+1.17% 1-day), +0.00% vs prev snapshot",
+   "source": "Yahoo Finance"
+  },
+  "M:^GDAXI": {
+   "text": "DAX: 24823.37 (-1.27% 1-day), +0.00% vs prev snapshot",
+   "source": "Yahoo Finance"
+  },
+  "india-3": {
+   "text": "India and EU sign trade deal covering 2 billion people",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/india-and-eu-sign-trade-deal-covering-2-billion-people?traffic_source=rss",
+   "source": "Al Jazeera"
+  },
+  "nigeria-1": {
+   "text": "Enugu Air gets UK permission to resume London flights",
+   "url": "https://www.premiumtimesng.com/news/top-news/933054-enugu-air-gets-uk-permission-to-resume-london-flights.html",
+   "source": "Premium Times"
+  },
+  "japan-1": {
+   "text": "Japan police arrest 5 men over soldier’s death in unsanctioned training",
+   "url": "https://www.scmp.com/news/asia/east-asia/article/3378422/japan-police-arrest-5-men-over-soldiers-death-unsanctioned-training",
+   "source": "SCMP"
+  },
+  "M:^VIX": {
+   "text": "VIX (fear gauge): 23.77 (-6.42% 1-day), +0.98% vs prev snapshot",
+   "source": "Yahoo Finance"
+  },
+  "china-1": {
+   "text": "China seeks stability in North Korea after Kim Jong-il’s death in 2011 – SCMP archive",
+   "url": "https://www.scmp.com/news/china/diplomacy/article/3378261/china-seeks-stability-north-korea-after-kim-jong-ils-death-2011-scmp-archive",
+   "source": "SCMP"
+  },
+  "china-2": {
+   "text": "How was Xi seen off in Miami after his private dinner with Trump?",
+   "url": "https://www.scmp.com/news/china/diplomacy/article/3378414/how-was-xi-seen-miami-after-his-private-dinner-trump",
+   "source": "SCMP"
+  },
+  "usa-3": {
+   "text": "Trump vetoes Epstein Bill",
+   "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill?traffic_source=rss",
+   "source": "Al Jazeera"
+  },
+  "usa-4": {
+   "text": "Trump vetoes Epstein files bill minutes before deadline",
+   "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News"
+  },
+  "usa-11": {
+   "text": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
+   "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+   "source": "CNBC"
+  },
+  "russia-1": {
+   "text": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+   "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News"
+  },
+  "russia-2": {
+   "text": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+   "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News"
+  },
+  "japan-2": {
+   "text": "Japanese police propose fitting GPS trackers to high-risk stalkers",
+   "url": "https://www.scmp.com/news/asia/southeast-asia/article/3378409/japanese-police-propose-fitting-gps-trackers-high-risk-stalkers",
+   "source": "SCMP"
+  },
+  "france-3": {
+   "text": "France’s top court rejects Marine Le Pen’s graft case challenge",
+   "url": "https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge?traffic_source=rss",
+   "source": "Al Jazeera"
+  },
+  "france-2": {
+   "text": "PSG beat Sundowns to retain Intercontinental Cup title",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/psg-beat-sundowns-to-retain-intercontinental-cup-title?traffic_source=rss",
+   "source": "Al Jazeera"
+  },
+  "india-1": {
+   "text": "Indian national arrested in U.S. on charges of ‘human smuggling’",
+   "url": "https://www.thehindu.com/news/international/indian-national-arrested-in-us-on-charges-of-human-smuggling/article71825753.ece",
+   "source": "The Hindu"
+  },
+  "uk-1": {
+   "text": "BBC to be funded by all UK households under reduced TV licence fee",
+   "url": "https://www.aljazeera.com/economy/2026/12/17/bbc-to-be-funded-by-all-uk-households-under-reduced-tv-licence-fee?traffic_source=rss",
+   "source": "Al Jazeera"
+  },
+  "uk-2": {
+   "text": "Far-right Tommy Robinson avoids jail for harassing journalists",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/far-right-tommy-robinson-avoids-jail-for-harassing-journalists?traffic_source=rss",
+   "source": "Al Jazeera"
+  },
+  "brazil-1": {
+   "text": "Brazil’s Indigenous leader Chief Raoni laid to rest in Amazon rainforest",
+   "url": "https://www.france24.com/en/americas/20261216-brazil-chief-raoni-amazon-funeral",
+   "source": "France 24"
+  },
+  "nigeria-2": {
+   "text": "Academics, political leaders warn against escalating violence ahead of 2027 polls",
+   "url": "https://www.premiumtimesng.com/news/more-news/933053-academics-political-leaders-warn-against-escalating-violence-ahead-of-2027-polls.html",
+   "source": "Premium Times"
+  },
+  "germany-1": {
+   "text": "Madrid celebrates Christmas with monumental nativity by José Luis Mayo in Retiro Park",
+   "url": "https://www.euronews.com/2026/12/17/madrid-celebrates-christmas-with-monumental-nativity-by-jose-luis-mayo-in-retiro-park",
+   "source": "Euronews"
+  }
+ }
+}

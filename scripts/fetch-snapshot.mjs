@@ -59,7 +59,9 @@ function pickFor(id, c, feedData) {
   const seen = new Set(), picked = [];
   const all = feedsFor(id, c.region).flatMap(f => feedData[f] || []).filter(i => matchesCountry(i, c.aliases));
   // Feeds without dates (Nikkei) are stamped "now"; rank them after dated items and cap them so they cannot crowd out the rest.
-  all.sort((a, b) => (!!FEEDS[a.feed].nodate - !!FEEDS[b.feed].nodate) || b.date - a.date);
+  // Headlines that name the country rank above ones that only mention it in passing.
+  const inHead = i => (aliasRegex(c.aliases).test(i.head) ? 0 : 1);
+  all.sort((a, b) => (!!FEEDS[a.feed].nodate - !!FEEDS[b.feed].nodate) || inHead(a) - inHead(b) || b.date - a.date);
   let undated = 0;
   for (const i of all) {
     if (FEEDS[i.feed].nodate && ++undated > 3) continue;

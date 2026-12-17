@@ -23,12 +23,12 @@ jobs:
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          OPENAI_BASE_URL: ${{ vars.OPENAI_BASE_URL }}
+          OPENAI_BASE_URL: https://cbsai.business.columbia.edu/api/v1
           BRIEF_AUTH_HEADER: ${{ vars.BRIEF_AUTH_HEADER }}
           BRIEF_JSON_MODE: ${{ vars.BRIEF_JSON_MODE }}
-          BRIEF_MODEL: ${{ vars.BRIEF_MODEL }}
-          PRICE_IN_PER_MTOK: ${{ vars.PRICE_IN_PER_MTOK }}
-          PRICE_OUT_PER_MTOK: ${{ vars.PRICE_OUT_PER_MTOK }}
+          BRIEF_MODEL: gpt-4o-mini
+          PRICE_IN_PER_MTOK: 0.15   # assumed gpt-4o-mini list price, unverified; the school pays
+          PRICE_OUT_PER_MTOK: 0.60
         run: |
           if [ -n "$OPENAI_API_KEY$ANTHROPIC_API_KEY" ]; then node scripts/make-brief.mjs; else echo "no API key, skipping brief"; fi
         continue-on-error: true
