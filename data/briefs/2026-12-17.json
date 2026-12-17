@@ -3,92 +3,94 @@
  "prevDate": "2026-12-16",
  "provider": "openai",
  "model": "gpt-4o-mini",
- "generatedAt": "2026-12-17T05:49:04.373Z",
+ "generatedAt": "2026-12-17T06:20:31.433Z",
  "usage": {
   "input_tokens": 11959,
-  "output_tokens": 724,
-  "costUSD": 0.0022,
-  "seconds": 12.7
+  "output_tokens": 792,
+  "costUSD": 0.0023,
+  "seconds": 12.8
  },
  "checks": {
-  "bullets": 21,
+  "bullets": 23,
+  "dropped": 2,
+  "countryMismatch": 1,
+  "statusMismatch": 0,
   "missingCountries": 0,
   "uncited": 0,
-  "badCites": 0,
+  "badCites": 1,
   "unsupportedNums": 0,
-  "singleSource": 12,
+  "singleSource": 13,
   "distinctSources": 11,
   "newsOutlets": 16
  },
- "headline": "Political and Economic Updates Across Major Economies",
+ "headline": "Political and economic updates for December 17, 2026",
  "overview": [
   {
-   "text": "The S&P 500 rose 1.17% [M:^GSPC], while the DAX fell 1.27% [M:^GDAXI]."
+   "text": "S&P 500 rose 1.17% [M:^GSPC] while the FTSE 100 fell 1.02% [M:^FTSE] and the DAX declined 1.27% [M:^GDAXI]."
   },
   {
-   "text": "China and the EU signed a landmark free trade agreement covering about two billion people [india-3][india-6]."
+   "text": "Trump vetoed the Epstein files bill before the deadline, which would have released more information related to Epstein's case [usa-1][usa-3]."
   },
   {
-   "text": "Japan's ruling coalition approved significant changes to key security documents, ahead of schedule [japan-1]."
+   "text": "China's Liaoning aircraft carrier has set a record for its longest deployment at sea since mid-October, focusing on personnel endurance [china-7]."
   },
   {
-   "text": "In Nigeria, Enugu Air has resumed London flights amidst regulatory scrutiny [nigeria-9]."
+   "text": "India and the EU signed a significant trade agreement, termed by Modi as a 'historic turning point' for relations, covering approximately two billion people [india-3][india-6]."
   },
   {
-   "text": "Former President Trump's veto of the Epstein Files Transparency Act has sparked controversy [usa-1][usa-3]."
+   "text": "Japan is implementing changes to its key security documents amid escalating regional tensions [japan-1]."
   }
  ],
  "countries": {
   "china": [
    {
-    "text": "A US congressional report has flagged potential forced labor linked to viral consumer goods from China, calling for tighter import restrictions [china-2]."
-   },
-   {
-    "text": "China's Liaoning aircraft carrier has set a record for the longest deployment, staying at sea for at least two months [china-7]."
+    "text": "China's Liaoning sets a record for the longest aircraft carrier deployment at sea since mid-October [china-7]."
    }
   ],
   "usa": [
    {
-    "text": "Trump vetoed the Epstein Files Transparency Act, which would have allowed more files regarding Jeffrey Epstein to be released [usa-1][usa-3]."
+    "text": "Trump vetoed the Epstein files bill shortly before the deadline, which aimed to make more files regarding Epstein available [usa-1][usa-3]."
    },
    {
-    "text": "The Senate passed a bill banning Chinese automakers in the U.S. until at least 2042 [usa-8]."
+    "text": "Nvidia's CEO Huang acknowledged he had more relationships with foreign nationals than previously disclosed during a congressional hearing [usa-2]."
+   },
+   {
+    "text": "The Senate passed a bill banning Chinese automakers in the U.S. through at least 2042, restricting certain technologies [usa-8]."
    }
   ],
   "russia": [
    {
-    "text": "New files reveal that former Prime Minister Tony Blair was keen to build a relationship with Putin [russia-1]."
+    "text": "New files reveal Tony Blair's efforts to build a relationship with Putin from 1999 [russia-1]."
    },
    {
-    "text": "Vulnerable Ukrainian soldiers have reportedly been groomed by Russian operatives to poison their compatriots [russia-2]."
+    "text": "Vulnerable girls in Ukraine have reportedly been groomed by Russia to poison soldiers [russia-2]."
    }
   ],
   "japan": [
    {
-    "text": "Japan's ruling coalition has approved changes to three key security documents to bolster national defense and deter threats [japan-1]."
+    "text": "Japan's ruling coalition approved changes to three key security documents to strengthen deterrence in response to regional threats [japan-1]."
    },
    {
-    "text": "Five individuals were arrested in connection to the death of a Japanese soldier during unsanctioned training [japan-2]."
+    "text": "Japan police arrested five military members over the death of a soldier during unsanctioned training [japan-2]."
    }
   ],
   "france": [
    {
-    "text": "France's top court rejected Marine Le Pen's appeal regarding her embezzlement conviction, which could impact her upcoming campaign [france-1][france-2]."
+    "text": "France’s top court rejected Marine Le Pen's challenge in a graft case, impacting her campaign ahead of the presidential election [france-1][france-2]."
+   },
+   {
+    "text": "PSG won the Intercontinental Cup title against Sundowns, defending their championship [france-10]."
    }
   ],
   "india": [
    {
-    "text": "India and the EU signed a historic trade agreement covering two billion people, enhancing economic ties between the regions [india-3][india-6]."
+    "text": "India and the EU have signed a landmark free trade agreement, covering a market of two billion people [india-3][india-6]."
    },
    {
-    "text": "An Indian national has been arrested in the U.S. on charges of human smuggling [india-1]."
+    "text": "An Indian national has been arrested in the U.S. on human smuggling charges [india-1]."
    }
   ],
-  "uk": [
-   {
-    "text": "The BBC will now be funded by all UK households under a reduced TV license fee structure, replacing the old system [uk-1]."
-   }
-  ],
+  "uk": [],
   "brazil": [
    {
     "text": "Nothing material in today's sources."
@@ -96,119 +98,135 @@
   ],
   "nigeria": [
    {
-    "text": "Nigeria's Enugu Air has received UK permission to resume flights to London following a code-share agreement issue [nigeria-9]."
+    "text": "Nigeria's authorities have detained or charged at least 18 journalists under its amended Cybercrimes Act since February 2024 [nigeria-1]."
    },
    {
-    "text": "Academics and political leaders in Nigeria have warned against escalating violence as the country prepares for the 2027 elections [nigeria-10]."
+    "text": "Enugu Air has resumed its flights to London after receiving UK regulatory approval [nigeria-9]."
    }
   ],
   "germany": [
    {
-    "text": "Saxony-Anhalt's state parliament is moving to withdraw from interstate broadcasting treaties, impacting media regulations [germany-7]."
+    "text": "Nothing material in today's sources."
    }
   ]
  },
  "gaps": [
-  "Details on market impacts related to specific events, such as the Trump veto, remain unclear."
+  "No updates on Brazil or Germany in today's sources."
  ],
  "sources": {
   "M:^GSPC": {
    "text": "S&P 500: 6974.08 (+1.17% 1-day), +0.00% vs prev snapshot",
    "source": "Yahoo Finance"
   },
+  "M:^FTSE": {
+   "text": "FTSE 100: 10496.61 (-1.02% 1-day), +0.00% vs prev snapshot",
+   "source": "Yahoo Finance"
+  },
   "M:^GDAXI": {
    "text": "DAX: 24823.37 (-1.27% 1-day), +0.00% vs prev snapshot",
    "source": "Yahoo Finance"
   },
-  "india-3": {
-   "text": "India and EU sign trade deal covering 2 billion people",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/india-and-eu-sign-trade-deal-covering-2-billion-people?traffic_source=rss",
-   "source": "Al Jazeera"
-  },
-  "india-6": {
-   "text": "‘A historic turning point’ in India-EU relations, says Modi as FTA is signed",
-   "url": "https://www.thehindu.com/news/national/a-historic-turning-point-in-india-eu-relations-says-modi-as-fta-is-signed/article71824303.ece",
-   "source": "The Hindu"
-  },
-  "japan-1": {
-   "text": "Ruling coalition approves changes to Japan’s three key security documents",
-   "url": "https://www.japantimes.co.jp/news/2026/12/17/japan/politics/security-documents-preview/",
-   "source": "Japan Times"
-  },
-  "nigeria-9": {
-   "text": "Enugu Air gets UK permission to resume London flights",
-   "url": "https://www.premiumtimesng.com/news/top-news/933054-enugu-air-gets-uk-permission-to-resume-london-flights.html",
-   "source": "Premium Times"
-  },
   "usa-1": {
    "text": "Trump vetoes Epstein files bill minutes before deadline",
+   "full": "Trump vetoes Epstein files bill minutes before deadline The Epstein Files Transparency Act II was set to automatically passed into law early Thursday before President Donald Trump vetoed the bill that was overwhelmingly approved by Congress. The bill calls for the release of more files on the late convicted sex offender Jeffrey Epstein.",
    "url": "https://www.france24.com/en/americas/20261217-trump-vetoes-epstein-files-bill-minutes-before-deadline",
    "source": "France 24"
   },
   "usa-3": {
    "text": "Trump vetoes Epstein Bill minutes before midnight deadline",
+   "full": "Trump vetoes Epstein Bill minutes before midnight deadline The bill would have allowed victims of Epstein the right to obtain full records about themselves, including FBI reports.",
    "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill?traffic_source=rss",
    "source": "Al Jazeera"
   },
-  "china-2": {
-   "text": "US congressional report flags Labubu in push for broader China forced-labour crackdown",
-   "url": "https://www.scmp.com/news/us/article/3378387/us-congressional-report-flags-labubu-push-broader-china-forced-labour-crackdown",
-   "source": "SCMP"
-  },
   "china-7": {
    "text": "Liaoning sets record for China’s longest aircraft carrier deployment",
+   "full": "Liaoning sets record for China’s longest aircraft carrier deployment The Liaoning has set a record for the longest deployment by a Chinese aircraft carrier, spending at least two months at sea since mid-October. Military analysts said the deployment was mainly designed to test the psychological limits of the personnel on board, a lesson drawn from the USS Abraham Lincoln’s 265 consecutive days at sea during the Iran war. That lengthy deployment underscored the psyc",
    "url": "https://www.scmp.com/news/china/military/article/3378348/liaoning-sets-record-chinas-longest-aircraft-carrier-deployment",
    "source": "SCMP"
   },
+  "india-3": {
+   "text": "India and EU sign trade deal covering 2 billion people",
+   "full": "India and EU sign trade deal covering 2 billion people India and the European Union have signed a landmark free trade agreement covering a market of two billion people.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/india-and-eu-sign-trade-deal-covering-2-billion-people?traffic_source=rss",
+   "source": "Al Jazeera"
+  },
+  "india-6": {
+   "text": "‘A historic turning point’ in India-EU relations, says Modi as FTA is signed",
+   "full": "‘A historic turning point’ in India-EU relations, says Modi as FTA is signed Deal will cover about two billion people and a quarter of global GDP; India joins €93.5 billion Horizon Europe programme; PM Modi says India and Europe working to bring world together",
+   "url": "https://www.thehindu.com/news/national/a-historic-turning-point-in-india-eu-relations-says-modi-as-fta-is-signed/article71824303.ece",
+   "source": "The Hindu"
+  },
+  "japan-1": {
+   "text": "Ruling coalition approves changes to Japan’s three key security documents",
+   "full": "Ruling coalition approves changes to Japan’s three key security documents The overhaul comes a year ahead of schedule as Tokyo seeks to bolster deterrence in a deteriorating regional security environment.",
+   "url": "https://www.japantimes.co.jp/news/2026/12/17/japan/politics/security-documents-preview/",
+   "source": "Japan Times"
+  },
+  "usa-2": {
+   "text": "Huang told Congress of more relationships with foreigners than previously disclosed",
+   "full": "Huang told Congress of more relationships with foreigners than previously disclosed Nvidia chief executive Jensen Huang acknowledged during a classified US congressional hearing having had relations with more foreign nationals than he had previously admitted, the BBC reported, after a source confirmed information first published by The New York Times.",
+   "url": "https://en.mercopress.com/2026/12/17/huang-told-congress-of-more-relationships-with-foreigners-than-previously-disclosed?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "source": "MercoPress"
+  },
   "usa-8": {
    "text": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
+   "full": "Senate passes bill banning Chinese automakers in U.S. through at least 2042 The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.",
    "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
    "source": "CNBC"
   },
   "russia-1": {
    "text": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+   "full": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
    "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News"
   },
   "russia-2": {
    "text": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+   "full": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children.",
    "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News"
   },
   "japan-2": {
    "text": "Japan police arrest 5 men over soldier’s death in unsanctioned training",
+   "full": "Japan police arrest 5 men over soldier’s death in unsanctioned training Police announced on Thursday they arrested one former member and four service members of Japan’s military in connection with the death of an army lieutenant in what officials say was an unsanctioned off-base training session that may have involved hazing. Nagano prefectural police said they arrested the five men on suspicion of assault in the case. Ryo Abe, a 35-year-old former soldier and busines",
    "url": "https://www.scmp.com/news/asia/east-asia/article/3378422/japan-police-arrest-5-men-over-soldiers-death-unsanctioned-training",
    "source": "SCMP"
   },
   "france-1": {
    "text": "France’s top court rejects Marine Le Pen’s graft case challenge",
+   "full": "France’s top court rejects Marine Le Pen’s graft case challenge Presidential candidate says she is willing to campaign with a 'ball and chain' around her ankle.",
    "url": "https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge?traffic_source=rss",
    "source": "Al Jazeera"
   },
   "france-2": {
    "text": "France's top court rejects Marine Le Pen appeal in embezzlement case",
+   "full": "France's top court rejects Marine Le Pen appeal in embezzlement case The decision is a setback for the far-right presidential front-runner ahead of next year's election. Le Pen wants her conviction last year over a fake jobs scam in the European Parliament overturned.",
    "url": "https://www.dw.com/en/france-s-top-court-rejects-marine-le-pen-appeal-in-embezzlement-case/a-80246171?maca=en-rss-en-all-1573-rdf",
    "source": "DW"
   },
+  "france-10": {
+   "text": "PSG beat Sundowns to retain Intercontinental Cup title",
+   "full": "PSG beat Sundowns to retain Intercontinental Cup title Paris Saint Germain have defended their Fifa Intercontinental Cup title after beating Sundowns in Doha.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/psg-beat-sundowns-to-retain-intercontinental-cup-title?traffic_source=rss",
+   "source": "Al Jazeera"
+  },
   "india-1": {
    "text": "Indian national arrested in U.S. on charges of ‘human smuggling’",
+   "full": "Indian national arrested in U.S. on charges of ‘human smuggling’ The accused coordinated border crossings with co-conspirators through encrypted messages",
    "url": "https://www.thehindu.com/news/international/indian-national-arrested-in-us-on-charges-of-human-smuggling/article71825753.ece",
    "source": "The Hindu"
   },
-  "uk-1": {
-   "text": "BBC to be funded by all UK households under reduced TV licence fee",
-   "url": "https://www.aljazeera.com/economy/2026/12/17/bbc-to-be-funded-by-all-uk-households-under-reduced-tv-licence-fee?traffic_source=rss",
-   "source": "Al Jazeera"
-  },
-  "nigeria-10": {
-   "text": "Academics, political leaders warn against escalating violence ahead of 2027 polls",
-   "url": "https://www.premiumtimesng.com/news/more-news/933053-academics-political-leaders-warn-against-escalating-violence-ahead-of-2027-polls.html",
+  "nigeria-1": {
+   "text": "How Nigeria’s cybercrime law keeps journalists in and out of jail",
+   "full": "How Nigeria’s cybercrime law keeps journalists in and out of jail Since Nigeria amended its Cybercrimes Act in February 2024, authorities have detained or charged at least 18 journalists over alleged violations of the law in connection with their work. The post How Nigeria’s cybercrime law keeps journalists in and out of jail appeared first on Premium Times Nigeria .",
+   "url": "https://www.premiumtimesng.com/news/headlines/933048-how-nigerias-cybercrime-law-keeps-journalists-in-and-out-of-jail.html",
    "source": "Premium Times"
   },
-  "germany-7": {
-   "text": "Saxony-Anhalt initiates withdrawal from interstate broadcasting treaties",
-   "url": "https://www.euronews.com/2026/12/16/saxony-anhalt-parliament-backs-afd-move-to-quit-public-broadcasting-treaties",
-   "source": "Euronews"
+  "nigeria-9": {
+   "text": "Enugu Air gets UK permission to resume London flights",
+   "full": "Enugu Air gets UK permission to resume London flights Enugu Air resumed its London operations on Thursday, but suffered a setback after UK authorities raised concerns regarding the airline’s code-share agreement with Omniblu The post Enugu Air gets UK permission to resume London flights appeared first on Premium Times Nigeria .",
+   "url": "https://www.premiumtimesng.com/news/top-news/933054-enugu-air-gets-uk-permission-to-resume-london-flights.html",
+   "source": "Premium Times"
   }
  }
 }

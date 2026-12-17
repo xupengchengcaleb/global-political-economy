@@ -1,54 +1,69 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Global Political Economy</title>
-<link rel="stylesheet" href="css/style.css?v=20261217"></head>
+<link rel="stylesheet" href="css/style.css?v=20261218"></head>
 <body>
 <div id="top"></div>
 <main class="wrap">
-  <h1>Global Political Economy</h1>
-  <p class="sub">The state of markets, commodities, conflict and trade, and how it hits 173 countries. <span id="asof"></span></p>
+  <div class="hero">
+    <div>
+      <h1>Global Political Economy</h1>
+      <p class="sub">Markets, conflict, trade and politics for 173 countries, with an AI-ranked news feed. <span id="asof"></span></p>
+    </div>
+  </div>
+  <div id="ticker" class="ticker"></div>
+  <nav class="tabs" id="tabs" aria-label="Sections">
+    <button data-tab="overview">Overview</button><button data-tab="news">News</button><button data-tab="markets">Markets</button><button data-tab="conflict">Conflict</button><button data-tab="countries">Countries</button>
+  </nav>
 
-  <section id="brief" hidden>
-    <h2>Daily brief</h2>
-    <p class="sub" id="briefmeta"></p>
-    <div class="card" id="briefbody"></div>
+  <section class="pane" id="p-overview">
+    <div class="two">
+      <div>
+        <section id="brief" hidden>
+          <h2>Today's brief</h2>
+          <p class="sub" id="briefmeta"></p>
+          <div class="card" id="briefbody"></div>
+        </section>
+      </div>
+      <aside>
+        <h2>Top stories <span class="mini" id="topnote"></span></h2>
+        <div class="card" id="topstories"></div>
+        <h2 style="margin-top:22px">Largest economies</h2>
+        <div class="card"><div id="rank" class="bars"></div></div>
+      </aside>
+    </div>
   </section>
 
-  <section id="markets" style="margin-top:32px"><h2>Financial markets &amp; commodities</h2><div id="mgrid" class="mgrid"></div></section>
+  <section class="pane" id="p-news" hidden>
+    <h2>News <span class="mini" id="newsnote"></span></h2>
+    <div id="filters" class="filters"></div>
+    <div class="card" id="feed"></div>
+  </section>
 
-  <section id="conflict" style="margin-top:32px">
+  <section class="pane" id="p-markets" hidden>
+    <h2>Financial markets &amp; commodities</h2>
+    <div id="mgrid" class="mgrid"></div>
+  </section>
+
+  <section class="pane" id="p-conflict" hidden>
     <h2>Conflict &amp; tension monitor</h2>
     <p class="sub" id="creview"></p>
     <div id="cols" class="cols3"></div>
   </section>
 
-  <div class="two">
-    <section id="news">
-      <h2>Current events feed</h2>
-      <div id="filters" class="filters"></div>
-      <div class="card" id="feed"></div>
-    </section>
-    <aside>
-      <h2>Largest economies</h2>
-      <div class="card"><div id="rank" class="bars"></div></div>
-    </aside>
-  </div>
-
-  <section id="regions" style="margin-top:32px">
-    <h2>Regions</h2>
-    <p class="sub">Pick a region to browse its countries, ordered by GDP. Every country has a political and economic profile, live IMF data, headlines and prediction markets.</p>
+  <section class="pane" id="p-countries" hidden>
+    <div class="charthead"><h2>Countries</h2>
+      <div class="seg" id="viewseg"><button data-v="cards" class="on">Cards</button><button data-v="table">Compare table</button></div></div>
     <div id="chips" class="chips"></div>
     <div id="cards" class="grid"></div>
-  </section>
-
-  <section id="compare" style="margin-top:32px">
-    <h2>Compare countries</h2>
-    <p class="sub" id="cmpsub">Click a column header to sort.</p>
-    <div class="card scroll"><table id="tbl"></table></div>
+    <div id="compare" hidden>
+      <p class="sub" id="cmpsub">Click a column header to sort.</p>
+      <div class="card scroll"><table id="tbl"></table></div>
+    </div>
   </section>
 </main>
 <div id="foot"></div>
-<script src="js/config.js?v=20261217"></script><script src="js/world.js?v=20261217"></script><script src="js/data.js?v=20261217"></script><script src="js/live.js?v=20261217"></script><script src="js/markets.js?v=20261217"></script><script src="js/conflicts.js?v=20261217"></script><script src="js/headlines.js?v=20261217"></script><script src="js/brief.js?v=20261217"></script><script src="js/app.js?v=20261217"></script>
+<script src="js/config.js?v=20261218"></script><script src="js/world.js?v=20261218"></script><script src="js/data.js?v=20261218"></script><script src="js/live.js?v=20261218"></script><script src="js/markets.js?v=20261218"></script><script src="js/conflicts.js?v=20261218"></script><script src="js/headlines.js?v=20261218"></script><script src="js/brief.js?v=20261218"></script><script src="js/app.js?v=20261218"></script>
 <script>
 $("#top").outerHTML = topbar("home"); wireSearch();
 $("#foot").outerHTML = footer();
@@ -62,10 +77,11 @@ $("#foot").outerHTML = footer();
   });
   const list = bs => `<ul class="blist">${bs.map(b => `<li>${cite(b.text)}</li>`).join("")}</ul>`;
   const names = Object.fromEntries(COUNTRIES.map(c => [c.id, c.name]));
-  $("#briefmeta").innerHTML = `${esc(B.date)} · written by ${esc(B.model)} from ${B.checks.newsOutlets} news outlets, market quotes and prediction-market odds. Every claim links to its source; auto-checks: ${B.checks.badCites + B.checks.uncited} citation problems, ${B.checks.unsupportedNums} unsupported numbers. AI-generated: verify before relying on it.`;
+  $("#briefmeta").innerHTML = `${esc(B.date)} · AI-written (${esc(B.model)}) from ${B.checks.newsOutlets} outlets; every claim links to its source. Auto-checks removed ${B.checks.dropped || 0} unsupported point${B.checks.dropped === 1 ? "" : "s"} before publishing. Verify before relying on it.`;
   $("#briefbody").innerHTML = `<h3>${esc(B.headline)}</h3>${list(B.overview)}`
-    + Object.entries(B.countries).map(([id, bs]) => `<h4><a href="country.html?c=${esc(id)}">${esc(names[id] || id)}</a></h4>${list(bs)}`).join("")
-    + (B.gaps && B.gaps.length ? `<h4>What the sources can't tell us</h4><ul class="blist">${B.gaps.map(g => `<li>${esc(g)}</li>`).join("")}</ul>` : "");
+    + `<div class="fold-head">By country <span class="mini">tap to expand</span></div>`
+    + Object.entries(B.countries).map(([id, bs]) => `<details class="cfold"><summary><b>${esc(names[id] || id)}</b><span class="mini">${bs.length ? bs.length + " point" + (bs.length > 1 ? "s" : "") : "nothing passed checks"}</span></summary>${bs.length ? list(bs) : `<p class="mini" style="margin:4px 2px 8px">No point about this country passed the automatic source checks today.</p>`}<a class="mini" href="country.html?c=${esc(id)}">Open ${esc(names[id] || id)} profile →</a></details>`).join("")
+    + (B.gaps && B.gaps.length ? `<details class="cfold"><summary><b>What the sources can't tell us</b></summary><ul class="blist">${B.gaps.map(g => `<li>${esc(g)}</li>`).join("")}</ul></details>` : "");
   $("#brief").hidden = false;
 })();
 
@@ -73,6 +89,12 @@ $("#foot").outerHTML = footer();
 function renderMarkets(live) {
   if (!window.MARKETS) { $("#mgrid").innerHTML = `<div class="card mini">Market data not loaded.</div>`; return; }
   $("#asof").innerHTML = (live ? `<span class="dot"></span>Live, updates every minute · ` : "Snapshot (live feed not connected) · ") + "markets as of " + new Date(MARKETS.asof).toLocaleTimeString() + ".";
+  const KEY_SYMS = ["^GSPC", "^IXIC", "BZ=F", "GC=F", "DX-Y.NYB", "^TNX", "^VIX", "BTC-USD"];
+  const flat = Object.values(MARKETS.groups).flat();
+  $("#ticker").innerHTML = KEY_SYMS.map(k => flat.find(m => m.sym === k)).filter(m => m && m.v != null).map(m => {
+    const up = m.chg >= 0, dp = m.v >= 1000 ? 0 : m.v >= 100 ? 1 : 2;
+    return `<div class="tick"><span class="tn">${esc(m.name)}</span><span class="tv">${m.v.toLocaleString(undefined, { minimumFractionDigits: dp, maximumFractionDigits: dp })}</span><span class="tc ${up ? "good" : "bad"}">${up ? "+" : ""}${m.chg.toFixed(2)}%</span>${m.spark ? sparkline(m.spark, 64, 22) : ""}</div>`;
+  }).join("");
   $("#mgrid").innerHTML = Object.entries(MARKETS.groups).map(([g, items]) => `<div class="card"><h3>${esc(g)}</h3>${items.map(marketRow).join("")}</div>`).join("");
 }
 renderMarkets(false);
@@ -112,22 +134,72 @@ $("#rank").innerHTML = biggest.map(c => {
   return `<div class="bar-row" style="grid-template-columns:110px 1fr 64px"><a href="country.html?c=${c.id}">${esc(c.name)}</a><div class="bar-track"><div class="bar-fill" style="width:${w}%;background:var(--green)"></div></div><b>${STAT_DEFS[1].fmt(c.stats.gdp)}</b></div>`;
 }).join("");
 
-// News feed with type filter
-const TYPES = ["All", "Geopolitics", "Politics", "Economy", "Problem", "Breakthrough"];
+// News: AI-ranked (scripts/rank-news.mjs). Important stories (importance 4-5) are shown; everything else is folded away.
+const CATS = ["All", "War & Security", "Trade & Sanctions", "Policy & Politics", "Economy & Markets", "Other"];
 let cur = "All";
-function renderFeed() {
-  // all tracked countries; one story appears once, and no outlet may fill more than 6 slots
-  const seenU = new Set(), perSrc = {};
-  const all = ALL.flatMap(c => c.news.map(n => ({ n, c })))
-    .sort((a, b) => (b.n.date ? +new Date(b.n.date) : 0) - (a.n.date ? +new Date(a.n.date) : 0));
-  $("#filters").innerHTML = TYPES.map(t => `<button class="${t === cur ? "on" : ""}" data-t="${t}">${t}</button>`).join("")
-    + `<span class="mini" style="align-self:center;margin-left:auto">${window.NEWS_LIVE ? (window.NEWS_SRC === "snapshot" ? `<span class="dot"></span>Headlines from ${NEWS_OUTLETS} outlets, refreshed daily · updated ${new Date(NEWS_LIVE).toLocaleString()}` : `<span class="dot"></span>Live headlines, refreshed hourly · updated ${new Date(NEWS_LIVE).toLocaleTimeString()}`) : "Sample entries (live feed not connected)"}</span>`;
-  $("#feed").innerHTML = all.filter(x => cur === "All" || x.n.type === cur)
-    .filter(x => { const k = x.n.url || x.n.head; if (seenU.has(k)) return false; seenU.add(k); return !x.n.source || (perSrc[x.n.source] = (perSrc[x.n.source] || 0) + 1) <= 6; }).slice(0, 40).map(x => newsCard(x.n, x.c)).join("") || `<p class="mini">Nothing in this category.</p>`;
+const imp = n => n.imp || 2;
+function stories() {
+  const seen = new Set();
+  return ALL.flatMap(c => c.news.map(n => ({ n, c }))).filter(x => { const k = x.n.url || x.n.head; if (seen.has(k)) return false; seen.add(k); return true; })
+    .sort((a, b) => imp(b.n) - imp(a.n) || (b.n.date ? +new Date(b.n.date) : 0) - (a.n.date ? +new Date(a.n.date) : 0));
 }
-$("#filters").addEventListener("click", e => { const t = e.target.dataset.t; if (t) { cur = t; renderFeed(); } });
-renderFeed();
-poll(async () => { liveNews(await api("/news")); renderFeed(); }, NEWS_MS);   // fallback for the 10 full profiles only if no curated headlines
+const STOP = new Set("with from that this have will after over into about their they been were more than says said amid what when which while after could would should against under between during".split(" "));
+const words = h => new Set((h.toLowerCase().match(/[a-z0-9]{4,}/g) || []).filter(w => !STOP.has(w)));
+function sameStory(a, b) {   // headlines about the same event from different outlets
+  let k = 0; for (const w of a) if (b.has(w)) k++;
+  return k >= 3 || (k >= 2 && k / (a.size + b.size - k) >= 0.3);
+}
+// Picks up to `max` stories, merging duplicates (other outlets listed in `also`) and capping each outlet at perSource.
+function diverse(list, max, perSource, absorbed) {
+  const cnt = {}, out = [];
+  for (const x of list) {
+    const w = words(x.n.head), twin = out.find(o => o.w && sameStory(w, o.w));
+    if (twin) { if (x.n.source && x.n.source !== twin.n.source && !twin.also.includes(x.n.source)) twin.also.push(x.n.source); if (absorbed) absorbed.add(x.n.url || x.n.head); continue; }
+    if (out.length >= max) continue;
+    const s = x.n.source || ""; if ((cnt[s] = (cnt[s] || 0) + 1) > perSource) continue;
+    out.push({ ...x, w, also: [] });
+  }
+  return out.map(o => ({ n: { ...o.n, also: o.also }, c: o.c }));
+}
+const ranked = () => ALL.some(c => c.news.some(n => n.imp));
+function renderTop() {
+  const all = stories(), pool = ranked() ? all.filter(x => imp(x.n) >= 4) : all;
+  const top = diverse(pool, 7, 2);
+  $("#topnote").textContent = ranked() ? "· AI-ranked by importance" : "";
+  $("#topstories").innerHTML = top.map(x => `<a class="ts" href="${esc(x.n.url)}" target="_blank" rel="noopener noreferrer"><span class="tag ${catTag(x.n)}">${esc(x.n.cat || x.n.type || "")}</span><b>${esc(x.n.head)}</b><span class="mini">${esc(x.n.source || "")}${x.n.also && x.n.also.length ? " + " + esc(x.n.also.slice(0, 3).join(", ")) : ""}${x.n.date ? " · " + timeAgo(x.n.date) : ""} · ${esc(x.c.name)}</span></a>`).join("")
+    || `<p class="mini" style="margin:0">No headlines yet.</p>`;
+}
+function renderFeed() {
+  const all = stories().filter(x => cur === "All" || (x.n.cat || x.n.type) === cur);
+  const hasRank = ranked(), isTop = x => !hasRank || imp(x.n) >= 4;
+  const absorbed = new Set(), top = diverse(all.filter(isTop), 14, 3, absorbed), topSet = new Set(top.map(x => x.n.url || x.n.head));
+  const rest = all.filter(x => !topSet.has(x.n.url || x.n.head) && !absorbed.has(x.n.url || x.n.head)).slice(0, 120);
+  const cnt = c => c === "All" ? stories().length : stories().filter(x => (x.n.cat || x.n.type) === c).length;
+  $("#filters").innerHTML = CATS.map(t => `<button class="${t === cur ? "on" : ""}" data-t="${esc(t)}">${esc(t)} <span class="mini">${cnt(t)}</span></button>`).join("");
+  $("#newsnote").innerHTML = window.NEWS_LIVE ? (window.NEWS_SRC === "snapshot" ? `· ${NEWS_OUTLETS} outlets · updated ${new Date(NEWS_LIVE).toLocaleString()}${hasRank ? " · AI-ranked" : ""}` : "· live") : "· sample entries (live feed not connected)";
+  $("#feed").innerHTML = (top.length ? `<div class="sechead">Most important <span class="mini">${top.length}</span></div>` + top.map(x => newsCard(x.n, x.c)).join("") : `<p class="mini">Nothing important in this category.</p>`)
+    + (rest.length ? `<details class="morenews"><summary>Show ${rest.length} more headlines</summary>${rest.map(x => newsCard(x.n, x.c)).join("")}</details>` : "");
+}
+$("#filters").addEventListener("click", e => { const b = e.target.closest("button"); if (b && b.dataset.t) { cur = b.dataset.t; renderFeed(); } });
+renderTop(); renderFeed();
+poll(async () => { liveNews(await api("/news")); renderTop(); renderFeed(); }, NEWS_MS);   // fallback only for countries without curated headlines
+
+// Tabs (hash routed so each tab is linkable)
+const TABS = ["overview", "news", "markets", "conflict", "countries"], TAB_ALIAS = { regions: "countries", compare: "countries" };
+function showTab() {
+  let h = (location.hash || "#overview").slice(1); h = TAB_ALIAS[h] || h; if (!TABS.includes(h)) h = "overview";
+  TABS.forEach(t => { $("#p-" + t).hidden = t !== h; });
+  document.querySelectorAll("#tabs button").forEach(b => b.classList.toggle("on", b.dataset.tab === h));
+  document.querySelectorAll(".bar nav a").forEach(a => a.classList.toggle("on", a.getAttribute("href").endsWith("#" + h)));
+}
+$("#tabs").addEventListener("click", e => { const b = e.target.closest("button"); if (b) { location.hash = b.dataset.tab; window.scrollTo(0, 0); } });
+addEventListener("hashchange", showTab); showTab();
+// Countries: cards or compare table
+$("#viewseg").addEventListener("click", e => {
+  const v = e.target.dataset.v; if (!v) return;
+  document.querySelectorAll("#viewseg button").forEach(b => b.classList.toggle("on", b.dataset.v === v));
+  $("#cards").hidden = v !== "cards"; $("#compare").hidden = v !== "table";
+});
 
 // Comparison table (sortable)
 let sortK = "gdp", dir = -1;

@@ -2,6 +2,7 @@
 //   ANTHROPIC_API_KEY=... (or OPENAI_API_KEY=...) node scripts/make-brief.mjs [--dry-run] [--date YYYY-MM-DD]
 // Outputs: data/briefs/<date>.json (brief + checks + usage), js/brief.js (latest, for the site),
 //          data/briefs/log.csv (one row per brief: cost, source diversity, automatic checks, blank manual-review columns).
+import { WATCHLIST, aliasRegex } from "./sources.mjs";
 import { readdirSync, readFileSync, writeFileSync, appendFileSync, existsSync, mkdirSync } from "node:fs";
 
 // Provider: OpenAI if OPENAI_API_KEY is set (or BRIEF_PROVIDER=openai), otherwise Anthropic.
@@ -37,7 +38,7 @@ for (const [cid, c] of Object.entries(snap.countries)) {
   const pc = prev && prev.countries[cid];
   const seenPrev = new Set(pc ? pc.news.map(n => n.head) : []);
   for (const n of c.news) {
-    facts[n.id] = { text: n.head, url: n.url, source: n.source };
+    facts[n.id] = { text: n.head, full: n.head + " " + (n.summary || ""), url: n.url, source: n.source };
     lines.push(`[${n.id}] ${n.source}${n.paywall ? " (paywalled: headline only)" : ""}${n.date ? ", " + n.date.slice(0, 16).replace("T", " ") + "Z" : ""}${seenPrev.has(n.head) ? " [already in previous snapshot]" : ""}\n   ${n.head}${n.summary ? " — " + n.summary : ""}`);
   }
   c.odds.forEach((e, i) => {
@@ -120,10 +121,12 @@ json.headline = String(json.headline || "");
 const secs = (Date.now() - t0) / 1000;
 
 // ---- automatic checks (the manual review columns in log.csv are for you) ----
-const bullets = [...json.overview.map(b => ({ ...b, where: "overview" })), ...Object.entries(json.countries).flatMap(([id, bs]) => bs.map(b => ({ ...b, where: id })))];
+const bullets = [...json.overview.map(b => ({ ...b, ref: b, where: "overview" })), ...Object.entries(json.countries).flatMap(([id, bs]) => bs.map(b => ({ ...b, ref: b, where: id })))];
 const factNums = new Set((factsText.match(/-?\d+(?:\.\d+)?/g) || []).map(Number));
 const missingCountries = Object.keys(snap.countries).filter(id => !(json.countries[id] || []).length);
-let badCites = 0, uncited = 0, unsupportedNums = 0, singleSource = 0;
+let badCites = 0, uncited = 0, unsupportedNums = 0, singleSource = 0, countryMismatch = 0, statusMismatch = 0;
+const dropped = new Set();
+const COUNTRY_RE = Object.entries(WATCHLIST).map(([id, c]) => ({ id, re: aliasRegex(c.aliases) }));
 const outlets = new Set();
 for (const b of bullets) {
   const cites = [...b.text.matchAll(/\[([^\]]+)\]/g)].map(m => m[1]);
@@ -133,13 +136,30 @@ for (const b of bullets) {
   const srcs = new Set(b.cites.filter(c => facts[c]).map(c => facts[c].source));
   if (srcs.size === 1 && b.where !== "overview") singleSource++;
   const nums = (b.text.replace(/\[[^\]]+\]/g, "").match(/\d+(?:\.\d+)?/g) || []).map(Number).filter(n => !(n >= 1900 && n <= 2100));
-  for (const n of nums) if (!factNums.has(n) && !factNums.has(-n) && ![...factNums].some(f => Math.abs(Math.abs(f) - n) < 0.011)) unsupportedNums++;
+  let badNums = 0;
+  for (const n of nums) if (!factNums.has(n) && !factNums.has(-n) && ![...factNums].some(f => Math.abs(Math.abs(f) - n) < 0.011)) badNums++;
+  unsupportedNums += badNums;
+  // Country check: every watchlist country named in the bullet must also appear in a cited item's own text
+  // (catches swaps such as "China signed an EU trade deal" when the source says India).
+  const plain = b.text.replace(/\[[^\]]+\]/g, ""), srcText = b.cites.filter(c => facts[c]).map(c => facts[c].full || facts[c].text).join(" ");
+  const named = COUNTRY_RE.filter(c => c.re.test(plain)), mismatch = named.filter(c => !c.re.test(srcText));
+  const hasMarketCite = b.cites.some(c => c.startsWith("M:"));
+  const mism = !hasMarketCite && mismatch.length > 0;
+  if (mism) countryMismatch++;
+  // Status words ("former", "ex-") must come from the cited text, not the model's memory.
+  const statusWords = plain.match(/\b(former|ex-|acting|interim)\b/gi) || [], badStatus = statusWords.some(w => !new RegExp("\\b" + w.replace("-", "\\-") + "\\b", "i").test(srcText));
+  if (badStatus) statusMismatch++;
+  const badCite = b.cites.some(c => !facts[c]);
+  if (badCite || (!cites.length && !/^Nothing material/.test(b.text)) || badNums || mism || badStatus) dropped.add(b.ref);
 }
+// Quality gate: bullets that fail an automatic check are not published (they stay counted in the checks and in data/briefs/raw).
+json.overview = json.overview.filter(b => !dropped.has(b));
+json.countries = Object.fromEntries(Object.entries(json.countries).map(([k, v]) => [k, v.filter(b => !dropped.has(b))]));
 const cost = ((usage.input_tokens || 0) * PRICE_IN + (usage.output_tokens || 0) * PRICE_OUT) / 1e6;
-const checks = { bullets: bullets.length, missingCountries: missingCountries.length, uncited, badCites, unsupportedNums, singleSource, distinctSources: outlets.size,
+const checks = { bullets: bullets.length, dropped: dropped.size, countryMismatch, statusMismatch, missingCountries: missingCountries.length, uncited, badCites, unsupportedNums, singleSource, distinctSources: outlets.size,
   newsOutlets: new Set(Object.values(snap.countries).flatMap(c => c.news.map(n => n.source))).size };
 
-const used = new Set(bullets.flatMap(b => b.cites));
+const used = new Set(bullets.filter(b => !dropped.has(b.ref)).flatMap(b => b.cites));
 const out = { date, prevDate, provider: fromFile ? "manual" : PROVIDER, model: fromFile ? (json.model || "manual") : MODEL, generatedAt: new Date().toISOString(), usage: { ...usage, costUSD: +cost.toFixed(4), seconds: +secs.toFixed(1) },
   checks, ...json, sources: Object.fromEntries([...used].filter(i => facts[i]).map(i => [i, facts[i]])) };
 mkdirSync(new URL("../data/briefs/", import.meta.url), { recursive: true });
@@ -147,6 +167,6 @@ writeFileSync(new URL(`../data/briefs/${date}.json`, import.meta.url), JSON.stri
 writeFileSync(new URL("../js/brief.js", import.meta.url), "window.BRIEF = " + JSON.stringify(out) + ";\n");
 
 const logUrl = new URL("../data/briefs/log.csv", import.meta.url);
-if (!existsSync(logUrl)) writeFileSync(logUrl, "date,model,input_tokens,output_tokens,cost_usd,seconds,bullets,missing_countries,uncited,bad_cites,unsupported_numbers,single_source,outlets_in_inputs,outlets_cited,manual_reviewed,manual_errors_found,manual_notes\n");
-appendFileSync(logUrl, [date, MODEL, usage.input_tokens, usage.output_tokens, cost.toFixed(4), secs.toFixed(1), checks.bullets, missingCountries.length, uncited, badCites, unsupportedNums, singleSource, checks.newsOutlets, checks.distinctSources, "", "", ""].join(",") + "\n");
+if (!existsSync(logUrl)) writeFileSync(logUrl, "date,model,input_tokens,output_tokens,cost_usd,seconds,bullets,dropped,country_mismatch,missing_countries,uncited,bad_cites,unsupported_numbers,single_source,outlets_in_inputs,outlets_cited,manual_reviewed,manual_errors_found,manual_notes\n");
+appendFileSync(logUrl, [date, MODEL, usage.input_tokens, usage.output_tokens, cost.toFixed(4), secs.toFixed(1), checks.bullets, dropped.size, countryMismatch, missingCountries.length, uncited, badCites, unsupportedNums, singleSource, checks.newsOutlets, checks.distinctSources, "", "", ""].join(",") + "\n");
 console.log(`brief ${date}:`, checks, `cost $${cost.toFixed(4)} in ${secs.toFixed(1)}s`);

@@ -9,15 +9,24 @@ function sparkline(vals, w = 120, h = 36) {
   const d = pts.map((p, i) => (i ? "L" : "M") + p[0].toFixed(1) + " " + p[1].toFixed(1)).join(" ");
   return `<svg class="spark ${up ? "up" : "down"}" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" aria-hidden="true"><path d="${d}" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 }
+const catTag = n => ({ "War & Security": "t-red", "Trade & Sanctions": "t-amber", "Policy & Politics": "t-blue", "Economy & Markets": "t-green", Other: "t-mute",
+  Problem: "t-red", Breakthrough: "t-green", Politics: "t-blue", Economy: "t-amber", Geopolitics: "t-purple" }[n.cat || n.type] || "t-blue");
+// Important stories (imp >= 4) first, everything else folded. Used on country pages.
+function foldedNews(items, show = 4) {
+  if (!items.length) return "";
+  const hasRank = items.some(n => n.imp), top = hasRank ? items.filter(n => n.imp >= 4) : items.slice(0, show);
+  const shown = top.length ? top.slice(0, 8) : items.slice(0, 2), rest = items.filter(n => !shown.includes(n));
+  return shown.map(n => newsCard(n)).join("") + (rest.length ? `<details class="morenews"><summary>Show ${rest.length} more headline${rest.length > 1 ? "s" : ""}</summary>${rest.map(n => newsCard(n)).join("")}</details>` : "");
+}
 function newsCard(n, c) {
-  const tag = { Problem: "t-red", Breakthrough: "t-green", Politics: "t-blue", Economy: "t-amber", Geopolitics: "t-purple" }[n.type] || "t-blue";
-  return `<article class="news-item">
-    <div class="news-meta"><span class="tag ${tag}">${esc(n.type)}</span>
+  const tag = catTag(n);
+  return `<article class="news-item${n.imp >= 5 ? " imp5" : n.imp === 4 ? " imp4" : ""}">
+    <div class="news-meta"><span class="tag ${tag}">${esc(n.cat || n.type)}</span>
       ${c ? `<a class="chip" href="country.html?c=${c.id}">${esc(c.code)} ${esc(c.name)}</a>` : ""}
       ${n.sample ? `<span class="sample" title="Placeholder until a live news feed is connected">sample</span>` : ""}</div>
     <h4><a href="${esc(n.url || "https://www.bing.com/news/search?q=" + encodeURIComponent(n.head))}" target="_blank" rel="noopener noreferrer">${esc(n.head)}</a></h4>
     ${n.sum ? `<p>${esc(n.sum)}</p>` : ""}
-    ${n.source ? `<p class="mini">${esc(n.source)} · ${timeAgo(n.date)}</p>` : ""}</article>`;
+    ${n.source ? `<p class="mini">${esc(n.source)}${n.also && n.also.length ? " + also reported by " + esc(n.also.slice(0, 4).join(", ")) : ""}${n.date ? " · " + timeAgo(n.date) : ""}</p>` : ""}</article>`;
 }
 function timeAgo(iso) {
   const m = Math.max(0, Math.round((Date.now() - new Date(iso)) / 60000));
@@ -53,8 +62,8 @@ function liveNews(data) {
 function topbar(active) {
   return `<header class="topbar"><div class="wrap bar">
     <a class="brand" href="index.html"><span class="logo">◈</span> Global Political Economy</a>
-    <nav><a href="index.html" class="${active === "home" ? "on" : ""}">Markets</a>
-    <a href="index.html#conflict">Conflict</a><a href="index.html#news">News</a><a href="index.html#regions">Regions</a></nav>
+    <nav><a href="index.html#overview">Overview</a><a href="index.html#news">News</a><a href="index.html#markets">Markets</a>
+    <a href="index.html#conflict">Conflict</a><a href="index.html#countries">Countries</a></nav>
     <input id="search" type="search" placeholder="Search countries…" autocomplete="off" aria-label="Search countries">
     <div id="results" class="results" hidden></div></div></header>`;
 }

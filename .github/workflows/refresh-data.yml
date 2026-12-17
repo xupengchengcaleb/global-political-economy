@@ -25,6 +25,13 @@ jobs:
       - name: Rebuild site headlines (all countries, curated outlets)
         run: node scripts/fetch-headlines.mjs
         continue-on-error: true
+      - name: AI importance ranking of headlines
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_BASE_URL: https://cbsai.business.columbia.edu/api/v1
+          BRIEF_MODEL: gpt-4o-mini
+        run: node scripts/rank-news.mjs
+        continue-on-error: true
       - name: Save today's snapshot (headlines, odds, quotes)
         run: node scripts/fetch-snapshot.mjs
       - name: Write the daily brief

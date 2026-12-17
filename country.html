@@ -1,12 +1,12 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Country — Global Political Economy</title>
-<link rel="stylesheet" href="css/style.css?v=20261217"></head>
+<link rel="stylesheet" href="css/style.css?v=20261218"></head>
 <body>
 <div id="top"></div>
 <main class="wrap" id="page"></main>
 <div id="foot"></div>
-<script src="js/config.js?v=20261217"></script><script src="js/world.js?v=20261217"></script><script src="js/data.js?v=20261217"></script><script src="js/profiles.js?v=20261217"></script><script src="js/lite-americas.js?v=20261217"></script><script src="js/lite-europe1.js?v=20261217"></script><script src="js/lite-europe2.js?v=20261217"></script><script src="js/lite-mena.js?v=20261217"></script><script src="js/lite-ssa1.js?v=20261217"></script><script src="js/lite-ssa2.js?v=20261217"></script><script src="js/lite-asia.js?v=20261217"></script><script src="js/lite.js?v=20261217"></script><script src="js/live.js?v=20261217"></script><script src="js/conflicts.js?v=20261217"></script><script src="js/outlook.js?v=20261217"></script><script src="js/headlines.js?v=20261217"></script><script src="js/app.js?v=20261217"></script>
+<script src="js/config.js?v=20261218"></script><script src="js/world.js?v=20261218"></script><script src="js/data.js?v=20261218"></script><script src="js/profiles.js?v=20261218"></script><script src="js/lite-americas.js?v=20261218"></script><script src="js/lite-europe1.js?v=20261218"></script><script src="js/lite-europe2.js?v=20261218"></script><script src="js/lite-mena.js?v=20261218"></script><script src="js/lite-ssa1.js?v=20261218"></script><script src="js/lite-ssa2.js?v=20261218"></script><script src="js/lite-asia.js?v=20261218"></script><script src="js/lite.js?v=20261218"></script><script src="js/live.js?v=20261218"></script><script src="js/conflicts.js?v=20261218"></script><script src="js/outlook.js?v=20261218"></script><script src="js/headlines.js?v=20261218"></script><script src="js/app.js?v=20261218"></script>
 <script>
 $("#top").outerHTML = topbar(""); wireSearch();
 $("#foot").outerHTML = footer();
@@ -34,7 +34,7 @@ if (!c) {
   })].filter(Boolean).map(x => `<dt>${x[0]}</dt><dd>${x[1]}</dd>`).join("");
 
   $("#page").innerHTML = `
-  <div class="crumbs"><a href="index.html">Markets</a> › <a href="index.html#regions" data-region="${esc(c.region)}">${esc(c.region)}</a> › ${esc(c.name)}</div>
+  <div class="crumbs"><a href="index.html">Home</a> › <a href="index.html#countries" data-region="${esc(c.region)}">${esc(c.region)}</a> › ${esc(c.name)}</div>
   <h1 style="display:flex;align-items:center;gap:14px">${flagImg(c)}<span>${esc(c.name)}</span></h1>
   <p class="sub">${esc(c.region)}${full ? " · Capital: " + esc(c.capital) : ""}</p>
   <div class="article">
@@ -73,7 +73,7 @@ if (!c) {
       <div class="card" id="cmarkets"><span class="mini">${window.API_BASE ? "Loading…" : "Prediction-market feed not connected."}</span></div>
 
       <h2 id="events">Current events</h2>
-      <div class="card" id="cnews">${c.news.length ? c.news.map(n => newsCard(n)).join("") : `<p class="mini" style="margin:0">${window.API_BASE ? "Loading headlines…" : "News feed not connected."}</p>`}</div>
+      <div class="card" id="cnews">${c.news.length ? foldedNews(c.news) : `<p class="mini" style="margin:0">${window.API_BASE && !c.fromSnapshot ? "Loading headlines…" : "No recent headlines found."}</p>`}</div>
 
       <h2 id="conflict">Conflicts and trade tensions</h2>
       <div class="card">${Object.values(CONFLICTS).flatMap(s => s.items.filter(x => x.c.includes(c.id)).map(conflictCard)).join("") || "<p class=mini style='margin:0'>None tracked for this country.</p>"}</div>
@@ -96,12 +96,28 @@ if (!c) {
 
   initGdpChart(c);
 
+  // Fold the long article into collapsible sections (key ones open); contents links open their section
+  (function foldSections() {
+    const art = $("article"); if (!art) return;
+    const OPEN = new Set(["politics", "economy", "risks", "stats", "events"]);
+    let det = null;
+    [...art.children].forEach(k => {
+      if (k.tagName === "H2") {
+        det = document.createElement("details"); det.className = "sec"; if (OPEN.has(k.id)) det.open = true;
+        const sum = document.createElement("summary"); art.insertBefore(det, k); det.appendChild(sum); sum.appendChild(k);
+      } else if (det) det.appendChild(k);
+    });
+    const openFor = id => { const t = id && document.getElementById(id); const d = t && t.closest("details.sec"); if (d) d.open = true; };
+    document.addEventListener("click", e => { const a = e.target.closest(".toc a"); if (a) openFor(a.getAttribute("href").slice(1)); });
+    openFor(location.hash.slice(1));
+  })();
+
   // Live data: prediction-market odds every minute, headlines every hour
   poll(async () => { await loadEventOdds(c); await loadCountryMarkets(c); }, MARKET_MS);
   if (!c.fromSnapshot) poll(async () => {
     if (c.deep) liveNews(await api("/news"));
     else c.news = (await api(`/news?id=${encodeURIComponent(c.iso3.toLowerCase())}&name=${encodeURIComponent(c.name)}&region=${encodeURIComponent(c.region)}`)).items;
-    $("#cnews").innerHTML = c.news.length ? c.news.map(n => newsCard(n)).join("") : `<p class="mini" style="margin:0">No recent headlines found.</p>`;
+    $("#cnews").innerHTML = c.news.length ? foldedNews(c.news) : `<p class="mini" style="margin:0">No recent headlines found.</p>`;
   }, NEWS_MS);
 
   // Discussion (localStorage demo)
