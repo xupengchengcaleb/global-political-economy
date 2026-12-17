@@ -3,6 +3,11 @@ on:
   schedule:
     - cron: "30 21 * * *"   # every day, 21:30 UTC (after US market close)
   workflow_dispatch:
+    inputs:
+      force:
+        description: "Regenerate today's brief even if it exists (one more paid API call)"
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency: refresh-data
@@ -30,7 +35,7 @@ jobs:
           PRICE_IN_PER_MTOK: 0.15   # assumed gpt-4o-mini list price, unverified; the school pays
           PRICE_OUT_PER_MTOK: 0.60
         run: |
-          if [ -n "$OPENAI_API_KEY$ANTHROPIC_API_KEY" ]; then node scripts/make-brief.mjs; else echo "no API key, skipping brief"; fi
+          if [ -n "$OPENAI_API_KEY$ANTHROPIC_API_KEY" ]; then node scripts/make-brief.mjs ${{ inputs.force && '--force' || '' }}; else echo "no API key, skipping brief"; fi
         continue-on-error: true
       - name: Commit changes
         run: |
