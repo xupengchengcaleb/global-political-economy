@@ -21,8 +21,13 @@ jobs:
         run: node scripts/fetch-snapshot.mjs
       - name: Write the daily brief
         env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-        run: test -n "$ANTHROPIC_API_KEY" && node scripts/make-brief.mjs || echo "no API key, skipping brief"
+          BRIEF_MODEL: ${{ vars.BRIEF_MODEL }}
+          PRICE_IN_PER_MTOK: ${{ vars.PRICE_IN_PER_MTOK }}
+          PRICE_OUT_PER_MTOK: ${{ vars.PRICE_OUT_PER_MTOK }}
+        run: |
+          if [ -n "$OPENAI_API_KEY$ANTHROPIC_API_KEY" ]; then node scripts/make-brief.mjs; else echo "no API key, skipping brief"; fi
         continue-on-error: true
       - name: Commit changes
         run: |

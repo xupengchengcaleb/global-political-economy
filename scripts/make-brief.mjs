@@ -1,10 +1,12 @@
 // Builds the daily brief from the two most recent snapshots and asks Claude to write it from ONLY those facts.
-//   ANTHROPIC_API_KEY=... node scripts/make-brief.mjs [--dry-run] [--date YYYY-MM-DD]
+//   ANTHROPIC_API_KEY=... (or OPENAI_API_KEY=...) node scripts/make-brief.mjs [--dry-run] [--date YYYY-MM-DD]
 // Outputs: data/briefs/<date>.json (brief + checks + usage), js/brief.js (latest, for the site),
 //          data/briefs/log.csv (one row per brief: cost, source diversity, automatic checks, blank manual-review columns).
 import { readdirSync, readFileSync, writeFileSync, appendFileSync, existsSync, mkdirSync } from "node:fs";
 
-const MODEL = process.env.BRIEF_MODEL || "claude-sonnet-5-5";
+// Provider: OpenAI if OPENAI_API_KEY is set (or BRIEF_PROVIDER=openai), otherwise Anthropic.
+const PROVIDER = process.env.BRIEF_PROVIDER || (process.env.OPENAI_API_KEY && !process.env.ANTHROPIC_API_KEY ? "openai" : "anthropic");
+const MODEL = process.env.BRIEF_MODEL || (PROVIDER === "openai" ? "gpt-4.1-mini" : "claude-sonnet-5-5");
 // USD per million tokens. These are placeholders for cost tracking: set them to the current price of your model.
 const PRICE_IN = +(process.env.PRICE_IN_PER_MTOK || 3), PRICE_OUT = +(process.env.PRICE_OUT_PER_MTOK || 15);
 const dry = process.argv.includes("--dry-run");
@@ -66,17 +68,31 @@ Return ONLY JSON: {"headline": string, "overview": [{"text": string}], "countrie
 const USER = `Today is ${date}. Previous snapshot: ${prevDate || "none (first run: do not describe changes over time)"}.\n\nFACTS\n${factsText}`;
 
 if (dry) { console.log(SYSTEM + "\n\n" + USER); console.log(`\n--- dry run: ${USER.length} chars, ${Object.keys(facts).length} facts`); process.exit(0); }
-if (!process.env.ANTHROPIC_API_KEY) throw new Error("ANTHROPIC_API_KEY is not set (use --dry-run to inspect the prompt)");
+const KEY = PROVIDER === "openai" ? process.env.OPENAI_API_KEY : process.env.ANTHROPIC_API_KEY;
+if (!KEY) throw new Error((PROVIDER === "openai" ? "OPENAI_API_KEY" : "ANTHROPIC_API_KEY") + " is not set (use --dry-run to inspect the prompt)");
 
 const t0 = Date.now();
-const res = await fetch("https://api.anthropic.com/v1/messages", {
-  method: "POST",
-  headers: { "x-api-key": process.env.ANTHROPIC_API_KEY, "anthropic-version": "2023-06-01", "content-type": "application/json" },
-  body: JSON.stringify({ model: MODEL, max_tokens: 4000, system: SYSTEM, messages: [{ role: "user", content: USER }] })
-});
-if (!res.ok) throw new Error("Claude API " + res.status + ": " + (await res.text()).slice(0, 500));
-const api = await res.json();
-const raw = api.content.filter(b => b.type === "text").map(b => b.text).join("");
+let raw, usage;
+if (PROVIDER === "openai") {
+  const res = await fetch("https://api.openai.com/v1/chat/completions", {
+    method: "POST", headers: { Authorization: "Bearer " + KEY, "content-type": "application/json" },
+    body: JSON.stringify({ model: MODEL, max_completion_tokens: 4000, response_format: { type: "json_object" },
+      messages: [{ role: "system", content: SYSTEM }, { role: "user", content: USER }] })
+  });
+  if (!res.ok) throw new Error("OpenAI API " + res.status + ": " + (await res.text()).slice(0, 500));
+  const api = await res.json();
+  raw = api.choices[0].message.content;
+  usage = { input_tokens: api.usage?.prompt_tokens, output_tokens: api.usage?.completion_tokens };
+} else {
+  const res = await fetch("https://api.anthropic.com/v1/messages", {
+    method: "POST", headers: { "x-api-key": KEY, "anthropic-version": "2023-06-01", "content-type": "application/json" },
+    body: JSON.stringify({ model: MODEL, max_tokens: 4000, system: SYSTEM, messages: [{ role: "user", content: USER }] })
+  });
+  if (!res.ok) throw new Error("Claude API " + res.status + ": " + (await res.text()).slice(0, 500));
+  const api = await res.json();
+  raw = api.content.filter(b => b.type === "text").map(b => b.text).join("");
+  usage = api.usage || {};
+}
 const json = JSON.parse(raw.slice(raw.indexOf("{"), raw.lastIndexOf("}") + 1));
 const secs = (Date.now() - t0) / 1000;
 
@@ -95,13 +111,12 @@ for (const b of bullets) {
   const nums = (b.text.replace(/\[[^\]]+\]/g, "").match(/\d+(?:\.\d+)?/g) || []).map(Number).filter(n => !(n >= 1900 && n <= 2100));
   for (const n of nums) if (!factNums.has(n) && !factNums.has(-n) && ![...factNums].some(f => Math.abs(Math.abs(f) - n) < 0.011)) unsupportedNums++;
 }
-const usage = api.usage || {};
 const cost = ((usage.input_tokens || 0) * PRICE_IN + (usage.output_tokens || 0) * PRICE_OUT) / 1e6;
 const checks = { bullets: bullets.length, uncited, badCites, unsupportedNums, singleSource, distinctSources: outlets.size,
   newsOutlets: new Set(Object.values(snap.countries).flatMap(c => c.news.map(n => n.source))).size };
 
 const used = new Set(bullets.flatMap(b => b.cites));
-const out = { date, prevDate, model: MODEL, generatedAt: new Date().toISOString(), usage: { ...usage, costUSD: +cost.toFixed(4), seconds: +secs.toFixed(1) },
+const out = { date, prevDate, provider: PROVIDER, model: MODEL, generatedAt: new Date().toISOString(), usage: { ...usage, costUSD: +cost.toFixed(4), seconds: +secs.toFixed(1) },
   checks, ...json, sources: Object.fromEntries([...used].filter(i => facts[i]).map(i => [i, facts[i]])) };
 mkdirSync(new URL("../data/briefs/", import.meta.url), { recursive: true });
 writeFileSync(new URL(`../data/briefs/${date}.json`, import.meta.url), JSON.stringify(out, null, 1) + "\n");
