@@ -5,7 +5,7 @@
 import { readdirSync, readFileSync, writeFileSync, appendFileSync, existsSync, mkdirSync } from "node:fs";
 
 // Provider: OpenAI if OPENAI_API_KEY is set (or BRIEF_PROVIDER=openai), otherwise Anthropic.
-const PROVIDER = process.env.BRIEF_PROVIDER || (process.env.OPENAI_API_KEY && !process.env.ANTHROPIC_API_KEY ? "openai" : "anthropic");
+const PROVIDER = process.env.BRIEF_PROVIDER || ((process.env.OPENAI_API_KEY || process.env.OPENAI_BASE_URL) && !process.env.ANTHROPIC_API_KEY ? "openai" : "anthropic");
 const MODEL = process.env.BRIEF_MODEL || (PROVIDER === "openai" ? "gpt-4.1-mini" : "claude-sonnet-5-5");
 // USD per million tokens. These are placeholders for cost tracking: set them to the current price of your model.
 const PRICE_IN = +(process.env.PRICE_IN_PER_MTOK || 3), PRICE_OUT = +(process.env.PRICE_OUT_PER_MTOK || 15);
@@ -82,11 +82,16 @@ let raw, usage;
 if (fromFile) {
   raw = readFileSync(fromFile, "utf8"); usage = {};
 } else if (PROVIDER === "openai") {
-  const res = await fetch("https://api.openai.com/v1/chat/completions", {
-    method: "POST", headers: { Authorization: "Bearer " + KEY, "content-type": "application/json" },
-    body: JSON.stringify({ model: MODEL, max_completion_tokens: 4000, response_format: { type: "json_object" },
-      messages: [{ role: "system", content: SYSTEM }, { role: "user", content: USER }] })
-  });
+  // Works with OpenAI and any OpenAI-compatible endpoint (e.g. a school/university gateway):
+  //   OPENAI_BASE_URL=https://gateway.example.edu/v1   BRIEF_MODEL=<model name>   BRIEF_AUTH_HEADER=api-key (if it wants "api-key: KEY" instead of "Authorization: Bearer KEY")
+  //   BRIEF_JSON_MODE=0 if the gateway rejects response_format.
+  const base = (process.env.OPENAI_BASE_URL || "https://api.openai.com/v1").replace(/\/+$/, "");
+  const custom = !!process.env.OPENAI_BASE_URL;
+  const auth = process.env.BRIEF_AUTH_HEADER ? { [process.env.BRIEF_AUTH_HEADER]: KEY } : { Authorization: "Bearer " + KEY };
+  const body = { model: MODEL, [custom ? "max_tokens" : "max_completion_tokens"]: 4000,
+    messages: [{ role: "system", content: SYSTEM }, { role: "user", content: USER }] };
+  if (process.env.BRIEF_JSON_MODE !== "0") body.response_format = { type: "json_object" };
+  const res = await fetch(base + "/chat/completions", { method: "POST", headers: { ...auth, "content-type": "application/json" }, body: JSON.stringify(body) });
   if (!res.ok) throw new Error("OpenAI API " + res.status + ": " + (await res.text()).slice(0, 500));
   const api = await res.json();
   raw = api.choices[0].message.content;

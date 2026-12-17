@@ -23,6 +23,9 @@ jobs:
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          OPENAI_BASE_URL: ${{ vars.OPENAI_BASE_URL }}
+          BRIEF_AUTH_HEADER: ${{ vars.BRIEF_AUTH_HEADER }}
+          BRIEF_JSON_MODE: ${{ vars.BRIEF_JSON_MODE }}
           BRIEF_MODEL: ${{ vars.BRIEF_MODEL }}
           PRICE_IN_PER_MTOK: ${{ vars.PRICE_IN_PER_MTOK }}
           PRICE_OUT_PER_MTOK: ${{ vars.PRICE_OUT_PER_MTOK }}
