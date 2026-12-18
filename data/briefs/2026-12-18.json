@@ -1,0 +1,196 @@
+{
+ "date": "2026-12-18",
+ "prevDate": "2026-12-17",
+ "provider": "openai",
+ "model": "gpt-4o-mini",
+ "generatedAt": "2026-12-18T00:55:46.691Z",
+ "usage": {
+  "input_tokens": 11351,
+  "output_tokens": 630,
+  "costUSD": 0.0021,
+  "seconds": 7.9
+ },
+ "checks": {
+  "bullets": 15,
+  "dropped": 0,
+  "countryMismatch": 0,
+  "statusMismatch": 0,
+  "missingCountries": 0,
+  "uncited": 0,
+  "badCites": 0,
+  "unsupportedNums": 0,
+  "singleSource": 5,
+  "distinctSources": 12,
+  "newsOutlets": 18
+ },
+ "headline": "US bans Chinese vehicle imports; Japan's inflation surges",
+ "overview": [
+  {
+   "text": "The S&P 500 rose 3.19% to 7196.6 [M:^GSPC], while the Nasdaq jumped 4.14% to 24420.176 [M:^IXIC]."
+  },
+  {
+   "text": "The Dow Jones increased by 2.21% to 48973.79 [M:^DJI], as the DAX rose 0.13% to 25175.51 [M:^GDAXI]."
+  },
+  {
+   "text": "US lawmakers passed a bill banning imports of Chinese cars, now sent to President Trump for signing [usa-10][china-5]."
+  },
+  {
+   "text": "In Japan, core inflation increased to 2.5%, raising expectations for potential adjustments by the Bank of Japan [japan-1]."
+  },
+  {
+   "text": "Nigeria faced fresh power grid collapses, leading to nationwide blackouts amid ongoing energy security challenges [nigeria-5][nigeria-4]."
+  }
+ ],
+ "countries": {
+  "china": [
+   {
+    "text": "The US House of Representatives passed a measure to ban Chinese car imports until 2042 pending the President's signature [china-5]."
+   }
+  ],
+  "usa": [
+   {
+    "text": "Congress voted to extend the ban on Chinese vehicles indefinitely due to national security concerns, with the House approving the ban nearly unanimously [usa-10][usa-12]."
+   }
+  ],
+  "russia": [
+   {
+    "text": "Russia's Defense Minister stated NATO is preparing for a large-scale war with Russia by 2030 [russia-8]."
+   }
+  ],
+  "japan": [
+   {
+    "text": "Japan's core inflation reached 2.5%, the highest in a year, influencing market expectations related to the Bank of Japan's next move [japan-1]."
+   }
+  ],
+  "france": [
+   {
+    "text": "Nothing material in today's sources."
+   }
+  ],
+  "india": [
+   {
+    "text": "India and the EU signed a landmark free trade agreement, set to significantly reduce tariffs on most goods [india-1][india-8]."
+   }
+  ],
+  "uk": [
+   {
+    "text": "UK Prime Minister Andy Burnham proposed a comprehensive 10-year plan to reform the government, including plans to abolish the unelected House of Lords [uk-1][uk-5]."
+   }
+  ],
+  "brazil": [
+   {
+    "text": "Brazil's current negotiations for a free trade agreement with Canada have been positively acknowledged by Uruguay [brazil-1]."
+   }
+  ],
+  "nigeria": [
+   {
+    "text": "Nigeria's electricity grid suffered two collapses in as many days, leading to widespread outages [nigeria-5][nigeria-4]."
+   }
+  ],
+  "germany": [
+   {
+    "text": "Israel has secured a €4.7 billion deal to supply Germany with missiles, reflecting ongoing defense collaboration [germany-1]."
+   }
+  ]
+ },
+ "gaps": [
+  "The sources did not provide detailed information on the market reactions to the US vehicle import ban or the recent bailouts in Nigeria."
+ ],
+ "droppedBullets": [],
+ "sources": {
+  "M:^GSPC": {
+   "text": "S&P 500: 7196.6 (+3.19% 1-day), +3.19% vs prev snapshot",
+   "source": "Yahoo Finance"
+  },
+  "M:^IXIC": {
+   "text": "Nasdaq: 24420.176 (+4.14% 1-day), +4.14% vs prev snapshot",
+   "source": "Yahoo Finance"
+  },
+  "M:^DJI": {
+   "text": "Dow Jones: 48973.79 (+2.21% 1-day), +2.21% vs prev snapshot",
+   "source": "Yahoo Finance"
+  },
+  "M:^GDAXI": {
+   "text": "DAX: 25175.51 (+0.13% 1-day), +1.42% vs prev snapshot",
+   "source": "Yahoo Finance"
+  },
+  "usa-10": {
+   "text": "US House votes to approve Chinese car ban, sends to Trump",
+   "full": "US House votes to approve Chinese car ban, sends to Trump The legislation allows the US to extend the ban on Chinese cars indefinitely on national security grounds.",
+   "url": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump?traffic_source=rss",
+   "source": "Al Jazeera"
+  },
+  "china-5": {
+   "text": "US lawmakers vote to ban Chinese car imports, pending Trump’s signature",
+   "full": "US lawmakers vote to ban Chinese car imports, pending Trump’s signature The US House of Representatives on Thursday passed legislation to restrict Chinese-linked vehicles from the American market, completing congressional approval and leaving it to US President Donald Trump to decide whether to sign it into law. The House voted 405-7 to approve the bill, a day after the Senate passed it unanimously. The legislation, known as the Connected Vehicle Security Act of 2026,",
+   "url": "https://www.scmp.com/news/china/diplomacy/article/3378532/us-house-votes-approve-chinese-car-ban-sends-trump",
+   "source": "SCMP"
+  },
+  "japan-1": {
+   "text": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+   "full": "Japan core inflation surges to highest in a year as markets brace for BOJ decision Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
+   "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+   "source": "CNBC"
+  },
+  "nigeria-5": {
+   "text": "Nigeria hit by nationwide blackouts after power grid collapse",
+   "full": "Nigeria hit by nationwide blackouts after power grid collapse Two collapses in as many days expose long-standing challenges in the country's electricity sector.",
+   "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News"
+  },
+  "nigeria-4": {
+   "text": "Nigeria power grip collapses for second time in 24 hours",
+   "full": "Nigeria power grip collapses for second time in 24 hours Nigeria’s power grid collapsed again on Thursday - the second time in just over 24 hours.",
+   "url": "http://www.africanews.com/2026/12/17/nigeria-power-grip-collapses-for-second-time-in-24-hours/",
+   "source": "Africanews"
+  },
+  "usa-12": {
+   "text": "US Congress overrides Trump's veto of Epstein files bill",
+   "full": "US Congress overrides Trump's veto of Epstein files bill The vote in the Senate completes the bipartisan Congressional rebuke of President Donald Trump, after the House voted to override his veto. The votes are a clear sign of Trump's diminished influence in Washington.",
+   "url": "https://www.dw.com/en/us-congress-overrides-trump-s-veto-of-epstein-files-bill/a-80257955?maca=en-rss-en-all-1573-rdf",
+   "source": "DW"
+  },
+  "russia-8": {
+   "text": "Russian Defense Minister Belousov says NATO aims to inflict ‘strategic defeat’ on Moscow ‘around 2030’",
+   "full": "Russian Defense Minister Belousov says NATO aims to inflict ‘strategic defeat’ on Moscow ‘around 2030’ NATO countries are “accelerating” preparations for a large-scale war with Russia, Russian Defense Minister Andrei Belousov said at a Defense Ministry board meeting attended by Vladimir Putin.",
+   "url": "https://meduza.io/en/news/2026/12/17/russian-defense-minister-belousov-says-nato-aims-to-inflict-strategic-defeat-on-moscow-around-2030",
+   "source": "Meduza"
+  },
+  "india-1": {
+   "text": "India and the EU sign landmark free trade agreement",
+   "full": "India and the EU sign landmark free trade agreement Deal will eventually affect billions of dollars in goods.",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/12/17/india-and-the-eu-sign-landmark-free-trade-agreement?traffic_source=rss",
+   "source": "Al Jazeera"
+  },
+  "india-8": {
+   "text": "PM Modi departs for Delhi after concluding four-nation tour",
+   "full": "PM Modi departs for Delhi after concluding four-nation tour During PM Modi's tour to Belgium, India and the European Union signed a landmark trade pact, which is set to slash tariffs on 99% of Indian exports to the EU and over 96% of EU shipments to India, according to officials",
+   "url": "https://www.thehindu.com/news/national/pm-modi-departs-for-delhi-after-concluding-four-nation-tour/article71827809.ece",
+   "source": "The Hindu"
+  },
+  "uk-1": {
+   "text": "UK's Burnham wants to scrap 700-year old House of Lords. Here's what that means",
+   "full": "UK's Burnham wants to scrap 700-year old House of Lords. Here's what that means UK Prime Minister Andy Burnham on Thursday unveiled a 10-year plan \"to reset\" Britain, including plans to replace the House of Lords – whose members are appointed for life by outgoing prime ministers – with an elected body. If the plan becomes law, it will end the 700-year history of a controversial institution.",
+   "url": "https://www.france24.com/en/europe/20261217-uk-pm-burnham-presents-plan-to-scrap-700-year-old-house-of-lords",
+   "source": "France 24"
+  },
+  "uk-5": {
+   "text": "UK PM Andy Burnham vows to abolish the House of Lords",
+   "full": "UK PM Andy Burnham vows to abolish the House of Lords British Prime Minister Andy Burnham unveiled plans to replace the House of Lords with an elected Senate. He has said he also wants to undo 40 years of damage he blames on deregulation and privatization.",
+   "url": "https://www.dw.com/en/uk-pm-andy-burnham-vows-to-abolish-the-house-of-lords/a-80247438?maca=en-rss-en-all-1573-rdf",
+   "source": "DW"
+  },
+  "brazil-1": {
+   "text": "Uruguay welcomes Brazil-Canada trade talks outside Mercosur",
+   "full": "Uruguay welcomes Brazil-Canada trade talks outside Mercosur Uruguay's government has welcomed negotiations on a free trade agreement between Brazil and Canada outside Mercosur.",
+   "url": "https://en.mercopress.com/2026/12/17/uruguay-welcomes-brazil-canada-trade-talks-outside-mercosur?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "source": "MercoPress"
+  },
+  "germany-1": {
+   "text": "Israel signs €4.7 billion deal to supply Germany with missiles",
+   "full": "Israel signs €4.7 billion deal to supply Germany with missiles Part of the deal is a contract between Israel's Elbit Systems, Germany's Diehl Defence and the German defence ministry, worth approximately €3.7 billion.",
+   "url": "https://www.euronews.com/2026/12/17/israel-signs-47-billion-deal-to-supply-germany-with-missiles",
+   "source": "Euronews"
+  }
+ }
+}
