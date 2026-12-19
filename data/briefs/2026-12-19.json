@@ -1,0 +1,213 @@
+{
+ "date": "2026-12-19",
+ "prevDate": "2026-12-18",
+ "provider": "openai",
+ "model": "gpt-4o-mini",
+ "generatedAt": "2026-12-19T00:51:11.949Z",
+ "usage": {
+  "input_tokens": 11718,
+  "output_tokens": 611,
+  "costUSD": 0.0021,
+  "seconds": 7.7
+ },
+ "checks": {
+  "bullets": 19,
+  "dropped": 0,
+  "countryMismatch": 0,
+  "statusMismatch": 0,
+  "missingCountries": 0,
+  "uncited": 0,
+  "badCites": 0,
+  "unsupportedNums": 0,
+  "singleSource": 15,
+  "distinctSources": 11,
+  "newsOutlets": 18
+ },
+ "headline": "Market Gains Continue Amid Political Tensions",
+ "overview": [
+  {
+   "text": "S&P 500 rose 1.46% to 7301.33 [M:^GSPC], while the DAX was up 2.58% to 25464.88 [M:^GDAXI]."
+  },
+  {
+   "text": "US Congress passes bills to fast-track arms sales to Taiwan [china-3]."
+  },
+  {
+   "text": "Japan overhauls its defense strategy and significantly increases military spending [japan-3]."
+  },
+  {
+   "text": "China's C919 jet begins daily flights to Macau, marking a key operational expansion [china-2]."
+  }
+ ],
+ "countries": {
+  "china": [
+   {
+    "text": "Trump referred to Taiwan-made chips as 'made in China' [usa-1]."
+   },
+   {
+    "text": "China's C919 jet expands its network with new Macau flights starting soon [china-2]."
+   }
+  ],
+  "usa": [
+   {
+    "text": "US Congress passed legislation to speed up arms transfers to Taiwan [china-3]."
+   },
+   {
+    "text": "US government will extend tariff refunds to small importers previously excluded [usa-3]."
+   }
+  ],
+  "russia": [
+   {
+    "text": "NATO could deploy up to 300,000 troops near Russia's borders, claims General Gerasimov [russia-4]."
+   },
+   {
+    "text": "Ukraine struck a Russian bridge to Crimea, although damage details remain unclear [russia-2]."
+   }
+  ],
+  "japan": [
+   {
+    "text": "Japan significantly increases defense spending in response to perceived threats [japan-3]."
+   },
+   {
+    "text": "The Bank of Japan faces challenges with the hawkish US Fed and a weak yen [japan-1]."
+   }
+  ],
+  "france": [
+   {
+    "text": "France's government passed the 2027 budget after surviving multiple no-confidence votes [france-1]."
+   }
+  ],
+  "india": [
+   {
+    "text": "India's trade agreements with the U.S. and EU are being closely monitored by China [india-10]."
+   }
+  ],
+  "uk": [
+   {
+    "text": "PM Burnham proposes a major overhaul to abolish the House of Lords, aiming for a more democratic structure [uk-5]."
+   }
+  ],
+  "brazil": [
+   {
+    "text": "Brazil is experiencing a boom in data centers, leading to environmental concerns [brazil-1]."
+   }
+  ],
+  "nigeria": [
+   {
+    "text": "Nigeria's government plans to strengthen health interventions with a newly approved health fund of ₦40.76 billion [nigeria-1]."
+   },
+   {
+    "text": "Nigeria is focused on increasing local wheat supply as import costs escalate [nigeria-5]."
+   }
+  ],
+  "germany": [
+   {
+    "text": "Germany supports increased scrutiny of the far-right party AfD amid political divisions [germany-2]."
+   }
+  ]
+ },
+ "gaps": [
+  "The long-term impacts of the US arms sales to Taiwan on regional security are unclear.",
+  "Market reactions to defense spending increases in Japan and the US are yet to be fully assessed."
+ ],
+ "droppedBullets": [],
+ "sources": {
+  "M:^GSPC": {
+   "text": "S&P 500: 7301.33 (+1.46% 1-day), +1.46% vs prev snapshot",
+   "source": "Yahoo Finance"
+  },
+  "M:^GDAXI": {
+   "text": "DAX: 25464.88 (+2.58% 1-day), +1.15% vs prev snapshot",
+   "source": "Yahoo Finance"
+  },
+  "china-3": {
+   "text": "US Congress passes bills to fast-track Taiwan arms sales, tighten Chinese land buys",
+   "full": "US Congress passes bills to fast-track Taiwan arms sales, tighten Chinese land buys In the final days of its two-year tenure, the US Congress passed bipartisan legislation this week to speed up arms transfers to Taiwan and strengthen oversight of foreign purchases of American farmland, including by Chinese buyers, as part of a farm bill. The Providing Our Regional Companions Upgraded Protection in Nefarious Environments (PORCUPINE) Act, which streamlines arms transfers to Taiwan,",
+   "url": "https://www.scmp.com/news/china/diplomacy/article/3378685/us-congress-passes-bills-fast-track-taiwan-arms-sales-tighten-chinese-land-buys",
+   "source": "SCMP"
+  },
+  "japan-3": {
+   "text": "Japan overhauls defence strategy citing 'strong sense of crisis'",
+   "full": "Japan overhauls defence strategy citing 'strong sense of crisis' Japan overhauled its national security strategy and approved sharp increases to the defence budget on Friday due to a \"strong sense of crisis\", the government announced. Prime Minister Sanae Takaichi, seen as a China hawk, has made national defence a priority of her conservative agenda. FRANCE 24's James Simms reports from Tokyo, Japan.",
+   "url": "https://www.france24.com/en/video/20261218-japan-overhauls-defence-strategy-citing-strong-sense-of-crisis",
+   "source": "France 24"
+  },
+  "china-2": {
+   "text": "China’s C919 jet expands network outside mainland China with Macau flights",
+   "full": "China’s C919 jet expands network outside mainland China with Macau flights China’s home-grown C919 passenger jet is set to kick off daily flights to Macau, marking another milestone for the aircraft maker’s push to expand its network beyond the Chinese mainland. China Eastern Airlines will fly the single-aisle aircraft from Shanghai Pudong International Airport to Macau and back every day starting from Saturday, according to domestic media reports. The airline’s booking ",
+   "url": "https://www.scmp.com/economy/china-economy/article/3378646/chinas-c919-jet-expands-network-outside-mainland-china-macau-flights",
+   "source": "SCMP"
+  },
+  "usa-1": {
+   "text": "Trump calls Taiwan-made chips 'made in China'",
+   "full": "Trump calls Taiwan-made chips 'made in China' In a surprising departure from the long-standing US position of supporting Taiwan, President Donald Trump referred to Taiwan-made chips as \"made in China.\"",
+   "url": "https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398?maca=en-rss-en-all-1573-rdf",
+   "source": "DW"
+  },
+  "usa-3": {
+   "text": "US government to extend Trump tariff refunds to small importers",
+   "full": "US government to extend Trump tariff refunds to small importers Small importers previously excluded from the government's electronic tariff refund system will now be given access.",
+   "url": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss",
+   "source": "Al Jazeera"
+  },
+  "russia-4": {
+   "text": "Russia’s top general, Valery Gerasimov, claims NATO could deploy up to 300,000 troops near Russia’s borders within a month and is ‘devising ways’ to blockade Kaliningrad",
+   "full": "Russia’s top general, Valery Gerasimov, claims NATO could deploy up to 300,000 troops near Russia’s borders within a month and is ‘devising ways’ to blockade Kaliningrad NATO could deploy up to 300,000 troops near Russia’s western borders within a month, Valery Gerasimov, the chief of Russia’s General Staff, said at a briefing for foreign military attachés.",
+   "url": "https://meduza.io/en/news/2026/12/18/russia-s-top-general-valery-gerasimov-claims-nato-could-deploy-up-to-300-000-troops-near-russia-s-borders-within-a-month-and-is-devising-ways-to-blockade-kaliningrad",
+   "source": "Meduza"
+  },
+  "russia-2": {
+   "text": "Ukraine strikes Russian bridge to Crimea, Russia says",
+   "full": "Ukraine strikes Russian bridge to Crimea, Russia says Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News"
+  },
+  "japan-1": {
+   "text": "BOJ faces tough road ahead navigating hawkish Fed and weak yen",
+   "full": "BOJ faces tough road ahead navigating hawkish Fed and weak yen Central bank Gov. Kazuo Ueda must now figure out when to slow the current cadence of boosting borrowing costs every three months.",
+   "url": "https://www.japantimes.co.jp/business/2026/12/19/economy/boj-ueda-japanese-economy-focus/",
+   "source": "Japan Times"
+  },
+  "france-1": {
+   "text": "French government passes 2027 budget after surviving all no-confidence votes",
+   "full": "French government passes 2027 budget after surviving all no-confidence votes French Prime Minister Sébastien Lecornu's government survived four final no-confidence motions on Friday, clearing the way for the adoption of the 2027 budget.",
+   "url": "https://www.france24.com/en/france/20261218-french-government-passes-2027-budget-after-surviving-all-no-confidence-votes",
+   "source": "France 24"
+  },
+  "india-10": {
+   "text": "China guarded on India's trade pacts with U.S., EU, Canada; state media sees supply-chain ambitions",
+   "full": "China guarded on India's trade pacts with U.S., EU, Canada; state media sees supply-chain ambitions Although China has not explicitly commented on India's trade agreements with top economies, observers say Beijing may closely watch their potential impact on its economic interests, particularly if Indian manufacturers gradually diversify their supply chains and reduce dependence on Chinese imports",
+   "url": "https://www.thehindu.com/news/international/china-guarded-on-indias-trade-pacts-with-us-eu-canada-state-media-sees-supply-chain-ambitions/article71831388.ece",
+   "source": "The Hindu"
+  },
+  "uk-5": {
+   "text": "Britain's prime minister proposes abolishing the unelected House of Lords",
+   "full": "Britain's prime minister proposes abolishing the unelected House of Lords Prime Minister Andy Burnham wants to replace the 700-year-old upper house of Parliament with an elected \"Senate of the Nations and Regions.\"",
+   "url": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords",
+   "source": "NPR"
+  },
+  "brazil-1": {
+   "text": "As data centers boom in Brazil, some Brazilians worry about climate impacts",
+   "full": "As data centers boom in Brazil, some Brazilians worry about climate impacts Brazil is a hot spot for U.S. tech companies building data centers. As the government considers tax breaks for data centers powered by fossil fuels, Brazilians worry this could drag the country backwards.",
+   "url": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas",
+   "source": "NPR"
+  },
+  "nigeria-1": {
+   "text": "Nigeria votes ₦40.76 bilion health fund, plans sickle cell intervention",
+   "full": "Nigeria votes ₦40.76 bilion health fund, plans sickle cell intervention Mr Pate said the government is also moving to strengthen comprehensive care for people living with sickle cell disease through savings from the BHCPF The post Nigeria votes ₦40.76 bilion health fund, plans sickle cell intervention appeared first on Premium Times Nigeria .",
+   "url": "https://www.premiumtimesng.com/health/health-news/933483-nigeria-votes-%e2%82%a640-76-bilion-health-fund-plans-sickle-cell-intervention.html",
+   "source": "Premium Times"
+  },
+  "nigeria-5": {
+   "text": "Nigerian govt moves to boost local wheat supply as import bill rises to N1.79 trillion",
+   "full": "Nigerian govt moves to boost local wheat supply as import bill rises to N1.79 trillion Following its inaugural implementation flag-off in Kaduna State on 12 December, the programme has expanded to Jigawa, with Kano, Kebbi and Cross River also listed as participating states. The post Nigerian govt moves to boost local wheat supply as import bill rises to N1.79 trillion appeared first on Premium Times Nigeria .",
+   "url": "https://www.premiumtimesng.com/news/top-news/933455-nigerian-govt-moves-to-boost-local-wheat-supply-as-import-bill-rises-to-n1-79-trillion.html",
+   "source": "Premium Times"
+  },
+  "germany-2": {
+   "text": "German states back commission to assess possible ban on far-right AfD",
+   "full": "German states back commission to assess possible ban on far-right AfD Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
+   "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News"
+  }
+ }
+}
