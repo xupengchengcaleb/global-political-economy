@@ -1,0 +1,238 @@
+{
+ "date": "2026-12-21",
+ "prevDate": "2026-12-19",
+ "provider": "openai",
+ "model": "gpt-4o-mini",
+ "generatedAt": "2026-12-21T00:37:29.340Z",
+ "usage": {
+  "input_tokens": 10705,
+  "output_tokens": 639,
+  "costUSD": 0.002,
+  "seconds": 9.1
+ },
+ "checks": {
+  "bullets": 21,
+  "dropped": 0,
+  "countryMismatch": 0,
+  "statusMismatch": 0,
+  "missingCountries": 0,
+  "uncited": 0,
+  "badCites": 0,
+  "unsupportedNums": 0,
+  "singleSource": 16,
+  "distinctSources": 10,
+  "newsOutlets": 14
+ },
+ "headline": "Political-Economy Snapshot: December 21, 2026",
+ "overview": [
+  {
+   "text": "S&P 500 rose 1.46% to 7301.33 [M:^GSPC] while the Dow Jones rose 1.23% to 49574.63 [M:^DJI]."
+  },
+  {
+   "text": "The US Senate's bipartisan compromise extends spy powers amid national security debates [usa-2]."
+  },
+  {
+   "text": "India's coal mine disaster death toll reaches 50 while rescue operations end [india-1][india-6]."
+  },
+  {
+   "text": "Concern rises over military tensions in the Black Sea amid surging ship attacks [russia-2]."
+  },
+  {
+   "text": "Economic difficulties lead to protests across France, affecting seasonal sales [france-6]."
+  }
+ ],
+ "countries": {
+  "china": [
+   {
+    "text": "Retail sales are contracting in China's major tech hubs due to fears of lay-offs and economic divergence [china-1]."
+   },
+   {
+    "text": "The US Senate passed bills restricting AI chip exports to China, raising potential Beijing backlash [china-2]."
+   }
+  ],
+  "usa": [
+   {
+    "text": "Bipartisan compromise clears US spy powers renewal amid national security debates [usa-2]."
+   },
+   {
+    "text": "Tensions between the US and South Korea escalate over military and trade differences [usa-4]."
+   }
+  ],
+  "russia": [
+   {
+    "text": "Ukraine continues targeted attacks on the Crimean Bridge amid persistent Russian strikes [russia-7]."
+   },
+   {
+    "text": "US intelligence links Russia to an explosives factory blast in Serbia, raising geopolitical tensions [russia-5]."
+   }
+  ],
+  "japan": [
+   {
+    "text": "Japan's tariff-free steel quota for the EU is set to increase nearly 12% [japan-9]."
+   },
+   {
+    "text": "Japan formally agreed to enhance climate cooperation with China and South Korea [japan-2]."
+   }
+  ],
+  "france": [
+   {
+    "text": "France is set to levy a new tax on flights to fund public transportation infrastructure [france-1]."
+   },
+   {
+    "text": "Protests related to the cost of living have significantly decreased retail sales in France [france-6]."
+   }
+  ],
+  "india": [
+   {
+    "text": "The death toll from a coal mine explosion in West Bengal rises to 50 as rescue efforts conclude [india-1]."
+   },
+   {
+    "text": "India's Ministry of External Affairs has been watching developments at the UN closely [india-12]."
+   }
+  ],
+  "uk": [
+   {
+    "text": "Rifts in Welsh Labour leadership emerge over policy on devolution [uk-3]."
+   }
+  ],
+  "brazil": [
+   {
+    "text": "President Lula appointed Audo Faleiro as the next foreign minister of Brazil [brazil-1]."
+   }
+  ],
+  "nigeria": [
+   {
+    "text": "New Nigerian consulates in Houston and Chicago have been approved to serve citizens abroad [nigeria-2]."
+   }
+  ],
+  "germany": [
+   {
+    "text": "Germany marks anniversaries of past terror attacks impacting Christmas celebrations [germany-1]."
+   }
+  ],
+  "nothing": []
+ },
+ "gaps": [
+  "The impact of US military plans for Cuba on trade is unclear.",
+  "Potential consequences of the US Senate AI chip export bills for tech markets are not addressed."
+ ],
+ "droppedBullets": [],
+ "sources": {
+  "M:^GSPC": {
+   "text": "S&P 500: 7301.33 (+1.46% 1-day), +0.00% vs prev snapshot",
+   "source": "Yahoo Finance"
+  },
+  "M:^DJI": {
+   "text": "Dow Jones: 49574.63 (+1.23% 1-day), +0.00% vs prev snapshot",
+   "source": "Yahoo Finance"
+  },
+  "usa-2": {
+   "text": "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk",
+   "full": "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk US Senate approves FISA renewal, extending spy powers amid heated debates over privacy and national security concerns.",
+   "url": "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss",
+   "source": "Al Jazeera"
+  },
+  "india-1": {
+   "text": "Indian mine blast death toll rises to 50 as rescue enters final phase",
+   "full": "Indian mine blast death toll rises to 50 as rescue enters final phase Authorities urged families of missing miners to prepare for the worst, a week after coal mine explosion in West Bengal.",
+   "url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
+   "source": "Al Jazeera"
+  },
+  "india-6": {
+   "text": "Families wait for worst as India mine rescue enters final push",
+   "full": "Families wait for worst as India mine rescue enters final push Indian authorities urged families of miners missing after an explosion at an eastern Indian coal mine to prepare for the worst on Sunday, as army divers joined the final push to recover bodies a week after the disaster that has killed 50 people. Rescuers are searching for about eight remaining people, Satish Jha, chairman of mine owner Eastern Coalfields, told Reuters, while the company said 35 bo",
+   "url": "https://www.scmp.com/news/asia/south-asia/article/3378759/families-wait-worst-india-mine-rescue-enters-final-push",
+   "source": "SCMP"
+  },
+  "russia-2": {
+   "text": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
+   "full": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea More than 170 attacks on commercial shipping have been reported in Black Sea and Sea of Azov since July.",
+   "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
+   "source": "Al Jazeera"
+  },
+  "france-6": {
+   "text": "French cities clean up after protests as shopkeepers report 50% drop in Christmas revenue",
+   "full": "French cities clean up after protests as shopkeepers report 50% drop in Christmas revenue Store owners say they are the biggest victims of the demonstrations, with city centres relatively deserted and sales suffering in the run-up to Christmas.",
+   "url": "https://www.euronews.com/2026/12/20/french-cities-clean-up-after-protests-as-shopkeepers-report-50-drop-in-christmas-revenue",
+   "source": "Euronews"
+  },
+  "china-1": {
+   "text": "Retail sales contract across tech hubs in China as economy diverges, lay-off fears mount",
+   "full": "Retail sales contract across tech hubs in China as economy diverges, lay-off fears mount China’s leading tech hubs, with clusters of major tech firms and growing AI industries, are seeing weakening retail sales as wealth gains from the hi-tech sector remain concentrated among well-paid workers, while fears of AI-driven lay-offs weigh on ordinary employees, analysts and consumers say. Consumer spending in eight of China’s most technologically advanced cities remains weak, according to ",
+   "url": "https://www.scmp.com/economy/china-economy/article/3378767/retail-sales-contract-across-tech-hubs-china-economy-diverges-lay-fears-mount",
+   "source": "SCMP"
+  },
+  "china-2": {
+   "text": "US Senate passes bills restricting AI chip exports amid concerns about Nvidia, China",
+   "full": "US Senate passes bills restricting AI chip exports amid concerns about Nvidia, China The US Senate on Sunday passed three bills aimed at tightening control over chip exports to China in the wake of the brewing Nvidia scandal, risking a backlash from Beijing and renewed conflict over rare earth and other pressure points between the two powers. The three measures have also raised concerns among Washington’s trading partners, some of whom would be affected by the proposed restriction",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal",
+   "source": "SCMP"
+  },
+  "usa-4": {
+   "text": "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more",
+   "full": "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more US and South Korea face heightened tensions over trade deficits and military cost disagreements.",
+   "url": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss",
+   "source": "Al Jazeera"
+  },
+  "russia-7": {
+   "text": "Ukraine launches fresh attack on Crimean Bridge as Kyiv reports continued Russian strikes",
+   "full": "Ukraine launches fresh attack on Crimean Bridge as Kyiv reports continued Russian strikes The Crimean Bridge also came under attack on Friday. Ukrainian President Volodymyr Zelenskyy said on Sunday that four people had been killed and 65 had been injured in Russian strikes on Ukraine over the last 24 hours.",
+   "url": "https://www.euronews.com/2026/12/20/ukraine-launches-fresh-attack-on-crimean-bridge-russia-says",
+   "source": "Euronews"
+  },
+  "russia-5": {
+   "text": "US believes Russia was behind Serbia explosives factory blast (NYT)",
+   "full": "US believes Russia was behind Serbia explosives factory blast (NYT) US intelligence believes Russia's military spy agency was responsible for a deadly blast at an explosives factory in Serbia, the New York Times reported on Saturday as Belgrade sought international help for an investigation.",
+   "url": "https://www.france24.com/en/us-believes-russia-was-behind-serbia-explosives-factory-blast-nyt",
+   "source": "France 24"
+  },
+  "japan-9": {
+   "text": "Japan’s tariff-free steel quota for EU to rise nearly 12%",
+   "full": "Japan’s tariff-free steel quota for EU to rise nearly 12% Under the agreement, Japan's tariff-free quota will rise to about 891,000 tons annually from the current 798,000 tons.",
+   "url": "https://www.japantimes.co.jp/business/2026/12/20/japan-eu-tariff-free-quota-agreement/",
+   "source": "Japan Times"
+  },
+  "japan-2": {
+   "text": "Japan, China, South Korea agree to enhance climate cooperation",
+   "full": "Japan, China, South Korea agree to enhance climate cooperation China did not send a minister-level official to the annual trilateral meeting for the first time since it was launched in 1999.",
+   "url": "https://www.japantimes.co.jp/sports/2026/12/20/asian-games/japan-china-south-korea-climate-cooperation/",
+   "source": "Japan Times"
+  },
+  "france-1": {
+   "text": "France to levy new €1.07 tax on Paris-CDG flights to fund CDG Express rail link",
+   "full": "France to levy new €1.07 tax on Paris-CDG flights to fund CDG Express rail link From 1 April 2027, passengers on flights to or from Paris-Charles de Gaulle will pay a €1.07 tax to help finance a new rail link to the city centre.",
+   "url": "https://www.euronews.com/2026/12/20/france-to-levy-new-107-tax-on-paris-cdg-flights-to-fund-cdg-express-rail-link",
+   "source": "Euronews"
+  },
+  "india-12": {
+   "text": "A divided Security Council leaves the UN turning to an interim leader",
+   "full": "A divided Security Council leaves the UN turning to an interim leader New Delhi, which is running for an elected, non-permanent two-year term in June 2027, is watching the developments closely, officials said, but the Ministry of External Affairs has made no comment",
+   "url": "https://www.thehindu.com/news/international/a-divided-security-council-leaves-the-un-turning-to-an-interim-leader/article71837780.ece",
+   "source": "The Hindu"
+  },
+  "uk-3": {
+   "text": "Rifts within Welsh Labour exposed as deputy contradicts leader on devolution policy",
+   "full": "Rifts within Welsh Labour exposed as deputy contradicts leader on devolution policy Carolyn Harris says that calls for the UK to devolve more powers to Wales is not party policy.",
+   "url": "https://www.bbc.co.uk/news/articles/cj20q0ldy3wro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Politics"
+  },
+  "brazil-1": {
+   "text": "Lula names close adviser Audo Faleiro as Brazil’s next foreign minister",
+   "full": "Lula names close adviser Audo Faleiro as Brazil’s next foreign minister Re-elected Brazilian president appoints three other cabinet members, all of whom are current ministers.",
+   "url": "https://www.aljazeera.com/news/2026/12/20/lula-names-close-adviser-audo-faleiro-as-brazils-next-foreign-minister?traffic_source=rss",
+   "source": "Al Jazeera"
+  },
+  "nigeria-2": {
+   "text": "Tinubu approves new Nigerian consulates in Houston, Chicago",
+   "full": "Tinubu approves new Nigerian consulates in Houston, Chicago According to Ms Odumegwu-Ojukwu, the approval followed longstanding appeals by Nigerians living in the southern United States and the Midwest for additional consular offices. The post Tinubu approves new Nigerian consulates in Houston, Chicago appeared first on Premium Times Nigeria .",
+   "url": "https://www.premiumtimesng.com/news/more-news/933796-tinubu-approves-new-nigerian-consulates-in-houston-chicago.html",
+   "source": "Premium Times"
+  },
+  "germany-1": {
+   "text": "Germany news: Magdeburg marks 2 years since Christmas market attack",
+   "full": "Germany news: Magdeburg marks 2 years since Christmas market attack This weekend, Germany is honoring the victims of terror attacks on two Christmas markets: 10 years ago in Berlin and two years ago in Magdeburg.",
+   "url": "https://www.dw.com/en/germany-news-magdeburg-marks-2-years-since-christmas-market-attack/live-80265925?maca=en-rss-en-all-1573-rdf",
+   "source": "DW"
+  }
+ }
+}
