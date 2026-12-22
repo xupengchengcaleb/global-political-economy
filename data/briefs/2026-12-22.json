@@ -1,0 +1,153 @@
+{
+ "date": "2026-12-22",
+ "prevDate": "2026-12-21",
+ "provider": "openai",
+ "model": "gpt-4o-mini",
+ "generatedAt": "2026-12-22T02:50:15.551Z",
+ "usage": {
+  "input_tokens": 11205,
+  "output_tokens": 434,
+  "costUSD": 0.0019,
+  "seconds": 11.7
+ },
+ "checks": {
+  "bullets": 13,
+  "dropped": 1,
+  "countryMismatch": 1,
+  "statusMismatch": 0,
+  "missingCountries": 0,
+  "uncited": 0,
+  "badCites": 0,
+  "unsupportedNums": 0,
+  "singleSource": 6,
+  "distinctSources": 7,
+  "newsOutlets": 17
+ },
+ "headline": "New U.S. AI export restrictions prompt Chinese retaliation threats",
+ "overview": [
+  {
+   "text": "S&P 500 rose 0.66% to 7349.16 [M:^GSPC], while the Shanghai Composite fell 0.24% to 3615.6113 [M:000001.SS]."
+  },
+  {
+   "text": "The U.S. House passed legislation tightening AI chip exports to China, prompting Beijing's retaliation threats [usa-1][china-5]."
+  },
+  {
+   "text": "China's record-low bond yields raise concerns over potential economic stagnation, akin to Japan's historical issues [china-1][japan-1]."
+  }
+ ],
+ "countries": {
+  "china": [
+   {
+    "text": "China is testing a giant naval supply ship as part of its military expansion efforts [china-3]."
+   }
+  ],
+  "usa": [
+   {
+    "text": "The U.S. Senate defense bill, which did not advance, relates to Trump's authority on military actions concerning Iran [usa-1]."
+   }
+  ],
+  "russia": [
+   {
+    "text": "Poland thwarted an arson plot linked to Russia, arresting suspects involved in attacks toward Ukrainian aid [russia-1]."
+   }
+  ],
+  "japan": [
+   {
+    "text": "Japan's cabinet approved revisions for increased defense spending and capabilities, signaling a shift in security policy [japan-4]."
+   }
+  ],
+  "france": [
+   {
+    "text": "Macron visits French troops in Lebanon and calls for the establishment of a new multinational mission in the region [france-2]."
+   }
+  ],
+  "india": [],
+  "uk": [
+   {
+    "text": "Nothing material in today's sources."
+   }
+  ],
+  "brazil": [
+   {
+    "text": "Nothing material in today's sources."
+   }
+  ],
+  "nigeria": [
+   {
+    "text": "Nothing material in today's sources."
+   }
+  ],
+  "germany": [
+   {
+    "text": "Nothing material in today's sources."
+   }
+  ]
+ },
+ "gaps": [
+  "No updates on market reactions to geopolitical developments for the UK, Brazil, Nigeria, or Germany."
+ ],
+ "droppedBullets": [
+  {
+   "text": "The U.S. House recognized the contributions of Indian-Americans, encouraging public awareness of their impact [india-3].",
+   "reason": "country not named in cited source"
+  }
+ ],
+ "sources": {
+  "M:^GSPC": {
+   "text": "S&P 500: 7349.16 (+0.66% 1-day), +0.66% vs prev snapshot",
+   "source": "Yahoo Finance"
+  },
+  "M:000001.SS": {
+   "text": "Shanghai Comp.: 3615.6113 (-0.24% 1-day), -0.11% vs prev snapshot",
+   "source": "Yahoo Finance"
+  },
+  "usa-1": {
+   "text": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
+   "full": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote The senate fell four votes short of advancing the annual defense bill as Democrats sought limits on Trump's authority to launch further strikes on Iran.",
+   "url": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
+   "source": "CNBC"
+  },
+  "china-5": {
+   "text": "US lawmakers pass bill tightening AI chip exports to China",
+   "full": "US lawmakers pass bill tightening AI chip exports to China The US House of Representatives has unanimously passed legislation tightening controls on exports of advanced semiconductor chips to China, prompting Beijing to threaten retaliatory measures and the European Union to warn against restrictions on US allies.",
+   "url": "https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china",
+   "source": "France 24"
+  },
+  "china-1": {
+   "text": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+   "full": "China's record-low bond yields are stoking worries of a Japan-style stagnation With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds.",
+   "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+   "source": "CNBC"
+  },
+  "japan-1": {
+   "text": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+   "full": "China's record-low bond yields are stoking worries of a Japan-style stagnation With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds.",
+   "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+   "source": "CNBC"
+  },
+  "china-3": {
+   "text": "China appears to test giant naval supply ship as Liaoning carrier ends record run",
+   "full": "China appears to test giant naval supply ship as Liaoning carrier ends record run China’s newest naval replenishment ship – potentially the world’s largest – appears to have begun sea trials as Beijing seeks to keep its growing aircraft carrier fleet deployed for longer. The apparent trials coincided with the Liaoning carrier strike group’s return on Monday from a record-breaking deployment of more than two months without a single port call. The new replenishment ship is expect",
+   "url": "https://www.scmp.com/news/china/military/article/3378877/china-appears-test-giant-naval-supply-ship-liaoning-carrier-ends-record-run",
+   "source": "SCMP"
+  },
+  "russia-1": {
+   "text": "Poland detains four suspected of Russia-linked arson plots",
+   "full": "Poland detains four suspected of Russia-linked arson plots Poland thwarts arson plot on a warehouse for Ukraine aid, catching suspects in a 'prepared ambush'.",
+   "url": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss",
+   "source": "Al Jazeera"
+  },
+  "japan-4": {
+   "text": "Japan eyes deterrence and nuclear submarines, but its defence overhaul faces limits",
+   "full": "Japan eyes deterrence and nuclear submarines, but its defence overhaul faces limits Japan’s cabinet approved sweeping revisions to its three core security documents on Friday, greenlighting a surge in defence spending, long-range strike capabilities and a target year to decide on nuclear-powered submarines. At the same time, Tokyo shelved a controversial proposal to add emergency exceptions to its decades-old non-nuclear pledge. Analysts said the overhaul deepened Japan’s shift t",
+   "url": "https://www.scmp.com/news/china/diplomacy/article/3378852/japan-eyes-deterrence-and-nuclear-submarines-its-defence-overhaul-faces-limits",
+   "source": "SCMP"
+  },
+  "france-2": {
+   "text": "Macron calls for 'new multinational mission' in southern Lebanon as he visits French troops",
+   "full": "Macron calls for 'new multinational mission' in southern Lebanon as he visits French troops Macron said French soldiers were carrying out a \"demanding and dangerous mission\" in southern Lebanon, calling it \"essential to the security of the entire region.\"",
+   "url": "https://www.euronews.com/2026/12/21/macron-calls-for-new-multinational-mission-in-southern-lebanon-as-he-visits-french-troops",
+   "source": "Euronews"
+  }
+ }
+}
