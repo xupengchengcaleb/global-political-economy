@@ -1,0 +1,43 @@
+{
+  "headline": "Political and economic updates on key countries",
+  "overview": [
+    "The S&P 500 fell by 0.42% to 7318.07, while the Nasdaq dropped by 1.08% to 24745.98, and the Dow Jones decreased by 0.04% to 49781.23 [M:^GSPC][M:^IXIC][M:^DJI].",
+    "Russia's military actions intensified as it launched strikes on Kyiv and Zaporizhzhia leading to at least one death and coinciding with a holiday ceasefire [russia-1][russia-2].",
+    "North Korea issued a warning regarding Japan's military build-up, labeling it 'reckless' and suggesting it may become a target for military action [japan-1].",
+    "China showcased a new humanoid robot soldier at an air show, signaling advances in military technology, though it remains unprepared for actual combat [china-2].",
+    "Brazil's President Lula appointed Audo Araújo Faleiro as foreign minister ahead of his fourth term beginning January 5, 2027, continuing his strategic diplomatic appointments [brazil-1]."
+  ],
+  "countries": {
+    "china": [
+      "China revealed a humanoid robot soldier designed for military support at a recent air show, though it remains unprepared for battle [china-2]."
+    ],
+    "usa": [
+      "President Trump stated there is 'no immediate plan' for new military strikes on Iran following a meeting with Israel's new Prime Minister, Gadi Eisenkot [usa-3]."
+    ],
+    "russia": [
+      "Russia conducted missile strikes on Kyiv and Zaporizhzhia, resulting in civilian casualties, just ahead of a proposed holiday ceasefire [russia-1][russia-3]."
+    ],
+    "japan": [
+      "North Korea warned Japan of potential military action in response to its new security strategy, which is seen as a military escalation [japan-1]."
+    ],
+    "france": [
+      "Nothing material in today's sources."
+    ],
+    "india": [
+      "Nothing material in today's sources."
+    ],
+    "uk": [
+      "Nothing material in today's sources."
+    ],
+    "brazil": [
+      "President Lula appointed Audo Araújo Faleiro as foreign minister for his upcoming term, signaling continuity in foreign policy leadership [brazil-1]."
+    ],
+    "nigeria": [
+      "Nigeria has partially closed its border with Niger following an influx of nearly 13,000 Arab nomads fleeing across the border [nigeria-1][nigeria-9]."
+    ],
+    "germany": [
+      "Nothing material in today's sources."
+    ]
+  },
+  "gaps": ["Detailed market reactions to military actions and geopolitical tensions are not fully captured."]
+}

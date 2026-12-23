@@ -1,0 +1,168 @@
+{
+ "date": "2026-12-23",
+ "prevDate": "2026-12-22",
+ "provider": "openai",
+ "model": "gpt-4o-mini",
+ "generatedAt": "2026-12-23T01:37:18.589Z",
+ "usage": {
+  "input_tokens": 11054,
+  "output_tokens": 605,
+  "costUSD": 0.002,
+  "seconds": 12.8
+ },
+ "checks": {
+  "bullets": 15,
+  "dropped": 0,
+  "countryMismatch": 0,
+  "statusMismatch": 0,
+  "missingCountries": 0,
+  "uncited": 0,
+  "badCites": 0,
+  "unsupportedNums": 0,
+  "singleSource": 4,
+  "distinctSources": 8,
+  "newsOutlets": 18
+ },
+ "headline": "Political and economic updates on key countries",
+ "overview": [
+  {
+   "text": "The S&P 500 fell by 0.42% to 7318.07, while the Nasdaq dropped by 1.08% to 24745.98, and the Dow Jones decreased by 0.04% to 49781.23 [M:^GSPC][M:^IXIC][M:^DJI]."
+  },
+  {
+   "text": "Russia's military actions intensified as it launched strikes on Kyiv and Zaporizhzhia leading to at least one death and coinciding with a holiday ceasefire [russia-1][russia-2]."
+  },
+  {
+   "text": "North Korea issued a warning regarding Japan's military build-up, labeling it 'reckless' and suggesting it may become a target for military action [japan-1]."
+  },
+  {
+   "text": "China showcased a new humanoid robot soldier at an air show, signaling advances in military technology, though it remains unprepared for actual combat [china-2]."
+  },
+  {
+   "text": "Brazil's President Lula appointed Audo Araújo Faleiro as foreign minister ahead of his fourth term beginning January 5, 2027, continuing his strategic diplomatic appointments [brazil-1]."
+  }
+ ],
+ "countries": {
+  "china": [
+   {
+    "text": "China revealed a humanoid robot soldier designed for military support at a recent air show, though it remains unprepared for battle [china-2]."
+   }
+  ],
+  "usa": [
+   {
+    "text": "President Trump stated there is 'no immediate plan' for new military strikes on Iran following a meeting with Israel's new Prime Minister, Gadi Eisenkot [usa-3]."
+   }
+  ],
+  "russia": [
+   {
+    "text": "Russia conducted missile strikes on Kyiv and Zaporizhzhia, resulting in civilian casualties, just ahead of a proposed holiday ceasefire [russia-1][russia-3]."
+   }
+  ],
+  "japan": [
+   {
+    "text": "North Korea warned Japan of potential military action in response to its new security strategy, which is seen as a military escalation [japan-1]."
+   }
+  ],
+  "france": [
+   {
+    "text": "Nothing material in today's sources."
+   }
+  ],
+  "india": [
+   {
+    "text": "Nothing material in today's sources."
+   }
+  ],
+  "uk": [
+   {
+    "text": "Nothing material in today's sources."
+   }
+  ],
+  "brazil": [
+   {
+    "text": "President Lula appointed Audo Araújo Faleiro as foreign minister for his upcoming term, signaling continuity in foreign policy leadership [brazil-1]."
+   }
+  ],
+  "nigeria": [
+   {
+    "text": "Nigeria has partially closed its border with Niger following an influx of nearly 13,000 Arab nomads fleeing across the border [nigeria-1][nigeria-9]."
+   }
+  ],
+  "germany": [
+   {
+    "text": "Nothing material in today's sources."
+   }
+  ]
+ },
+ "gaps": [
+  "Detailed market reactions to military actions and geopolitical tensions are not fully captured."
+ ],
+ "droppedBullets": [],
+ "sources": {
+  "M:^GSPC": {
+   "text": "S&P 500: 7318.07 (-0.42% 1-day), -0.42% vs prev snapshot",
+   "source": "Yahoo Finance"
+  },
+  "M:^IXIC": {
+   "text": "Nasdaq: 24745.98 (-1.08% 1-day), -1.08% vs prev snapshot",
+   "source": "Yahoo Finance"
+  },
+  "M:^DJI": {
+   "text": "Dow Jones: 49781.23 (-0.04% 1-day), -0.04% vs prev snapshot",
+   "source": "Yahoo Finance"
+  },
+  "russia-1": {
+   "text": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+   "full": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire Officials say one person was killed in a ballistic missile attack on Kyiv and six others in strikes on Zaporizhzhia.",
+   "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
+   "source": "Al Jazeera"
+  },
+  "russia-2": {
+   "text": "Russia launches strikes on Kyiv and Zaporizhzhia ahead of holiday truces",
+   "full": "Russia launches strikes on Kyiv and Zaporizhzhia ahead of holiday truces Ukrainian President Volodymyr Zelenskyy had earlier warned that Moscow wanted to \"split Zaporizhzhia in two.\"",
+   "url": "https://www.euronews.com/2026/12/22/russia-launches-strikes-on-kyiv-and-zaporizhzhia-ahead-of-holiday-truces",
+   "source": "Euronews"
+  },
+  "japan-1": {
+   "text": "Japan’s ‘reckless’ military build-up draws attack warning from North Korea",
+   "full": "Japan’s ‘reckless’ military build-up draws attack warning from North Korea North Korea slammed Tokyo’s new security strategy as a “reckless” military build-up and warned that it could make Japan a target, the country’s state news agency reported on Wednesday. “As regards Japan’s reckless military moves, the DPRK has already warned that it cannot but inevitably set the areas, where long-range attack weapons … are deployed, as important targets of the strategic weapon syst",
+   "url": "https://www.scmp.com/news/asia/east-asia/article/3379048/japans-reckless-military-build-draws-attack-warning-north-korea",
+   "source": "SCMP"
+  },
+  "china-2": {
+   "text": "China shows off helmeted humanoid robot soldier, but real combat is years away",
+   "full": "China shows off helmeted humanoid robot soldier, but real combat is years away A helmeted, armour-clad humanoid robot built for frontline military support offered a striking glimpse of futuristic warfare at China’s largest air show, yet it remains years away from being battlefield-ready, state media said. Developed by the country’s leading defence contractor, China North Industries Group Corporation (Norinco), and displayed at the Zhuhai air show in early December, the life-",
+   "url": "https://www.scmp.com/news/china/military/article/3379009/china-shows-helmeted-humanoid-robot-soldier-real-combat-years-away",
+   "source": "SCMP"
+  },
+  "brazil-1": {
+   "text": "Lula names Audo Faleiro foreign minister for fourth term, replacing Mauro Vieira",
+   "full": "Lula names Audo Faleiro foreign minister for fourth term, replacing Mauro Vieira Brazilian President Luiz Inácio Lula da Silva confirmed on Sunday that diplomat Audo Araújo Faleiro, one of his top foreign policy advisers, will be foreign minister in his fourth term, which begins on 5 January 2027. Faleiro will replace Mauro Vieira, who will leave the post at the end of the current term.",
+   "url": "https://en.mercopress.com/2026/12/22/lula-names-audo-faleiro-foreign-minister-for-fourth-term-replacing-mauro-vieira?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "source": "MercoPress"
+  },
+  "usa-3": {
+   "text": "Trump says 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
+   "full": "Trump says 'no immediate plan' for new strikes on Iran after meeting Eisenkot President Donald Trump said Tuesday that Washington and Israel were not planning fresh military action against Iran, despite calls from former Israeli leader Benjamin Netanyahu for renewed strikes. Trump met new Prime Minister Gadi Eisenkot in Florida for their first face-to-face talks, covering Iran, Gaza, Syria and Lebanon.",
+   "url": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot",
+   "source": "France 24"
+  },
+  "russia-3": {
+   "text": "Russia strikes Kyiv ahead of Christmas ceasefire — mayor",
+   "full": "Russia strikes Kyiv ahead of Christmas ceasefire — mayor Russian attacks on the southern Ukrainian city of Zaporizhzhia killed six people and wounded nine others, including a child, Ukraine’s State Emergency Service said.",
+   "url": "https://www.dw.com/en/russia-strikes-kyiv-ahead-of-christmas-ceasefire-mayor/a-80282545?maca=en-rss-en-all-1573-rdf",
+   "source": "DW"
+  },
+  "nigeria-1": {
+   "text": "Nigeria partially shuts Niger border over refugee influx",
+   "full": "Nigeria partially shuts Niger border over refugee influx In tonight's edition, Nigeria shuts key border crossings with Niger after nearly 13,000 Arab nomads flee across the border. Also, the hidden radioactive threat beneath the surface of Congo’s cobalt boom. And archaeologists have uncovered a burial site linked to the family of one of history's most famous pharaohs, Ramses II.",
+   "url": "https://www.france24.com/en/nigeria-partially-shuts-niger-border-over-refugee-influx",
+   "source": "France 24"
+  },
+  "nigeria-9": {
+   "text": "Nigeria partially shuts border with Niger as expelled nomads stream in",
+   "full": "Nigeria partially shuts border with Niger as expelled nomads stream in Nigerian authorities have partially closed the country's border with Niger after thousands of Arab nomads were expelled across the frontier by Niger's military government",
+   "url": "http://www.africanews.com/2026/12/22/nigeria-partially-shuts-border-with-niger-as-expelled-nomads-stream-in/",
+   "source": "Africanews"
+  }
+ }
+}
