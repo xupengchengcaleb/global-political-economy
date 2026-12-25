@@ -1,0 +1,50 @@
+{
+  "headline": "Market Movements and Political Developments on Christmas Day",
+  "overview": [
+    "S&P 500 rose 0.71% to 7430.93 [M:^GSPC], while the Nasdaq increased by 0.63% to 25187.15 [M:^IXIC].",
+    "US President Donald Trump said he would reluctantly sign a package of export control bills relating to China [usa-2].",
+    "A temporary Christmas truce between Ukraine and Russia is largely holding despite reported violations [russia-2][russia-11].",
+    "Japan is considering acquiring nuclear-powered submarines, which may escalate regional military tensions [japan-1].",
+    "China's plans to bolster its AI capabilities for ethnic minority languages are linked to border security concerns, according to a military expert [china-1]."
+  ],
+  "countries": {
+    "china": [
+      "Beijing plans to enhance its AI capabilities for ethnic minority languages to improve border security and counter foreign narratives [china-1].",
+      "China's trade truce with the U.S. was recently extended for six months, as tensions around export controls continue [china-4][usa-7]."
+    ],
+    "usa": [
+      "President Trump confirmed he will sign new export control measures targeting China despite concerns about potential issues [usa-2].",
+      "The U.S. and China have extended their trade agreement, which aims to keep tariff rates low [usa-7]."
+    ],
+    "russia": [
+      "A Christmas truce between Ukraine and Russia is largely holding, although both sides have reported violations [russia-2][russia-11].",
+      "Russia struck critical infrastructure in Ukraine on the first day of the Christmas ceasefire, impacting Kramatorsk [russia-8]."
+    ],
+    "japan": [
+      "Japan is exploring the acquisition of nuclear-powered submarines, potentially igniting an arms race in Northeast Asia [japan-1]."
+    ],
+    "france": [
+      "France has secured accelerated access to a new pancreatic cancer treatment, promising to improve healthcare options for citizens [france-2][france-3]."
+    ],
+    "india": [
+      "India's trade deals with the U.S., EU, and Canada position it as a competitor to China in manufacturing, despite some bottlenecks [india-3]."
+    ],
+    "uk": [
+      "Drone restrictions have been introduced at over 150 UK defense sites to enhance security [uk-2]."
+    ],
+    "brazil": [
+      "Nothing material in today's sources."
+    ],
+    "nigeria": [
+      "Violent attacks in Plateau State have killed at least 80 people, exacerbating community tensions [nigeria-5].",
+      "A leadership crisis in Nigeria's opposition party is deepening just weeks ahead of the January elections [nigeria-6]."
+    ],
+    "germany": [
+      "Nothing material in today's sources."
+    ]
+  },
+  "gaps": [
+    "Details on specific implications of the U.S.-China trade extension for markets are not provided.",
+    "Further insights on how the Russian ceasefire might impact negotiations are lacking."
+  ]
+}

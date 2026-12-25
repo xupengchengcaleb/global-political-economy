@@ -1,0 +1,198 @@
+{
+ "date": "2026-12-25",
+ "prevDate": "2026-12-24",
+ "provider": "openai",
+ "model": "gpt-4o-mini",
+ "generatedAt": "2026-12-25T01:37:09.005Z",
+ "usage": {
+  "input_tokens": 10974,
+  "output_tokens": 679,
+  "costUSD": 0.0021,
+  "seconds": 12.2
+ },
+ "checks": {
+  "bullets": 19,
+  "dropped": 3,
+  "countryMismatch": 3,
+  "statusMismatch": 0,
+  "missingCountries": 0,
+  "uncited": 0,
+  "badCites": 0,
+  "unsupportedNums": 0,
+  "singleSource": 9,
+  "distinctSources": 11,
+  "newsOutlets": 16
+ },
+ "headline": "Market Movements and Political Developments on Christmas Day",
+ "overview": [
+  {
+   "text": "S&P 500 rose 0.71% to 7430.93 [M:^GSPC], while the Nasdaq increased by 0.63% to 25187.15 [M:^IXIC]."
+  },
+  {
+   "text": "A temporary Christmas truce between Ukraine and Russia is largely holding despite reported violations [russia-2][russia-11]."
+  },
+  {
+   "text": "Japan is considering acquiring nuclear-powered submarines, which may escalate regional military tensions [japan-1]."
+  },
+  {
+   "text": "China's plans to bolster its AI capabilities for ethnic minority languages are linked to border security concerns, according to a military expert [china-1]."
+  }
+ ],
+ "countries": {
+  "china": [
+   {
+    "text": "Beijing plans to enhance its AI capabilities for ethnic minority languages to improve border security and counter foreign narratives [china-1]."
+   },
+   {
+    "text": "China's trade truce with the U.S. was recently extended for six months, as tensions around export controls continue [china-4][usa-7]."
+   }
+  ],
+  "usa": [
+   {
+    "text": "The U.S. and China have extended their trade agreement, which aims to keep tariff rates low [usa-7]."
+   }
+  ],
+  "russia": [
+   {
+    "text": "A Christmas truce between Ukraine and Russia is largely holding, although both sides have reported violations [russia-2][russia-11]."
+   },
+   {
+    "text": "Russia struck critical infrastructure in Ukraine on the first day of the Christmas ceasefire, impacting Kramatorsk [russia-8]."
+   }
+  ],
+  "japan": [
+   {
+    "text": "Japan is exploring the acquisition of nuclear-powered submarines, potentially igniting an arms race in Northeast Asia [japan-1]."
+   }
+  ],
+  "france": [
+   {
+    "text": "France has secured accelerated access to a new pancreatic cancer treatment, promising to improve healthcare options for citizens [france-2][france-3]."
+   }
+  ],
+  "india": [],
+  "uk": [
+   {
+    "text": "Drone restrictions have been introduced at over 150 UK defense sites to enhance security [uk-2]."
+   }
+  ],
+  "brazil": [
+   {
+    "text": "Nothing material in today's sources."
+   }
+  ],
+  "nigeria": [
+   {
+    "text": "Violent attacks in Plateau State have killed at least 80 people, exacerbating community tensions [nigeria-5]."
+   },
+   {
+    "text": "A leadership crisis in Nigeria's opposition party is deepening just weeks ahead of the January elections [nigeria-6]."
+   }
+  ],
+  "germany": [
+   {
+    "text": "Nothing material in today's sources."
+   }
+  ]
+ },
+ "gaps": [
+  "Details on specific implications of the U.S.-China trade extension for markets are not provided.",
+  "Further insights on how the Russian ceasefire might impact negotiations are lacking."
+ ],
+ "droppedBullets": [
+  {
+   "text": "US President Donald Trump said he would reluctantly sign a package of export control bills relating to China [usa-2].",
+   "reason": "country not named in cited source"
+  },
+  {
+   "text": "President Trump confirmed he will sign new export control measures targeting China despite concerns about potential issues [usa-2].",
+   "reason": "country not named in cited source"
+  },
+  {
+   "text": "India's trade deals with the U.S., EU, and Canada position it as a competitor to China in manufacturing, despite some bottlenecks [india-3].",
+   "reason": "country not named in cited source"
+  }
+ ],
+ "sources": {
+  "M:^GSPC": {
+   "text": "S&P 500: 7430.93 (+0.71% 1-day), +0.71% vs prev snapshot",
+   "source": "Yahoo Finance"
+  },
+  "M:^IXIC": {
+   "text": "Nasdaq: 25187.15 (+0.63% 1-day), +0.63% vs prev snapshot",
+   "source": "Yahoo Finance"
+  },
+  "russia-2": {
+   "text": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
+   "full": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides A temporary US-brokered Christmas truce on Thursday was largely holding between Kyiv and Moscow, despite each accusing the other of violations along the front line. The 48-hour ceasefire is the first of three planned around the holidays, but negotiations to end the war remain deadlocked.",
+   "url": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides",
+   "source": "France 24"
+  },
+  "russia-11": {
+   "text": "Ukraine: Zelenskyy, Putin say Christmas ceasefire is holding",
+   "full": "Ukraine: Zelenskyy, Putin say Christmas ceasefire is holding Russia's Vladimir Putin said both sides were observing the truce, while Ukraine's Volodymyr Zelenskyy spoke of \"calm\" on the front line. Two other ceasefires will coincide with the New Year and Orthodox Christmas.",
+   "url": "https://www.dw.com/en/ukraine-zelenskyy-putin-say-christmas-ceasefire-is-holding/live-80289926?maca=en-rss-en-all-1573-rdf",
+   "source": "DW"
+  },
+  "japan-1": {
+   "text": "Why Japan’s nuclear submarine push stirs fears of underwater arms race in Northeast Asia",
+   "full": "Why Japan’s nuclear submarine push stirs fears of underwater arms race in Northeast Asia Japan’s move to consider acquiring nuclear-powered submarines could intensify an emerging underwater arms race with North and South Korea, as each country’s efforts to strengthen its defences fuel insecurity among its neighbours, according to analysts. While Pyongyang is aiming to make its nuclear arsenal less vulnerable to a US attack, observers say its ambitions are also reinforcing Seoul’s dete",
+   "url": "https://www.scmp.com/week-asia/politics/article/3379284/why-japans-nuclear-submarine-push-stirs-fears-underwater-arms-race-northeast-asia",
+   "source": "SCMP"
+  },
+  "china-1": {
+   "text": "China must build up home-grown AI for ethnic minority languages: expert",
+   "full": "China must build up home-grown AI for ethnic minority languages: expert Beijing must build up its own AI language models to bolster border security and counter biased foreign narratives, according to a leading academic at China’s top military university. The call by Liang Xiaobo, a professor at the National University of Defence Technology in Changsha, comes as generative AI reshapes information security in China and the rest of the world. Writing in the latest issue ",
+   "url": "https://www.scmp.com/news/china/diplomacy/article/3379217/china-must-build-home-grown-ai-ethnic-minority-languages-expert",
+   "source": "SCMP"
+  },
+  "china-4": {
+   "text": "US and China agree to extend trade truce by six months",
+   "full": "US and China agree to extend trade truce by six months The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+   "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News"
+  },
+  "usa-7": {
+   "text": "U.S. and China agree to extend their trade truce for 6 months",
+   "full": "U.S. and China agree to extend their trade truce for 6 months The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles.",
+   "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+   "source": "NPR"
+  },
+  "russia-8": {
+   "text": "Russia struck critical infrastructure in Ukraine’s Kramatorsk on first day of Christmas truce, cutting power to entire city, local leader says",
+   "full": "Russia struck critical infrastructure in Ukraine’s Kramatorsk on first day of Christmas truce, cutting power to entire city, local leader says Russian forces struck Kramatorsk on the first day of the Christmas ceasefire, according to Oleksandr Honcharenko, the head of the city’s military administration.",
+   "url": "https://meduza.io/en/news/2026/12/24/russia-struck-critical-infrastructure-in-ukraine-s-kramatorsk-on-first-day-of-christmas-truce-cutting-power-to-entire-city-local-leader-says",
+   "source": "Meduza"
+  },
+  "france-2": {
+   "text": "France to get accelerated access to pancreatic cancer treatment Rasonque",
+   "full": "France to get accelerated access to pancreatic cancer treatment Rasonque US startup Revolution Medicines has agreed to speed up access in France to the pancreatic cancer treatment Rasonque, President Emmanuel Macron said Thursday. The drug, which marked the first significant breakthrough against pancreatic cancer in decades, could be available in the country as early as January.",
+   "url": "https://www.france24.com/en/health/20261224-france-accelerated-access-to-pancreatic-cancer-treatment-rasonque",
+   "source": "France 24"
+  },
+  "france-3": {
+   "text": "Emmanuel Macron secures accelerated access in France to new pancreatic cancer drug Rasonque",
+   "full": "Emmanuel Macron secures accelerated access in France to new pancreatic cancer drug Rasonque The drug Rasonque, a new treatment authorised in the EU since November, was inaccessible to French patients under health insurance. After the mobilisation of Valérie Paecht, who has pancreatic cancer, the situation has now been resolved.",
+   "url": "https://www.euronews.com/2026/12/24/emmanuel-macron-secures-accelerated-access-in-france-to-new-pancreatic-cancer-drug-rasonqu",
+   "source": "Euronews"
+  },
+  "uk-2": {
+   "text": "Drone restrictions introduced at over 150 UK defence sites",
+   "full": "Drone restrictions introduced at over 150 UK defence sites The airspace restrictions follow a string of high-profile incidents at military bases in recent months.",
+   "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Politics"
+  },
+  "nigeria-5": {
+   "text": "Violence in Nigeria’s Plateau state: 'The refugees are traumatised'",
+   "full": "Violence in Nigeria’s Plateau state: 'The refugees are traumatised' At least 80 people were killed, and hundreds fled their homes in Nigeria’s Plateau State during a wave of violent attacks on villages in early December. While the identity of the attackers remains uncertain, these killings took place amid a backdrop of violence and community polarisation, especially amongst farmers and herders.",
+   "url": "https://www.france24.com/en/tv-shows/the-observers/20261224-violence-nigeria-plateau-state-refugees-traumatised",
+   "source": "France 24"
+  },
+  "nigeria-6": {
+   "text": "Leadership crisis in top Nigerian opposition party deepens ahead of January polls",
+   "full": "Leadership crisis in top Nigerian opposition party deepens ahead of January polls An appeals court has upheld a ruling voiding the presidential candidacy of opposition figure Atiku Abubakar with just weeks to go before the 16 January election.",
+   "url": "http://www.africanews.com/2026/12/24/leadership-crisis-in-top-nigerian-opposition-party-deepens-ahead-of-january-polls/",
+   "source": "Africanews"
+  }
+ }
+}
