@@ -1,0 +1,48 @@
+{
+  "headline": "Tensions escalate in global political economy as military actions and trade laws impact markets.",
+  "overview": [
+    "The S&P 500 rose 0.71% [M:^GSPC], the Dow Jones increased by 0.86% [M:^DJI], while the Shanghai Composite fell by 0.58% [M:000001.SS].",
+    "China warns the U.S. against its new chip law, predicting it may lead to a large-scale trade war [china-3][usa-2].",
+    "Russia resumed missile attacks on Kyiv after the Christmas ceasefire expired, escalating tensions in the region [russia-1].",
+    "Trump is weighing military action against Cuba, prompting strong reactions from both China and Cuba [usa-4][usa-5].",
+    "New U.S. farm laws are raising concerns in Europe about the protection of traditional food names, affecting markets across the continent [france-6][germany-4]."
+  ],
+  "countries": {
+    "china": [
+      "China warns of chaos in international supply chains due to the U.S. export control bill [china-2].",
+      "China ramped up studies regarding ancient kingdoms amid a cultural security push, reflecting on historical tensions with the Koreas [china-1]."
+    ],
+    "usa": [
+      "Trump's administration is considering military intervention in Cuba, which has raised tensions in the region [usa-4].",
+      "The Trump administration's new bill to curb China's access to computing chips could lead to a global trade conflict [usa-3][usa-12]."
+    ],
+    "russia": [
+      "Russia launches missile attacks on Kyiv after the ceasefire ends, indicating a potential escalation in the Ukraine conflict [russia-1].",
+      "Putin signed a decree to draft 286,000 Russians for military service in 2027, which may further intensify military engagements [russia-5][russia-11]."
+    ],
+    "japan": [
+      "Japan plans to contribute a record US$10 billion to hosting U.S. forces from 2027 to 2031, illustrating its commitment to defense collaboration [japan-5]."
+    ],
+    "france": [
+      "President Macron addresses concerns over a new U.S. farm law that threatens Europe's traditional food protections [france-6]."
+    ],
+    "india": [
+      "No new significant material reported today."
+    ],
+    "uk": [
+      "King Charles III warned against technology overshadowing humanity in his Christmas address, reflecting on societal impacts [uk-6][uk-7]."
+    ],
+    "brazil": [
+      "Brazil faced extreme heat over Christmas, which is impacting public health and infrastructure adaptability [brazil-1]."
+    ],
+    "nigeria": [
+      "A charity event in Nigeria turned deadly with a stampede resulting in 19 deaths, highlighting ongoing issues of poverty and systemic failures [nigeria-2][nigeria-1]."
+    ],
+    "germany": [
+      "Germany's concerns about the new U.S. farm law are echoed in fears over the potential impact on traditional food names [germany-4]."
+    ]
+  },
+  "gaps": [
+    "Details on market reactions to the ongoing tensions and economic impacts of Trump's new policies remain unclear."
+  ]
+}

@@ -1,0 +1,227 @@
+{
+ "date": "2026-12-26",
+ "prevDate": "2026-12-25",
+ "provider": "openai",
+ "model": "gpt-4o-mini",
+ "generatedAt": "2026-12-26T01:31:10.641Z",
+ "usage": {
+  "input_tokens": 10478,
+  "output_tokens": 707,
+  "costUSD": 0.002,
+  "seconds": 14.7
+ },
+ "checks": {
+  "bullets": 18,
+  "dropped": 3,
+  "countryMismatch": 2,
+  "statusMismatch": 0,
+  "missingCountries": 0,
+  "uncited": 1,
+  "badCites": 0,
+  "unsupportedNums": 0,
+  "singleSource": 8,
+  "distinctSources": 10,
+  "newsOutlets": 19
+ },
+ "headline": "Tensions escalate in global political economy as military actions and trade laws impact markets.",
+ "overview": [
+  {
+   "text": "The S&P 500 rose 0.71% [M:^GSPC], the Dow Jones increased by 0.86% [M:^DJI], while the Shanghai Composite fell by 0.58% [M:000001.SS]."
+  },
+  {
+   "text": "China warns the U.S. against its new chip law, predicting it may lead to a large-scale trade war [china-3][usa-2]."
+  },
+  {
+   "text": "Russia resumed missile attacks on Kyiv after the Christmas ceasefire expired, escalating tensions in the region [russia-1]."
+  },
+  {
+   "text": "Trump is weighing military action against Cuba, prompting strong reactions from both China and Cuba [usa-4][usa-5]."
+  },
+  {
+   "text": "New U.S. farm laws are raising concerns in Europe about the protection of traditional food names, affecting markets across the continent [france-6][germany-4]."
+  }
+ ],
+ "countries": {
+  "china": [
+   {
+    "text": "China ramped up studies regarding ancient kingdoms amid a cultural security push, reflecting on historical tensions with the Koreas [china-1]."
+   }
+  ],
+  "usa": [
+   {
+    "text": "Trump's administration is considering military intervention in Cuba, which has raised tensions in the region [usa-4]."
+   },
+   {
+    "text": "The Trump administration's new bill to curb China's access to computing chips could lead to a global trade conflict [usa-3][usa-12]."
+   }
+  ],
+  "russia": [
+   {
+    "text": "Russia launches missile attacks on Kyiv after the ceasefire ends, indicating a potential escalation in the Ukraine conflict [russia-1]."
+   },
+   {
+    "text": "Putin signed a decree to draft 286,000 Russians for military service in 2027, which may further intensify military engagements [russia-5][russia-11]."
+   }
+  ],
+  "japan": [],
+  "france": [
+   {
+    "text": "President Macron addresses concerns over a new U.S. farm law that threatens Europe's traditional food protections [france-6]."
+   }
+  ],
+  "india": [],
+  "uk": [
+   {
+    "text": "King Charles III warned against technology overshadowing humanity in his Christmas address, reflecting on societal impacts [uk-6][uk-7]."
+   }
+  ],
+  "brazil": [
+   {
+    "text": "Brazil faced extreme heat over Christmas, which is impacting public health and infrastructure adaptability [brazil-1]."
+   }
+  ],
+  "nigeria": [
+   {
+    "text": "A charity event in Nigeria turned deadly with a stampede resulting in 19 deaths, highlighting ongoing issues of poverty and systemic failures [nigeria-2][nigeria-1]."
+   }
+  ],
+  "germany": [
+   {
+    "text": "Germany's concerns about the new U.S. farm law are echoed in fears over the potential impact on traditional food names [germany-4]."
+   }
+  ]
+ },
+ "gaps": [
+  "Details on market reactions to the ongoing tensions and economic impacts of Trump's new policies remain unclear."
+ ],
+ "droppedBullets": [
+  {
+   "text": "China warns of chaos in international supply chains due to the U.S. export control bill [china-2].",
+   "reason": "country not named in cited source"
+  },
+  {
+   "text": "Japan plans to contribute a record US$10 billion to hosting U.S. forces from 2027 to 2031, illustrating its commitment to defense collaboration [japan-5].",
+   "reason": "country not named in cited source"
+  },
+  {
+   "text": "No new significant material reported today.",
+   "reason": "no citation"
+  }
+ ],
+ "sources": {
+  "M:^GSPC": {
+   "text": "S&P 500: 7430.93 (+0.71% 1-day), +0.00% vs prev snapshot",
+   "source": "Yahoo Finance"
+  },
+  "M:^DJI": {
+   "text": "Dow Jones: 50539.15 (+0.86% 1-day), +0.00% vs prev snapshot",
+   "source": "Yahoo Finance"
+  },
+  "M:000001.SS": {
+   "text": "Shanghai Comp.: 3557.737 (-0.58% 1-day), -0.73% vs prev snapshot",
+   "source": "Yahoo Finance"
+  },
+  "china-3": {
+   "text": "China warns of global economic chaos over US chip law",
+   "full": "China warns of global economic chaos over US chip law Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+   "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News"
+  },
+  "usa-2": {
+   "text": "Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration",
+   "full": "Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration US president touted his administration’s record on crime and deportations while downplaying Republicans’ midterm losses.",
+   "url": "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss",
+   "source": "Al Jazeera"
+  },
+  "russia-1": {
+   "text": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+   "full": "Russia launches missile attack on Kyiv after Christmas ceasefire expires Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News"
+  },
+  "usa-4": {
+   "text": "Trump refuses to rule out military action against Cuba",
+   "full": "Trump refuses to rule out military action against Cuba Tensions between the United States and Cuba are escalating, as President Donald Trump has refused to rule out military action against the Caribbean island. Asked whether toppling the Cuban government was a US goal, Trump replied: “We’ll see what happens.” He also told NBC he would decide within the “next couple of weeks” whether military operations were necessary, while insisting Cuba could not po",
+   "url": "https://www.france24.com/en/trump-refuses-to-rule-out-military-action-against-cuba",
+   "source": "France 24"
+  },
+  "usa-5": {
+   "text": "China urges US to 'cease threats of force' against Cuba as Trump weighs military action",
+   "full": "China urges US to 'cease threats of force' against Cuba as Trump weighs military action China on Friday urged the US to cease all threats of force against Cuba and said it would \"firmly support\" the island in safeguarding its national sovereignty. The comments came after US President Donald Trump said he would decide in the \"next couple of weeks\" whether launching military operations in Cuba was necessary.",
+   "url": "https://www.france24.com/en/americas/20261225-china-urges-us-to-cease-threats-of-force-against-cuba-as-trump-weighs-military-action",
+   "source": "France 24"
+  },
+  "france-6": {
+   "text": "Trump’s new farm law sparks concern in Europe over protected food names",
+   "full": "Trump’s new farm law sparks concern in Europe over protected food names From Germany’s Black Forest ham to Italy’s Gorgonzola and France’s Camembert, a new US farm law could undermine the international protection of traditional European food names. European producers fear not only economic losses but also the erosion of their regional culinary heritage.",
+   "url": "https://www.euronews.com/2026/12/25/trumps-new-farm-law-sparks-concern-europe-protected-food-names",
+   "source": "Euronews"
+  },
+  "germany-4": {
+   "text": "Trump’s new farm law sparks concern in Europe over protected food names",
+   "full": "Trump’s new farm law sparks concern in Europe over protected food names From Germany’s Black Forest ham to Italy’s Gorgonzola and France’s Camembert, a new US farm law could undermine the international protection of traditional European food names. European producers fear not only economic losses but also the erosion of their regional culinary heritage.",
+   "url": "https://www.euronews.com/2026/12/25/trumps-new-farm-law-sparks-concern-europe-protected-food-names",
+   "source": "Euronews"
+  },
+  "china-1": {
+   "text": "China ramps up studies of Goguryeo and Balhae kingdoms amid ‘cultural security’ push",
+   "full": "China ramps up studies of Goguryeo and Balhae kingdoms amid ‘cultural security’ push Two universities in northeastern China have opened research centres dedicated to Goguryeo and Balhae, ancient kingdoms at the centre of a historical dispute between China and the Koreas. Yanbian University, in the city of Yanji in Jilin province’s Yanbian Korean autonomous prefecture bordering North Korea, unveiled its Goguryeo Balhae Research Institute earlier this month, alongside a national for",
+   "url": "https://www.scmp.com/news/china/diplomacy/article/3379343/china-ramps-studies-goguryeo-and-balhae-kingdoms-amid-cultural-security-push",
+   "source": "SCMP"
+  },
+  "usa-3": {
+   "text": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+   "full": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
+   "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+   "source": "NPR"
+  },
+  "usa-12": {
+   "text": "China warns of global economic chaos over US chip law",
+   "full": "China warns of global economic chaos over US chip law Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+   "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News"
+  },
+  "russia-5": {
+   "text": "Putin signs decree to draft 286,000 Russians for mandatory military service in 2027",
+   "full": "Putin signs decree to draft 286,000 Russians for mandatory military service in 2027 Vladimir Putin has signed a decree on conscription for mandatory military service in Russia in 2027. The document was published on the government’s official legal information portal.",
+   "url": "https://meduza.io/en/news/2026/12/25/putin-signs-decree-to-draft-286-000-russians-for-mandatory-military-service-in-2027",
+   "source": "Meduza"
+  },
+  "russia-11": {
+   "text": "Putin Orders Conscription of 286,000 New Recruits in 2027",
+   "full": "Putin Orders Conscription of 286,000 New Recruits in 2027 The number marks an increase of 25,000 compared to the target in 2026. Russian authorities deny that the expanding draft is related to the war.",
+   "url": "https://www.themoscowtimes.com/2026/12/25/putin-orders-conscription-of-286-000-new-recruits-in-2027-a812618",
+   "source": "The Moscow Times"
+  },
+  "uk-6": {
+   "text": "King Charles warns of technology’s potential for harm in Christmas message",
+   "full": "King Charles warns of technology’s potential for harm in Christmas message Britain’s King Charles III used his annual Christmas address to reflect on the potential harm that can be caused by tech",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss",
+   "source": "Al Jazeera"
+  },
+  "uk-7": {
+   "text": "King Charles III says technology must not 'eclipse' humanity in annual Christmas message",
+   "full": "King Charles III says technology must not 'eclipse' humanity in annual Christmas message Britain's King Charles III, who is also head of the Church of England, warned of the possible negative effects of new technology on humanity's \"light\" and the virtues of \"selfless humanity, the desire ... to help others in need\" in his annual Christmas Day broadcast.",
+   "url": "https://www.france24.com/en/europe/20261225-king-charles-iii-technology-must-not-eclipse-humanity-annual-christmas-message",
+   "source": "France 24"
+  },
+  "brazil-1": {
+   "text": "Brazil swelters on Christmas Day as Rio hits its highest heat alert",
+   "full": "Brazil swelters on Christmas Day as Rio hits its highest heat alert Sao Paulo, country's most populous city, is also under heat alert, recording highest temperature in three years.",
+   "url": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert?traffic_source=rss",
+   "source": "Al Jazeera"
+  },
+  "nigeria-2": {
+   "text": "Stampede at Nigeria Christmas charity event kills 19",
+   "full": "Stampede at Nigeria Christmas charity event kills 19 Amnesty Nigeria calls for investigation into deadly charity stampede amid growing poverty and food insecurity.",
+   "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss",
+   "source": "Al Jazeera"
+  },
+  "nigeria-1": {
+   "text": "Nigeria: Christmas Day stampede leaves many dead",
+   "full": "Nigeria: Christmas Day stampede leaves many dead Police are investigating whether the deadly gathering in Nigeria's Cross River State, an alleged food drive, was planned or the product of misinformation.",
+   "url": "https://www.dw.com/en/nigeria-christmas-day-stampede-leaves-many-dead/a-80296330?maca=en-rss-en-all-1573-rdf",
+   "source": "DW"
+  }
+ }
+}
