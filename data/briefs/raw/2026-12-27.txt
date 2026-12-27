@@ -1,0 +1,46 @@
+{
+  "headline": "Military tensions rise off Cuba, Russian strikes escalate in Ukraine",
+  "overview": [
+    "U.S. Navy warship spotted off Cuba coincided with escalating military tensions as President Trump considers intervention options [usa-1][usa-2][usa-7].",
+    "Russia's missile strikes on Kyiv resumed after a brief Christmas ceasefire, resulting in one death and multiple injuries, with warnings of further attacks looming [russia-2][russia-9].",
+    "In Nigeria, crowd stampedes during Christmas events have left at least 39 dead, sparking safety concerns ahead of the 2027 elections [nigeria-1][nigeria-2]."
+  ],
+  "countries": {
+    "china": [
+      "China reportedly ordered upgraded Russian Il-78MK-90A aerial refueling tankers to extend its military capabilities [china-4]."
+    ],
+    "usa": [
+      "A U.S. Navy warship was detected off Cuba amidst the heightened threat of military action by the Trump administration [usa-1][usa-2][usa-7].",
+      "The potential for military interventions in Cuba was underscored by lawmakers’ warnings against such actions [usa-2]."
+    ],
+    "russia": [
+      "Russia has resumed strikes in Kyiv following the end of a Christmas ceasefire, killing one and injuring 13 people [russia-2][russia-9].",
+      "Poland and Finland reported multiple airspace violations by Russian military forces, raising NATO security concerns [russia-1]."
+    ],
+    "japan": [
+      "Average winter bonuses at major Japanese firms reached a record ¥1.04 million, indicating potential positive labor market dynamics [japan-7]."
+    ],
+    "france": [
+      "No new significant items."
+    ],
+    "india": [
+      "India faced scrutiny over illegal mining practices after a coal mine blast in Meghalaya killed 8 people [india-4]."
+    ],
+    "uk": [
+      "No new significant items."
+    ],
+    "brazil": [
+      "A fire at a retirement home in Brazil killed at least 14 people and prompted an investigation [brazil-1][brazil-2]."
+    ],
+    "nigeria": [
+      "Tragedies during Christmas events in Nigeria resulted in over 39 fatalities, highlighting issues of public safety and food assistance [nigeria-1][nigeria-2]."
+    ],
+    "germany": [
+      "Germany has issued avalanche warnings for several ski resorts as heavy snowfall affects the region [germany-2]."
+    ]
+  },
+  "gaps": [
+    "Details on any economic policy changes or central bank decisions were not reported.",
+    "No information regarding the status of trade wars or tariffs was mentioned."
+  ]
+}

@@ -1,0 +1,188 @@
+{
+ "date": "2026-12-27",
+ "prevDate": "2026-12-26",
+ "provider": "openai",
+ "model": "gpt-4o-mini",
+ "generatedAt": "2026-12-27T01:01:01.390Z",
+ "usage": {
+  "input_tokens": 10550,
+  "output_tokens": 591,
+  "costUSD": 0.0019,
+  "seconds": 12.3
+ },
+ "checks": {
+  "bullets": 15,
+  "dropped": 2,
+  "countryMismatch": 0,
+  "statusMismatch": 0,
+  "missingCountries": 0,
+  "uncited": 2,
+  "badCites": 0,
+  "unsupportedNums": 0,
+  "singleSource": 7,
+  "distinctSources": 8,
+  "newsOutlets": 18
+ },
+ "headline": "Military tensions rise off Cuba, Russian strikes escalate in Ukraine",
+ "overview": [
+  {
+   "text": "U.S. Navy warship spotted off Cuba coincided with escalating military tensions as President Trump considers intervention options [usa-1][usa-2][usa-7]."
+  },
+  {
+   "text": "Russia's missile strikes on Kyiv resumed after a brief Christmas ceasefire, resulting in one death and multiple injuries, with warnings of further attacks looming [russia-2][russia-9]."
+  },
+  {
+   "text": "In Nigeria, crowd stampedes during Christmas events have left at least 39 dead, sparking safety concerns ahead of the 2027 elections [nigeria-1][nigeria-2]."
+  }
+ ],
+ "countries": {
+  "china": [
+   {
+    "text": "China reportedly ordered upgraded Russian Il-78MK-90A aerial refueling tankers to extend its military capabilities [china-4]."
+   }
+  ],
+  "usa": [
+   {
+    "text": "A U.S. Navy warship was detected off Cuba amidst the heightened threat of military action by the Trump administration [usa-1][usa-2][usa-7]."
+   },
+   {
+    "text": "The potential for military interventions in Cuba was underscored by lawmakers’ warnings against such actions [usa-2]."
+   }
+  ],
+  "russia": [
+   {
+    "text": "Russia has resumed strikes in Kyiv following the end of a Christmas ceasefire, killing one and injuring 13 people [russia-2][russia-9]."
+   },
+   {
+    "text": "Poland and Finland reported multiple airspace violations by Russian military forces, raising NATO security concerns [russia-1]."
+   }
+  ],
+  "japan": [
+   {
+    "text": "Average winter bonuses at major Japanese firms reached a record ¥1.04 million, indicating potential positive labor market dynamics [japan-7]."
+   }
+  ],
+  "france": [],
+  "india": [
+   {
+    "text": "India faced scrutiny over illegal mining practices after a coal mine blast in Meghalaya killed 8 people [india-4]."
+   }
+  ],
+  "uk": [],
+  "brazil": [
+   {
+    "text": "A fire at a retirement home in Brazil killed at least 14 people and prompted an investigation [brazil-1][brazil-2]."
+   }
+  ],
+  "nigeria": [
+   {
+    "text": "Tragedies during Christmas events in Nigeria resulted in over 39 fatalities, highlighting issues of public safety and food assistance [nigeria-1][nigeria-2]."
+   }
+  ],
+  "germany": [
+   {
+    "text": "Germany has issued avalanche warnings for several ski resorts as heavy snowfall affects the region [germany-2]."
+   }
+  ]
+ },
+ "gaps": [
+  "Details on any economic policy changes or central bank decisions were not reported.",
+  "No information regarding the status of trade wars or tariffs was mentioned."
+ ],
+ "droppedBullets": [
+  {
+   "text": "No new significant items.",
+   "reason": "no citation"
+  },
+  {
+   "text": "No new significant items.",
+   "reason": "no citation"
+  }
+ ],
+ "sources": {
+  "usa-1": {
+   "text": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+   "full": "U.S. Navy warship spotted off Cuba as fears of a strike grow Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
+   "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+   "source": "CNBC"
+  },
+  "usa-2": {
+   "text": "US lawmakers increasingly warn Trump against taking military action in Cuba",
+   "full": "US lawmakers increasingly warn Trump against taking military action in Cuba President Trump's escalating pressure on Havana has raised fears of another US military intervention in Latin America.",
+   "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
+   "source": "Al Jazeera"
+  },
+  "usa-7": {
+   "text": "US warship spotted off the coast of Cuba amid mounting tensions",
+   "full": "US warship spotted off the coast of Cuba amid mounting tensions The US warship Hershel “Woody” Williams was spotted off the Cuban coast over the Christmas holidays by cruise ship passengers, as tensions between Washington and Havana continue to mount. The sighting comes after US President Donald Trump said on Thursday that he would decide “in the next couple of weeks” whether to launch military operations against the communist-run island.",
+   "url": "https://www.france24.com/en/americas/20261226-us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions",
+   "source": "France 24"
+  },
+  "russia-2": {
+   "text": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
+   "full": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends Russian missile attacks on Kyiv killed one person and wounded 13 after a 48-hour US-backed Christmas ceasefire ended late Friday, Ukrainian authorities said. Two more holiday truces are planned, although President Volodymyr Zelensky claimed Saturday that Moscow is preparing a \"massive\" new strike.",
+   "url": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends",
+   "source": "France 24"
+  },
+  "russia-9": {
+   "text": "Ukraine: Several Russian strikes reported after Christmas truce ends",
+   "full": "Ukraine: Several Russian strikes reported after Christmas truce ends Russian ballistic missiles struck Kyiv about an hour after the 48-hour Christmas ceasefire expired, killing at least one and wounding 13 people. Explosions rocked the Ukrainian capital and residents were urged to take shelter, Kyiv Mayor Vitali Klitschko said. Ukraine's former ambassador to France and the US in Belgium, Oleh Shamshur, shares further insights.",
+   "url": "https://www.france24.com/en/ukraine-several-russian-strikes-reported-after-christmas-truce-ends",
+   "source": "France 24"
+  },
+  "nigeria-1": {
+   "text": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+   "full": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
+   "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News"
+  },
+  "nigeria-2": {
+   "text": "2027 Politics Watch: Christmas stampedes expose Nigeria’s hunger and public safety crisis",
+   "full": "2027 Politics Watch: Christmas stampedes expose Nigeria’s hunger and public safety crisis At least 39 people died in Christmas gatherings in Calabar and Bauchi. Amnesty International says more than 180 people have died in rice distribution stampedes across Nigeria since May 2023, raising fresh questions about hunger, public safety and the politics of food assistance ahead of the 2027 elections. The post 2027 Politics Watch: Christmas stampedes expose Nigeria’s hunger and public safety ",
+   "url": "https://www.premiumtimesng.com/news/headlines/935023-2027-politics-watch-christmas-stampedes-expose-nigerias-hunger-and-public-safety-crisis.html",
+   "source": "Premium Times"
+  },
+  "china-4": {
+   "text": "China reportedly buys Russian Il-78MK-90A flying tankers as PLA Air Force expands range",
+   "full": "China reportedly buys Russian Il-78MK-90A flying tankers as PLA Air Force expands range The Chinese air force has reportedly ordered upgraded Russian Il-78MK-90A aerial refuelling tankers as Beijing seeks to extend the range and endurance of its growing fleet of warplanes. This comes amid a broader push by the People’s Liberation Army to strengthen its logistical capabilities to sustain increasingly lengthy operations far from home shores, including the construction of larger naval r",
+   "url": "https://www.scmp.com/news/china/military/article/3379408/china-reportedly-buys-russian-il-78mk-90a-flying-tankers-pla-air-force-expands-range",
+   "source": "SCMP"
+  },
+  "russia-1": {
+   "text": "Poland and Finland report new Russian military airspace violations",
+   "full": "Poland and Finland report new Russian military airspace violations The latest incidents raise more concerns that Russia’s war in Ukraine could spread to NATO countries",
+   "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+   "source": "Al Jazeera"
+  },
+  "japan-7": {
+   "text": "Average winter bonus at major Japanese firms hits record ¥1.04 million",
+   "full": "Average winter bonus at major Japanese firms hits record ¥1.04 million The average bonus rose for the fifth straight year, reaching its highest level since comparable data began in 1981, according to a survey.",
+   "url": "https://www.japantimes.co.jp/business/2026/12/26/companies/winter-bonus-major-japanese-firms-record/",
+   "source": "Japan Times"
+  },
+  "india-4": {
+   "text": "India news: Coal mine blast in Meghalaya kills 8",
+   "full": "India news: Coal mine blast in Meghalaya kills 8 An explosion at a coal mine in Meghalaya puts the spotlight on India's illegal coal mining practices. Follow the latest.",
+   "url": "https://www.dw.com/en/india-news-coal-mine-blast-in-meghalaya-kills-8/live-80296675?maca=en-rss-en-all-1573-rdf",
+   "source": "DW"
+  },
+  "brazil-1": {
+   "text": "At least 14 elderly people killed in retirement home fire in Brazil",
+   "full": "At least 14 elderly people killed in retirement home fire in Brazil A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
+   "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News"
+  },
+  "brazil-2": {
+   "text": "Fire at retirement home in Brazil leaves several dead",
+   "full": "Fire at retirement home in Brazil leaves several dead At least 14 people were killed and several others were injured in a fire at a retirement home in southern Brazil on Christmas night. Authorities are investigating the cause of the blaze.",
+   "url": "https://www.dw.com/en/fire-at-retirement-home-in-brazil-leaves-several-dead/a-80296808?maca=en-rss-en-all-1573-rdf",
+   "source": "DW"
+  },
+  "germany-2": {
+   "text": "Germany news: Avalanche warnings in place in Bavarian Alps",
+   "full": "Germany news: Avalanche warnings in place in Bavarian Alps Several ski resorts in Germany have issued warnings about avalanche danger levels because of heavy snowfall. Germany is also struggling to revive its industrial economic output.",
+   "url": "https://www.dw.com/en/germany-news-avalanche-warnings-in-place-in-bavarian-alps/live-80297313?maca=en-rss-en-all-1573-rdf",
+   "source": "DW"
+  }
+ }
+}
