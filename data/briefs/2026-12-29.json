@@ -1,0 +1,215 @@
+{
+ "date": "2026-12-29",
+ "prevDate": "2026-12-28",
+ "provider": "openai",
+ "model": "gpt-4o-mini",
+ "generatedAt": "2026-12-29T03:55:45.625Z",
+ "usage": {
+  "input_tokens": 11135,
+  "output_tokens": 731,
+  "costUSD": 0.0021,
+  "seconds": 8.3
+ },
+ "checks": {
+  "bullets": 18,
+  "dropped": 2,
+  "countryMismatch": 2,
+  "statusMismatch": 0,
+  "missingCountries": 0,
+  "uncited": 0,
+  "badCites": 0,
+  "unsupportedNums": 0,
+  "singleSource": 9,
+  "distinctSources": 10,
+  "newsOutlets": 18
+ },
+ "headline": "U.S. Military Strikes on Cuba Spark International Controversy",
+ "overview": [
+  {
+   "text": "U.S. military strikes on Cuba have prompted swift condemnation from Brazil, Mexico, and other nations, raising questions about international law violations [usa-2][brazil-2] ."
+  },
+  {
+   "text": "China faces new U.S. chip curbs that challenge a temporary trade truce, coinciding with efforts to bolster its domestic semiconductor industry [china-1][china-5] ."
+  },
+  {
+   "text": "Markets exhibited mixed results; S&P 500 fell by 0.16% while FTSE 100 and DAX posted gains of 0.28% and 0.57%, respectively [M:^GSPC][M:^FTSE][M:^GDAXI] ."
+  },
+  {
+   "text": "Japan's yen declined as the dollar strengthened following the U.S. airstrikes, impacting currency dynamics in the region [japan-2] ."
+  }
+ ],
+ "countries": {
+  "china": [
+   {
+    "text": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to the test following an export-control legislation [china-1] ."
+   },
+   {
+    "text": "China's military continues using older equipment in drills despite ongoing modernization efforts [china-3] ."
+   }
+  ],
+  "usa": [
+   {
+    "text": "Trump claims Cuba posed a direct threat to the U.S. after military strikes aimed at its naval capabilities [usa-2] ."
+   },
+   {
+    "text": "The U.S. strikes on Cuba led to cancellations of flights and intensified diplomatic tensions [usa-6][usa-9] ."
+   }
+  ],
+  "russia": [
+   {
+    "text": "Russia's missile incursion into Finland was attributed to a 'technical malfunction' by Putin, amid rising diplomatic tensions [russia-10] ."
+   },
+   {
+    "text": "Russian strikes on Ukraine resulted in casualties in Kyiv, stoking fears of further military escalation [russia-9] ."
+   }
+  ],
+  "japan": [
+   {
+    "text": "Japan's yen has weakened as a result of the U.S. airstrikes on Cuba, contributing to broader regional currency dynamics [japan-2] ."
+   },
+   {
+    "text": "Japan's labor chief pointed out that wages still lag behind other G7 nations, affecting future growth potential [japan-1] ."
+   }
+  ],
+  "france": [
+   {
+    "text": "French officials expressed condemnation of the U.S. airstrikes on Cuba, calling for respect of its sovereignty [france-9][france-8] ."
+   }
+  ],
+  "india": [],
+  "uk": [],
+  "brazil": [
+   {
+    "text": "Brazil condemned the U.S. airstrikes on Cuba, aligning with other Latin American nations advocating for diplomatic solutions [brazil-2][brazil-1] ."
+   }
+  ],
+  "nigeria": [
+   {
+    "text": "Nothing material in today's sources."
+   }
+  ],
+  "germany": [
+   {
+    "text": "Protests erupted in Berlin against U.S. military action in Cuba, reflecting growing public dissent [germany-3] ."
+   }
+  ]
+ },
+ "gaps": [
+  "Details on market reactions to Cuba strikes in non-specified stocks or sectors could provide more clarity on investor sentiment.",
+  "Insights into specific diplomatic maneuvers or discussions between governments concerning the Cuba strikes are not discussed."
+ ],
+ "droppedBullets": [
+  {
+   "text": "India expressed deep concern over the U.S. strikes on Cuba, signaling its stance on regional stability [india-12] .",
+   "reason": "country not named in cited source"
+  },
+  {
+   "text": "No new material items mention impacts from the recent U.S. actions, maintaining a focus on domestic issues [uk-1][uk-2].",
+   "reason": "country not named in cited source"
+  }
+ ],
+ "sources": {
+  "usa-2": {
+   "text": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+   "full": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
+   "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+   "source": "CNBC"
+  },
+  "brazil-2": {
+   "text": "Brazil, Canada and Mexico urge US to halt further strikes on Cuba",
+   "full": "Brazil, Canada and Mexico urge US to halt further strikes on Cuba Brazil, Canada and Mexico called on the United States on Monday to avoid further military action against Cuba, urging Washington to respect the island's sovereignty and pursue diplomacy after President Donald Trump announced a strike on a Havana naval shipyard.",
+   "url": "https://www.france24.com/en/americas/20261229-brazil-canada-and-mexico-urge-us-to-halt-further-strikes-on-cuba",
+   "source": "France 24"
+  },
+  "china-1": {
+   "text": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to the test",
+   "full": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to the test The export-controls legislation comes after a six-month extension of the trade truce between Washington and Beijing.",
+   "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+   "source": "CNBC"
+  },
+  "china-5": {
+   "text": "Year-in-review: milestones that defined China’s chip self-sufficiency drive in 2026",
+   "full": "Year-in-review: milestones that defined China’s chip self-sufficiency drive in 2026 As 2026 nears its end, China’s semiconductor industry can look back on a year spent pivoting from survival to aggressive scaling, and from home-grown artificial intelligence accelerators to breakthroughs in memory and foundational manufacturing tools. Despite tightened Washington export controls, the country’s chipmakers leaned on state capital, mounted blockbuster stock listings and took advantag",
+   "url": "https://www.scmp.com/tech/tech-war/article/3379553/year-review-milestones-defined-chinas-chip-self-sufficiency-drive-2026",
+   "source": "SCMP"
+  },
+  "M:^GSPC": {
+   "text": "S&P 500: 7418.97 (-0.16% 1-day), -0.16% vs prev snapshot",
+   "source": "Yahoo Finance"
+  },
+  "M:^FTSE": {
+   "text": "FTSE 100: 10938 (+0.28% 1-day), +0.00% vs prev snapshot",
+   "source": "Yahoo Finance"
+  },
+  "M:^GDAXI": {
+   "text": "DAX: 26454.58 (+0.57% 1-day), +0.57% vs prev snapshot",
+   "source": "Yahoo Finance"
+  },
+  "japan-2": {
+   "text": "Yen falls as U.S. airstrikes against Cuba fuel dollar rally",
+   "full": "Yen falls as U.S. airstrikes against Cuba fuel dollar rally Most currencies in the Group of 10 declined against the dollar on Monday after news of the strikes were announced.",
+   "url": "https://www.japantimes.co.jp/business/2026/12/29/markets/yen-weakest-since-july/",
+   "source": "Japan Times"
+  },
+  "china-3": {
+   "text": "Why China still uses WWII T-34/85 tanks and Cold War J-8 jets in training drills",
+   "full": "Why China still uses WWII T-34/85 tanks and Cold War J-8 jets in training drills Even as China pushes ahead with a sweeping military modernisation drive, the People’s Liberation Army is continuing to make use of its older equipment, with a World War II-era tank and Cold War fighter jets shown rolling and flying in drills. A Soviet-designed T-34/85 tank and China’s domestically developed second-generation supersonic J-8 interceptors were spotted in action in two separate videos",
+   "url": "https://www.scmp.com/news/china/military/article/3379527/why-china-still-uses-wwii-t-34/85-tanks-and-cold-war-j-8-jets-training-drills",
+   "source": "SCMP"
+  },
+  "usa-6": {
+   "text": "Cuba vows defiance after U.S. military strikes",
+   "full": "Cuba vows defiance after U.S. military strikes The U.S. military struck a Cuban navy shipyard in what President Trump has called \"precision strikes\" to destroy Cuba's offensive. Cuban denies it has any offensive military capability or desires.",
+   "url": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes",
+   "source": "NPR"
+  },
+  "usa-9": {
+   "text": "‘What is the plan?’: Even Trump allies are weary over new foreign intervention in Cuba",
+   "full": "‘What is the plan?’: Even Trump allies are weary over new foreign intervention in Cuba While south Florida's Cuban diaspora appears to be celebrating amid hopes of imminent regime change in Havana, news of the US strikes on Cuba has divided Republicans and drawn widespread condemnation from Democrats, less than a week before control of Congress changes hands.",
+   "url": "https://www.france24.com/en/americas/20261228-strikes-on-cuba-met-with-scattered-support-but-widespread-doubt-in-the-united-states",
+   "source": "France 24"
+  },
+  "russia-10": {
+   "text": "Putin blames 'malfunction', accepts 'responsibility' for Russian missile incursion into Finland",
+   "full": "Putin blames 'malfunction', accepts 'responsibility' for Russian missile incursion into Finland Russian President Vladimir Putin told his Finnish counterpart Alexander Stubb that a Russian cruise missile shot down last week over central Finland had entered the Nordic country's airspace due to a \"technical malfunction\", Finland's presidency said Monday. The incident triggered diplomatic outrage among NATO and European allies and led Finland to summon Russia's ambassador.",
+   "url": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says",
+   "source": "France 24"
+  },
+  "russia-9": {
+   "text": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire",
+   "full": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire Russian strikes on Ukraine killed at least four people and caused blackouts in the capital Kyiv, officials said Monday, ahead of the second of three planned holiday truces. Ukrainian President Volodymyr Zelensky warned that intelligence reports showed that Moscow was preparing \"a new massive strike\" later this week.",
+   "url": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire",
+   "source": "France 24"
+  },
+  "japan-1": {
+   "text": "Wages in Japan still low among G7 countries, Rengo head says",
+   "full": "Wages in Japan still low among G7 countries, Rengo head says \"Workers cannot have future visions, and companies cannot secure excellent domestic employees,\" Tomoko Yoshino says of low wages.",
+   "url": "https://www.japantimes.co.jp/business/2026/12/29/economy/rengo-labor-union-chief-wage/",
+   "source": "Japan Times"
+  },
+  "france-9": {
+   "text": "International condemnation of US strikes on Cuba grows as EU urges 'rapid de-escalation'",
+   "full": "International condemnation of US strikes on Cuba grows as EU urges 'rapid de-escalation' French President Emmanuel Macron said the military action was carried out in violation of international law.",
+   "url": "https://www.euronews.com/2026/12/28/international-condemnation-of-trumps-attack-on-cuba-grows-as-eu-stays-silent",
+   "source": "Euronews"
+  },
+  "france-8": {
+   "text": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
+   "full": "World leaders react to U.S. attack on Cuba, predominantly with condemnation From U.S. ally France, to regional powers Mexico and Brazil, international condemnation was swift after the U.S. launched \"a precision strike\" against Cuba overnight.",
+   "url": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
+   "source": "NPR"
+  },
+  "brazil-1": {
+   "text": "Cuba strike: Argentina and Colombia back it, Brazil and Mexico condemn it",
+   "full": "Cuba strike: Argentina and Colombia back it, Brazil and Mexico condemn it The US air strike on facilities in Havana has divided Latin American governments. Argentina and Colombia backed the operation, while Brazil and Mexico condemned it as a violation of international law. Chile called for dialogue, Peru avoided condemning it and Venezuela remained silent.",
+   "url": "https://en.mercopress.com/2026/12/29/cuba-strike-argentina-and-colombia-back-it-brazil-and-mexico-condemn-it?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "source": "MercoPress"
+  },
+  "germany-3": {
+   "text": "Protests erupt in Rome and Berlin over US strikes on Cuba",
+   "full": "Protests erupt in Rome and Berlin over US strikes on Cuba Demonstrators gathered outside United States embassies in Rome and Berlin on Monday 28 December 2026 to protest against American airstrikes on Cuba. The protests come amid a major diplomatic rupture between Washington and Havana.",
+   "url": "https://www.euronews.com/video/2026/12/28/protests-erupt-in-rome-and-berlin-over-us-strikes-on-cuba",
+   "source": "Euronews"
+  }
+ }
+}
