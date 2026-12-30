@@ -1,0 +1,46 @@
+{
+  "headline": "US Strikes on Cuba Prompt International Backlash",
+  "overview": [
+    "S&P 500 fell 0.34% to 7393.4 amid concerns over escalating US military actions [M:^GSPC].",
+    "Uncertainty surrounding U.S. military actions has contributed to rising volatility, as reflected by the VIX increasing 0.78% [M:^VIX].",
+    "Russia launched missile attacks on Kyiv just hours before a US-brokered ceasefire was set to begin [russia-2]."
+  ],
+  "countries": {
+    "china": [
+      "US air strikes on Cuba have implications for China in defense and economic security, although the direct impact is not clear [china-2].",
+      "China's military build-up is increasing crisis risk with the US and allies, as noted in the Pentagon's annual assessment [china-6]."
+    ],
+    "usa": [
+      "The US conducted airstrikes on a military facility in Cuba, marking a significant escalation in US-Cuba relations [usa-10][usa-11].",
+      "International criticism of the strikes is escalating, with condemnation from various global leaders, including remarks from the UN Secretary General [usa-3][usa-12]."
+    ],
+    "russia": [
+      "Russia's recent missile strike on Kyiv occurs amid warnings the nation is preparing for a significant new assault [russia-2].",
+      "Criticism of the US's actions has come from Russia, emphasizing international law breaches at the United Nations [russia-1]."
+    ],
+    "japan": [
+      "Japan has urged de-escalation following the US airstrikes on Cuba, although it refrained from directly criticizing the US [japan-1]."
+    ],
+    "france": [
+      "France condemned the US strikes on Cuba as violations of international law, mirroring sentiments from other European countries [france-8][france-7]."
+    ],
+    "india": [
+      "India expressed deep concern over the US's military actions in Cuba, calling for restraint and dialogue [india-5]."
+    ],
+    "uk": [
+      "The UK government has not seen evidence justifying the US's military action, with statements from Prime Minister Burnham reflecting skepticism [uk-1]."
+    ],
+    "brazil": [
+      "Brazil condemned the US strikes on Cuba, aligning with other Latin American states in opposition [brazil-1]."
+    ],
+    "nigeria": [
+      "Nothing material in today's sources."
+    ],
+    "germany": [
+      "Germany joined international condemnation of the US strikes on Cuba, as reflected in protests across major European cities [germany-7]."
+    ]
+  },
+  "gaps": [
+    "No specific financial implications or market reactions directly linked to the political developments outside general trends."
+  ]
+}
