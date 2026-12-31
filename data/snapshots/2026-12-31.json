@@ -1,0 +1,1533 @@
+{
+ "date": "2026-12-31",
+ "asof": "2026-12-31T01:52:42.999Z",
+ "markets": {
+  "^GSPC": {
+   "name": "S&P 500",
+   "group": "Equity indices",
+   "v": 7331.44,
+   "chg": -0.84
+  },
+  "^IXIC": {
+   "name": "Nasdaq",
+   "group": "Equity indices",
+   "v": 24729.818,
+   "chg": -0.83
+  },
+  "^DJI": {
+   "name": "Dow Jones",
+   "group": "Equity indices",
+   "v": 49962.51,
+   "chg": -0.98
+  },
+  "^FTSE": {
+   "name": "FTSE 100",
+   "group": "Equity indices",
+   "v": 10948.63,
+   "chg": 0.1
+  },
+  "^GDAXI": {
+   "name": "DAX",
+   "group": "Equity indices",
+   "v": 26585.06,
+   "chg": 0.49
+  },
+  "^FCHI": {
+   "name": "CAC 40",
+   "group": "Equity indices",
+   "v": 8405.01,
+   "chg": 0.05
+  },
+  "^N225": {
+   "name": "Nikkei 225",
+   "group": "Equity indices",
+   "v": 61060.46,
+   "chg": 1.86
+  },
+  "000001.SS": {
+   "name": "Shanghai Comp.",
+   "group": "Equity indices",
+   "v": 3586.2258,
+   "chg": 0.67
+  },
+  "^NSEI": {
+   "name": "Nifty 50",
+   "group": "Equity indices",
+   "v": 25078.65,
+   "chg": -1.23
+  },
+  "^BVSP": {
+   "name": "Bovespa",
+   "group": "Equity indices",
+   "v": 168104.05,
+   "chg": -0.07
+  },
+  "DX-Y.NYB": {
+   "name": "US Dollar Index",
+   "group": "Currencies",
+   "v": 106.995,
+   "chg": 0.17
+  },
+  "EURUSD=X": {
+   "name": "EUR/USD",
+   "group": "Currencies",
+   "v": 1.0597,
+   "chg": -0.3
+  },
+  "USDJPY=X": {
+   "name": "USD/JPY",
+   "group": "Currencies",
+   "v": 162.324,
+   "chg": -0.25
+  },
+  "USDCNY=X": {
+   "name": "USD/CNY",
+   "group": "Currencies",
+   "v": 6.6713,
+   "chg": -0.51
+  },
+  "GBPUSD=X": {
+   "name": "GBP/USD",
+   "group": "Currencies",
+   "v": 1.2695,
+   "chg": -0.29
+  },
+  "^TNX": {
+   "name": "US 10Y yield",
+   "group": "Rates & risk",
+   "v": 5.056,
+   "chg": -0.16
+  },
+  "^VIX": {
+   "name": "VIX (fear gauge)",
+   "group": "Rates & risk",
+   "v": 16.82,
+   "chg": 8.17
+  },
+  "BTC-USD": {
+   "name": "Bitcoin",
+   "group": "Rates & risk",
+   "v": 50918.99,
+   "chg": 6.01
+  }
+ },
+ "countries": {
+  "china": {
+   "name": "China",
+   "news": [
+    {
+     "id": "china-1",
+     "head": "China's factory activity contracts for a third straight month",
+     "summary": "The non-manufacturing PMI came in at 50, compared with 49.7 in November, snapping two straight months of contraction.",
+     "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+     "source": "CNBC",
+     "date": "2026-12-31T01:38:29.000Z"
+    },
+    {
+     "id": "china-2",
+     "head": "China set to start with measured retaliation over U.S. chip curbs",
+     "summary": "Measures restricting China's access to advanced artificial intelligence semiconductors and chipmaking equipment are set to become law on Jan. 2.",
+     "url": "https://www.japantimes.co.jp/business/2026/12/31/tech/china-retaliation-us-chip-curbs/",
+     "source": "Japan Times",
+     "date": "2026-12-31T00:34:00.000Z"
+    },
+    {
+     "id": "china-3",
+     "head": "US companies and 3 countries were main winners from Iran war, Chinese analysis says",
+     "summary": "American corporations, Russia, Turkey and Oman were the main beneficiaries of the US-Israeli attacks on Iran, according to a new Chinese study. “Those who orchestrate wars do not necessarily profit from them – and firing the first shot does not guarantee the power to define the endgame,” according to Li Bingshuo, an assistant researcher at the Institute of West Asian and African Studies at the Chi",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3379826/us-companies-and-3-countries-were-main-winners-iran-war-chinese-analysis-says",
+     "source": "SCMP",
+     "date": "2026-12-31T00:00:16.000Z"
+    },
+    {
+     "id": "china-4",
+     "head": "How China hawk Mike Waltz’s new role as Trump mouthpiece is set to clip his wings",
+     "summary": "In June 2023, Mike Waltz had a blunt message for the White House: stop handing Beijing easy diplomatic wins. As then-secretary of state Antony Blinken prepared to visit China and meet President Xi Jinping, Waltz, a Florida Congressman at the time, argued that the trip would reward Beijing. “Secretary Blinken should not be on this trip,” Waltz told Fox News. He accused Washington of allowing Beijin",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3379827/how-china-hawk-mike-waltzs-new-role-trump-mouthpiece-set-clip-his-wings",
+     "source": "SCMP",
+     "date": "2026-12-30T22:00:23.000Z"
+    },
+    {
+     "id": "china-5",
+     "head": "China and EU can cooperate on clean tech – in Africa on African terms",
+     "summary": "In 2001, in what is now South Sudan, I watched children lay down their weapons. I was the Unicef official leading the demobilisation of 3,551 child soldiers. As a former soldier myself, I found helping them reclaim their futures profoundly personal. It also showed me what becomes possible when people and institutions unite behind a common purpose. Nearly three decades of international service, inc",
+     "url": "https://www.scmp.com/opinion/world-opinion/article/3379706/china-and-eu-can-cooperate-clean-tech-africa-african-terms",
+     "source": "SCMP",
+     "date": "2026-12-30T21:30:08.000Z"
+    },
+    {
+     "id": "china-6",
+     "head": "Will the US strike on Cuba bolster China’s claim on Taiwan?",
+     "summary": "Trump seems to have thrown his weight behind Beijing on the issue.",
+     "url": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss",
+     "source": "Al Jazeera",
+     "date": "2026-12-30T21:00:10.000Z"
+    },
+    {
+     "id": "china-7",
+     "head": "Stranded and stockpiling: how Chinese in Cuba are coping after the US strikes",
+     "summary": "US strikes on Cuba have left Chinese nationals on the island uncertain about their next steps, with some stockpiling fuel and supplies, others stranded by cancelled flights and a few already opting to leave. A Chinese language teacher who has lived in Cuba for 1½ years said shortages of electricity were worsening and supplies of daily necessities were limited. “There has not been any obvious rush ",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3379799/stranded-and-stockpiling-how-chinese-cuba-are-coping-after-us-strikes",
+     "source": "SCMP",
+     "date": "2026-12-30T14:00:19.000Z"
+    },
+    {
+     "id": "china-8",
+     "head": "China embraces the skiing boom",
+     "summary": "Skiing is rapidly gaining popularity in China, with the government actively promoting the sport as part of an effort to encourage more citizens to take to the slopes and boost the country's performance in international competitions. France 24’s Solange Mougin and colleagues at France Télévisions report.",
+     "url": "https://www.france24.com/en/china-embraces-the-skiing-boom",
+     "source": "France 24",
+     "date": "2026-12-30T13:37:22.000Z"
+    },
+    {
+     "id": "china-9",
+     "head": "New Dune film to be released in China despite cancellation of premiere",
+     "summary": "The premiere was reportedly cancelled after the costume designer said an outfit was inspired by the exiled Tibetan leader, the Dalai Lama.",
+     "url": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "date": "2026-12-30T12:51:21.000Z"
+    },
+    {
+     "id": "china-10",
+     "head": "From tourism to ‘Chinamaxxing’, is this a very Chinese time for soft power?",
+     "summary": "From tourism and shopping to the “Chinamaxxing” trend, a shift in how the world sees, experiences and even imitates life in China has been charted on social media in 2026. It started with a wave of non-Asian social media users filming themselves brewing digestion-aiding apple tea, slipping into house slippers and practising traditional longevity exercises. Many used the hashtag “#becomingchinese” ",
+     "url": "https://www.scmp.com/news/china/politics/article/3379789/tourism-chinamaxxing-very-chinese-time-soft-power",
+     "source": "SCMP",
+     "date": "2026-12-30T12:30:15.000Z"
+    },
+    {
+     "id": "china-11",
+     "head": "China and Japan locked in stand-off over Osaka, Chongqing consular appointments",
+     "summary": "China and Japan have been locked in a log-jam over replacing key consuls in major cities amid persisting tensions. Beijing said on Wednesday that it was in talks with Tokyo over approving its new consul general in Osaka, Japan’s second-biggest economic centre. Japan has yet to approve the replacement, which is widely seen as a tit-for-tat response to Beijing holding up Tokyo’s appointment of a new",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3379843/china-and-japan-locked-stand-over-osaka-chongqing-consular-appointments",
+     "source": "SCMP",
+     "date": "2026-12-30T11:52:14.000Z"
+    },
+    {
+     "id": "china-12",
+     "head": "China’s modest tax reform reveals a worrying lack of fiscal courage",
+     "summary": "Local governments need a new source of revenue",
+     "url": "https://www.economist.com/finance-and-economics/2026/12/30/chinas-modest-tax-reform-reveals-a-worrying-lack-of-fiscal-courage",
+     "source": "The Economist",
+     "date": "2026-12-30T11:17:39.000Z",
+     "paywall": true
+    }
+   ],
+   "odds": [
+    {
+     "title": "Will China invade Taiwan by end of 2026?",
+     "url": "https://polymarket.com/event/will-china-invade-taiwan-before-2027",
+     "volume": 51149537,
+     "end": "2027-01-01T04:59:00Z",
+     "outcomes": [
+      {
+       "label": "Will China invade Taiwan by end of 2026?",
+       "p": 0.0015
+      }
+     ]
+    },
+    {
+     "title": "Will China invade Taiwan by December 31, 2027?",
+     "url": "https://polymarket.com/event/will-china-invade-taiwan-by-december-31-2027",
+     "volume": 5269563,
+     "end": "2028-01-01T04:59:00Z",
+     "outcomes": [
+      {
+       "label": "Will China invade Taiwan by December 31, 2027?",
+       "p": 0.115
+      }
+     ]
+    },
+    {
+     "title": "China x Taiwan military clash before 2027?",
+     "url": "https://polymarket.com/event/china-x-taiwan-military-clash-before-2027",
+     "volume": 3712121,
+     "end": "2027-01-01T04:59:00Z",
+     "outcomes": [
+      {
+       "label": "China x Taiwan military clash before 2027?",
+       "p": 0.003
+      }
+     ]
+    }
+   ]
+  },
+  "usa": {
+   "name": "United States",
+   "news": [
+    {
+     "id": "usa-1",
+     "head": "Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says",
+     "summary": "Annualized revenue run-rate for Palantir’s Mavin AI battlefield-management system has crossed $1 billion, and will likely reach $2 billion next year, says William Blair’s Louie DiPalma.",
+     "url": "https://www.marketwatch.com/story/palantir-deepens-u-s-defense-ties-with-pentagon-ai-revenue-set-to-double-in-2027-analyst-says-dafd1550?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "date": "2026-12-30T20:11:00.000Z"
+    },
+    {
+     "id": "usa-2",
+     "head": "Trump’s proposed Somalia remittance ban threatens a vital lifeline",
+     "summary": "Somalia received $3.13 billion in remittances in 2025, supporting families through decades of conflict.",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss",
+     "source": "Al Jazeera",
+     "date": "2026-12-30T19:21:54.000Z"
+    },
+    {
+     "id": "usa-3",
+     "head": "Trump says the US made billions in Venezuela. Is Cuba next?",
+     "summary": "Havana's state-owned cobalt and nickel reserves are among the resources Trump could target for investment.",
+     "url": "https://www.aljazeera.com/news/2026/12/30/trump-says-the-us-made-billions-in-venezuela-is-cuba-next?traffic_source=rss",
+     "source": "Al Jazeera",
+     "date": "2026-12-30T18:56:01.000Z"
+    },
+    {
+     "id": "usa-4",
+     "head": "Why Trump can't expect a repeat of Venezuela-style regime change in Cuba",
+     "summary": "Almost a year after removing Venezuelan president Nicolas Maduro, US President Donald Trump has hinted that a similar change in leadership could be in store for Cuba. But experts warn the regime founded by Fidel Castro has promoted loyalists and purged dissenters over several decades, making the prospect of finding a US-compliant replacement in Havana unlikely.",
+     "url": "https://www.france24.com/en/americas/20261230-cuban-delcy-rodriguez-why-trump-will-struggle-repeat-his-venezuela-move",
+     "source": "France 24",
+     "date": "2026-12-30T17:00:07.000Z"
+    },
+    {
+     "id": "usa-5",
+     "head": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
+     "summary": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
+     "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
+     "source": "CNBC",
+     "date": "2026-12-30T16:39:00.000Z"
+    },
+    {
+     "id": "usa-6",
+     "head": "How Trump is wielding Venezuela's oil to push for regime change in Cuba",
+     "summary": "Havana's crude imports this year have cratered with the exception of some Russian supplies entering the island nation in March, according to the Kpler data.",
+     "url": "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html",
+     "source": "CNBC",
+     "date": "2026-12-30T16:35:48.000Z"
+    },
+    {
+     "id": "usa-7",
+     "head": "Trump overturns Obama's openings to Iran and Cuba",
+     "summary": "The Trump administration has cited allegations of Tehran delivering drones to Havana as a justification for US strikes on Cuba. FRANCE 24’s Leela Jacinto explains the rationals and links between the conflicts in the Middle East and the Caribbean – and how President Trump has overturned the Obama administration’s openings to Iran and Cuba, sparking two new wars in a year with Washington's old foes.",
+     "url": "https://www.france24.com/en/trump-overturns-obama-s-openings-to-iran-and-cuba",
+     "source": "France 24",
+     "date": "2026-12-30T16:35:02.000Z"
+    },
+    {
+     "id": "usa-8",
+     "head": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+     "summary": "JD Vance's 2028 presidential election polling lead has narrowed amid the Iran war, GOP midterm losses and divisions within Donald Trump's MAGA movement.",
+     "url": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
+     "source": "CNBC",
+     "date": "2026-12-30T13:48:53.000Z"
+    },
+    {
+     "id": "usa-9",
+     "head": "Real threat or bluff? What images of alleged Cuban drones shared by Trump reveal",
+     "summary": "To justify the December 28 strikes on Cuba, US President Donald Trump posted a series of photos of what he said were Cuban drones, without sharing any context. While US Secretary of State Marco Rubio called Cuba’s drone program a “risk to national security”, analysis of the images identifies only rudimentary aircraft.",
+     "url": "https://www.france24.com/en/americas/20261230-threat-bluff-images-alleged-cuban-drones-trump",
+     "source": "France 24",
+     "date": "2026-12-30T13:43:06.000Z"
+    },
+    {
+     "id": "usa-10",
+     "head": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
+     "summary": "Lawmakers are questioning whether Cuba posed an imminent threat to the U.S. And, a lawsuit could block federal approval of Trump's construction projects in D.C.",
+     "url": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
+     "source": "NPR",
+     "date": "2026-12-30T12:46:19.000Z"
+    },
+    {
+     "id": "usa-11",
+     "head": "Trump promises a 'free Cuba' at meeting of Latin American allies",
+     "summary": "President Trump vowed to \"drive Communism out of our hemisphere,\" at a meeting of Latin American allies on Tuesday evening, a day after the U.S. launched strikes on Cuba.",
+     "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
+     "source": "NPR",
+     "date": "2026-12-30T12:19:32.000Z"
+    },
+    {
+     "id": "usa-12",
+     "head": "Experts challenge Trump's claims about Cuba's drone program after U.S. strike",
+     "summary": "President Trump pointed to Cuba's evolving drone capabilities as justification for strikes but experts cast doubt.",
+     "url": "https://www.npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike",
+     "source": "NPR",
+     "date": "2026-12-30T12:02:58.000Z"
+    }
+   ],
+   "odds": [
+    {
+     "title": "U.S. diplomat expelled by...?",
+     "url": "https://polymarket.com/event/us-diplomat-expelled-by",
+     "volume": 50549,
+     "end": "2027-07-01T03:59:00Z",
+     "outcomes": [
+      {
+       "label": "June 30, 2027",
+       "p": 0.8295
+      },
+      {
+       "label": "March 31, 2027",
+       "p": 0.7565
+      },
+      {
+       "label": "December 31, 2026",
+       "p": 0.4325
+      }
+     ]
+    }
+   ]
+  },
+  "russia": {
+   "name": "Russia",
+   "news": [
+    {
+     "id": "russia-1",
+     "head": "US-brokered New Year ceasefire between Russia and Ukraine comes into effect",
+     "summary": "The temporary truce will remain in place until 1 January and applies to all types of weapons across Ukrainian territory and the waters of the Black Sea, according to military officials.",
+     "url": "https://www.euronews.com/2026/12/30/us-brokered-new-year-ceasefire-between-russia-and-ukraine-comes-into-effect",
+     "source": "Euronews",
+     "date": "2026-12-30T21:47:42.000Z"
+    },
+    {
+     "id": "russia-2",
+     "head": "New Year’s ceasefire between Russia and Ukraine takes effect",
+     "summary": "A New Year’s truce between Russia and Ukraine has officially begun.",
+     "url": "https://meduza.io/en/news/2026/12/31/new-year-s-ceasefire-between-russia-and-ukraine-takes-effect",
+     "source": "Meduza",
+     "date": "2026-12-30T21:43:56.000Z"
+    },
+    {
+     "id": "russia-3",
+     "head": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+     "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "date": "2026-12-30T21:03:27.000Z"
+    },
+    {
+     "id": "russia-4",
+     "head": "Russian activist Yulia Emelyanova is free and in France after Kazakhstan arrested her and approved her extradition to Russia, BBC reports",
+     "summary": "Russian activist Yulia Emelyanova has flown out of Kazakhstan, where she had been in custody and faced extradition to Russia, and is now in France, the BBC’s Russian service reported.",
+     "url": "https://meduza.io/en/news/2026/12/30/russian-activist-yulia-emelyanova-is-free-and-in-france-after-kazakhstan-arrested-her-and-approved-her-extradition-to-russia-bbc-reports",
+     "source": "Meduza",
+     "date": "2026-12-30T20:45:04.000Z"
+    },
+    {
+     "id": "russia-5",
+     "head": "Moscow is trying to scare Russians with talk of a NATO blockade of Kaliningrad. Meduza visited the exclave and met just one person who believes a major war is coming — a radical pro-Kremlin activist.",
+     "summary": "Throughout December, Russian officials and propagandists have been trying to convince Russians that NATO countries are preparing to blockade Kaliningrad, a Russian region on the Baltic Sea wedged between Poland and Lithuania. Early in the month, Kremlin-controlled media gave extensive coverage to a fake transcript of a conversation in which French President Emmanuel Macron and British Prime Minist",
+     "url": "https://meduza.io/en/feature/2026/12/30/moscow-is-trying-to-scare-russians-with-talk-of-a-nato-blockade-of-kaliningrad-meduza-visited-the-exclave-and-met-just-one-person-who-believes-a-major-war-is-coming-a-radical-pro-kremlin-activist",
+     "source": "Meduza",
+     "date": "2026-12-30T20:34:00.000Z"
+    },
+    {
+     "id": "russia-6",
+     "head": "New Ukraine peace talks possible in January, Kremlin says",
+     "summary": "President Vladimir Putin called President Trump to tell him he wants a 'comprehensive' settlement, not just a pause.",
+     "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss",
+     "source": "Al Jazeera",
+     "date": "2026-12-30T20:26:15.000Z"
+    },
+    {
+     "id": "russia-7",
+     "head": "Moscow court fines journalist Leonid Parfenov for appearing on a Meduza podcast",
+     "summary": "Moscow’s Meshchansky District Court fined journalist Leonid Parfenov 15,000 rubles on a charge of participating in the work of an organization Russia has designated as “undesirable.”",
+     "url": "https://meduza.io/en/news/2026/12/30/moscow-court-fines-journalist-leonid-parfenov-for-appearing-on-a-meduza-podcast",
+     "source": "Meduza",
+     "date": "2026-12-30T19:46:39.000Z"
+    },
+    {
+     "id": "russia-8",
+     "head": "Estonia prepares its border defenses, saying Russia is restoring World War II-era airfields less than 200 kilometers away",
+     "summary": "Russia is restoring World War II-era runways less than 200 kilometers (about 125 miles) from the Estonian border, Estonian Defense Minister Martin Herem said in an interview with the Polish news outlet Wirtualna Polska.",
+     "url": "https://meduza.io/en/news/2026/12/30/estonia-prepares-its-border-defenses-saying-russia-is-restoring-world-war-ii-era-airfields-less-than-200-kilometers-away",
+     "source": "Meduza",
+     "date": "2026-12-30T19:28:48.000Z"
+    },
+    {
+     "id": "russia-9",
+     "head": "How to help political prisoners in Russia and their families in 2027",
+     "summary": "You Are Not Alone (Ty Ne Odin), a project that raises money for Russian political prisoners, has launched a major campaign to pay for basic necessities for people in penal colonies. The project is backed by several independent Russian media outlets, including Meduza, TV Rain, and Mediazona, as well as the Anti-Corruption Foundation, the group founded by Alexey Navalny.",
+     "url": "https://meduza.io/en/feature/2026/12/30/how-to-help-political-prisoners-in-russia-and-their-families-in-2027",
+     "source": "Meduza",
+     "date": "2026-12-30T19:22:34.000Z"
+    },
+    {
+     "id": "russia-10",
+     "head": "Russia and Ukraine swap 350 prisoners each at the Belarusian border, continuing the war’s largest exchange",
+     "summary": "Russia and Ukraine each handed over 350 prisoners in the latest round of an exchange the two countries agreed to during trilateral talks.",
+     "url": "https://meduza.io/en/news/2026/12/30/russia-and-ukraine-swap-350-prisoners-each-at-the-belarusian-border-continuing-the-war-s-largest-exchange",
+     "source": "Meduza",
+     "date": "2026-12-30T18:33:54.000Z"
+    },
+    {
+     "id": "russia-11",
+     "head": "France ready to study intercepting Russian missiles over Ukraine, air force chief says, drawing Kremlin rebuke",
+     "summary": "France is ready to assess whether it would be militarily feasible to intercept Russian missiles over Ukraine, Gen. Jérôme Bellanger, chief of staff of the French Air and Space Force, said in an interview with the French newspaper Le Figaro.",
+     "url": "https://meduza.io/en/news/2026/12/30/france-ready-to-study-intercepting-russian-missiles-over-ukraine-air-force-chief-says-drawing-kremlin-rebuke",
+     "source": "Meduza",
+     "date": "2026-12-30T18:26:46.000Z"
+    },
+    {
+     "id": "russia-12",
+     "head": "‘We’re not eating so we don’t have to use the toilet’: Dozens of buildings in Russian Arctic city still without water or heat on day nine of utility outage",
+     "summary": "For nine days, crews have been trying to repair the damage from a utility outage in Dudinka, a city in northern Krasnoyarsk Krai, Russia. About 1,000 emergency personnel are working in the Arctic city, and the crisis has drawn the attention of federal authorities and the Investigative Committee. But with the New Year holidays approaching, dozens of buildings still have no water or heat, and sewer ",
+     "url": "https://meduza.io/en/feature/2026/12/30/we-re-not-eating-so-we-don-t-have-to-use-the-toilet-dozens-of-buildings-in-russian-arctic-city-still-without-water-or-heat-on-day-nine-of-utility-outage",
+     "source": "Meduza",
+     "date": "2026-12-30T18:21:55.000Z"
+    }
+   ],
+   "odds": [
+    {
+     "title": "Putin out as President of Russia by...?",
+     "url": "https://polymarket.com/event/putin-out-before-2027",
+     "volume": 36336165,
+     "end": "2027-07-01T03:59:00Z",
+     "outcomes": [
+      {
+       "label": "June 30, 2027",
+       "p": 0.065
+      },
+      {
+       "label": "March 31, 2027",
+       "p": 0.0335
+      },
+      {
+       "label": "December 31, 2026",
+       "p": 0.0015
+      }
+     ]
+    },
+    {
+     "title": "NATO x Russia military clash by...?",
+     "url": "https://polymarket.com/event/nato-x-russia-military-clash-in-2025",
+     "volume": 14589221,
+     "end": "2027-01-03T04:59:00Z",
+     "outcomes": [
+      {
+       "label": "December 31",
+       "p": 0.0115
+      }
+     ]
+    },
+    {
+     "title": "Russia x Ukraine Ceasefire by...?",
+     "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by",
+     "volume": 6929045,
+     "end": "2028-01-01T04:59:00Z",
+     "outcomes": [
+      {
+       "label": "December 31, 2027",
+       "p": 0.325
+      },
+      {
+       "label": "June 30, 2027",
+       "p": 0.175
+      },
+      {
+       "label": "March 31, 2027",
+       "p": 0.105
+      },
+      {
+       "label": "December 31",
+       "p": 0.0055
+      }
+     ]
+    }
+   ]
+  },
+  "japan": {
+   "name": "Japan",
+   "news": [
+    {
+     "id": "japan-1",
+     "head": "My husband, 62, wants to retire and visit Japan. Is it selfish to ask him to wait?",
+     "summary": "“I don’t like the idea of him being retired while I’m still working.”",
+     "url": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "date": "2026-12-31T01:45:00.000Z"
+    },
+    {
+     "id": "japan-2",
+     "head": "Generative AI certification test gains popularity as Japan lags in AI adoption",
+     "summary": "More are looking to prove their qualifications as artificial intelligence skills are seen as increasingly necessary to keep up in the workplace.",
+     "url": "https://www.japantimes.co.jp/news/2026/12/31/japan/science-health/ai-certification-test-japan/",
+     "source": "Japan Times",
+     "date": "2026-12-31T01:44:00.000Z"
+    },
+    {
+     "id": "japan-3",
+     "head": "Why Japan’s drone build-up faces a shelf-life risk – and a warship dilemma",
+     "summary": "While Japan has the manufacturing expertise to meet its goal of producing 80,000 drones a year by 2030, analysts say finding enough peacetime buyers to keep factories running could prove a far bigger problem. Stockpiling drones is also risky, they warn, as the war in Ukraine has shown how quickly the technology evolves and renders older models obsolete. Localising components and deciding which typ",
+     "url": "https://www.scmp.com/week-asia/politics/article/3379835/why-japans-drone-build-faces-shelf-life-risk-and-warship-dilemma",
+     "source": "SCMP",
+     "date": "2026-12-31T00:00:21.000Z"
+    },
+    {
+     "id": "japan-4",
+     "head": "China and Japan locked in stand-off over Osaka, Chongqing consular appointments",
+     "summary": "China and Japan have been locked in a log-jam over replacing key consuls in major cities amid persisting tensions. Beijing said on Wednesday that it was in talks with Tokyo over approving its new consul general in Osaka, Japan’s second-biggest economic centre. Japan has yet to approve the replacement, which is widely seen as a tit-for-tat response to Beijing holding up Tokyo’s appointment of a new",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3379843/china-and-japan-locked-stand-over-osaka-chongqing-consular-appointments",
+     "source": "SCMP",
+     "date": "2026-12-30T11:52:14.000Z"
+    },
+    {
+     "id": "japan-5",
+     "head": "Japan’s new foreign worker program may face language training crunch",
+     "summary": "A recent government survey has found that Japanese-language training capacity for its new program may not be sufficient over the medium to long term.",
+     "url": "https://www.japantimes.co.jp/news/2026/12/30/japan/japanese-language-training-capacity/",
+     "source": "Japan Times",
+     "date": "2026-12-30T08:37:00.000Z"
+    },
+    {
+     "id": "japan-6",
+     "head": "Man wielding 3 knives dies in Japan after stabbing himself during police stand-off",
+     "summary": "A man armed with three knives has died in Japan after stabbing himself while police attempted to arrest him for disturbing public order. Police said they received a report on Tuesday night about the blade-wielding suspect creating a nuisance at a convenience store in Tokyo’s Kabukicho entertainment district. Videos circulating on social media show the man in all black, wearing a bucket hat and a l",
+     "url": "https://www.scmp.com/week-asia/people/article/3379805/man-wielding-3-knives-dies-japan-after-stabbing-himself-during-police-stand",
+     "source": "SCMP",
+     "date": "2026-12-30T08:11:18.000Z"
+    },
+    {
+     "id": "japan-7",
+     "head": "Yen’s sudden spike puts traders on alert for intervention",
+     "summary": "The Japanese currency jumped to ¥162.05 per dollar after touching a session low of ¥162.79, before paring some of its gains.",
+     "url": "https://www.japantimes.co.jp/business/2026/12/30/markets/yen-sudden-spike/",
+     "source": "Japan Times",
+     "date": "2026-12-30T06:59:00.000Z"
+    },
+    {
+     "id": "japan-8",
+     "head": "North Korea’s Kim calls Japan ‘most serious’ regional threat and offers Trump olive branch",
+     "summary": "Kim Jong Un used a key year-end policy speech to criticize Japan's military buildup, calling the country a \"cancerous presence\" in Northeast Asia.",
+     "url": "https://www.japantimes.co.jp/news/2026/12/30/japan/north-korea-kim-speech-japan/",
+     "source": "Japan Times",
+     "date": "2026-12-30T05:28:00.000Z"
+    },
+    {
+     "id": "japan-9",
+     "head": "Japan served on the Golan. It should speak up for Nepal’s dead",
+     "summary": "Japan has a stake in the mission's integrity, having deployed the SDF to the region for 17 years and funding 7% of the U.N. peacekeeping budget.",
+     "url": "https://www.japantimes.co.jp/commentary/2026/12/30/japan/nepalese-peacekeeper-deaths/",
+     "source": "Japan Times",
+     "date": "2026-12-30T05:23:00.000Z"
+    },
+    {
+     "id": "japan-10",
+     "head": "Social media and AI give solo travel a boost in Japan",
+     "summary": "Solo travelers' posts about their experiences and advances in generative AI have made it easier for like-minded wanderers to put together itineraries.",
+     "url": "https://www.japantimes.co.jp/news/2026/12/30/japan/society/solo-travel-popularity-japan/",
+     "source": "Japan Times",
+     "date": "2026-12-30T05:21:00.000Z"
+    },
+    {
+     "id": "japan-11",
+     "head": "Heavy snow expected along Sea of Japan around New Year’s Day",
+     "summary": "The Japan Meteorological Agency urged people to stay alert for traffic disruptions caused by snow accumulation, as well as blizzards and avalanches.",
+     "url": "https://www.japantimes.co.jp/news/2026/12/30/japan/snow-forecast-japan-sea-new-year/",
+     "source": "Japan Times",
+     "date": "2026-12-30T03:37:00.000Z"
+    },
+    {
+     "id": "japan-12",
+     "head": "Japan and India take defense ties to the next level",
+     "summary": "Japan and India are moving beyond diplomatic alignment toward more practical military cooperation.",
+     "url": "https://www.japantimes.co.jp/commentary/2026/12/30/japan/india-japan-indo-pacific-deterrence/",
+     "source": "Japan Times",
+     "date": "2026-12-30T03:26:00.000Z"
+    }
+   ],
+   "odds": [
+    {
+     "title": "China x Japan military clash before 2027?",
+     "url": "https://polymarket.com/event/china-x-japan-military-clash-before-2027",
+     "volume": 1580887,
+     "end": "2027-01-01T04:59:00Z",
+     "outcomes": [
+      {
+       "label": "China x Japan military clash before 2027?",
+       "p": 0.0035
+      }
+     ]
+    },
+    {
+     "title": "Japan 10Y Bond Yield: End of 2026",
+     "url": "https://polymarket.com/event/japan-10y-bond-yield-end-of-2026",
+     "volume": 162796,
+     "end": "2027-02-01T04:59:00Z",
+     "outcomes": [
+      {
+       "label": "2.8-3.0%",
+       "p": 0.9555
+      },
+      {
+       "label": "2.6-2.8%",
+       "p": 0.033
+      },
+      {
+       "label": "3.0%+",
+       "p": 0.008
+      },
+      {
+       "label": "2.2-2.4%",
+       "p": 0.007
+      }
+     ]
+    },
+    {
+     "title": "Japan Core CPI YoY in 2026",
+     "url": "https://polymarket.com/event/japan-core-cpi-yoy-in-2026-20260617224131789",
+     "volume": 158796,
+     "end": "2027-04-01T03:59:00Z",
+     "outcomes": [
+      {
+       "label": "≤1.9%",
+       "p": 0.954
+      },
+      {
+       "label": "2.0-2.4%",
+       "p": 0.0265
+      },
+      {
+       "label": "2.5-2.9%",
+       "p": 0.0035
+      },
+      {
+       "label": "3.0-3.4%",
+       "p": 0.0015
+      }
+     ]
+    }
+   ]
+  },
+  "france": {
+   "name": "France",
+   "news": [
+    {
+     "id": "france-1",
+     "head": "France under 'unprecedented' wave of AI-powered cyberattacks — PM",
+     "summary": "AI was enabling cyberattacks on an \"industrial scale,\" according to French Prime Minister Sebastien Lecornu. The latest targets were the websites of the French National Assembly and a page on parliamentary elections.",
+     "url": "https://www.dw.com/en/france-under-unprecedented-wave-of-ai-powered-cyberattacks-pm/a-80323519?maca=en-rss-en-all-1573-rdf",
+     "source": "DW",
+     "date": "2026-12-31T01:31:00.000Z"
+    },
+    {
+     "id": "france-2",
+     "head": "French PM Lecornu blames AI for 'wave' of cyberattacks as parliament site goes offline",
+     "summary": "Artificial intelligence is enabling hackers to carry out cyberattacks \"on an industrial scale\", French Prime Minister Sébastien Lecornu warned on Wednesday, hours after the website of France's National Assembly became the latest casualty of a wave of hacks targeting French companies and institutions.",
+     "url": "https://www.france24.com/en/france/20261230-french-pm-lecornu-blames-ai-wave-cyberattacks-after-parliament-site-hit",
+     "source": "France 24",
+     "date": "2026-12-30T16:12:07.000Z"
+    },
+    {
+     "id": "france-3",
+     "head": "French police launch new unit to target migrant 'taxi boats' in Channel, UK says",
+     "summary": "The scheme \"will be funded through the payment-by-results UK-France agreement, ensuring investment is directed towards activity delivering the greatest impact,\" the Home Office said.",
+     "url": "https://www.euronews.com/2026/12/30/french-police-launch-new-unit-to-target-migrant-taxi-boats-in-channel-uk-says",
+     "source": "Euronews",
+     "date": "2026-12-30T12:04:36.000Z"
+    },
+    {
+     "id": "france-4",
+     "head": "Corsican crime figure shot dead in French Riviera",
+     "summary": "Joseph Menconi was ambushed in his car near the famous Promenade de la Croisette in Cannes.",
+     "url": "https://www.bbc.co.uk/news/articles/c64ggenxepklo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "date": "2026-12-30T11:50:23.000Z"
+    },
+    {
+     "id": "france-5",
+     "head": "New UK-funded French task force to target small boat crossings from remote spots",
+     "summary": "The unit has been created to stop boats in remote areas amid fears that gangs will move operations.",
+     "url": "https://www.bbc.co.uk/news/articles/cky887z36686o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Politics",
+     "date": "2026-12-30T08:27:38.000Z"
+    },
+    {
+     "id": "france-6",
+     "head": "Greece to enforce social media ban for under-15s from January 1",
+     "summary": "Countries including Australia, the UK, Italy, France and Norway have already adopted or announced bans on social media.",
+     "url": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1?traffic_source=rss",
+     "source": "Al Jazeera",
+     "date": "2026-12-30T20:35:04.000Z"
+    },
+    {
+     "id": "france-7",
+     "head": "A look back at those we lost in 2026, from Dolly Parton to Jesse Jackson and Clint Eastwood",
+     "summary": "A number of iconic personalities passed away in 2026, including political activists, legendary entertainers and long-serving political figures. From Dolly Parton to Jesse Jackson and from Gloria Steinem to Clint Eastwood, FRANCE 24 looks back at some of those we lost this past year.",
+     "url": "https://www.france24.com/en/culture/20261230-look-back-at-those-we-lost-in-2026-from-dolly-parton-to-jesse-jackson-and-clint-eastwood",
+     "source": "France 24",
+     "date": "2026-12-30T20:22:05.000Z"
+    },
+    {
+     "id": "france-8",
+     "head": "Trump overturns Obama's openings to Iran and Cuba",
+     "summary": "The Trump administration has cited allegations of Tehran delivering drones to Havana as a justification for US strikes on Cuba. FRANCE 24’s Leela Jacinto explains the rationals and links between the conflicts in the Middle East and the Caribbean – and how President Trump has overturned the Obama administration’s openings to Iran and Cuba, sparking two new wars in a year with Washington's old foes.",
+     "url": "https://www.france24.com/en/trump-overturns-obama-s-openings-to-iran-and-cuba",
+     "source": "France 24",
+     "date": "2026-12-30T16:35:02.000Z"
+    },
+    {
+     "id": "france-9",
+     "head": "Israeli intelligence links Iran to alleged Cuban drone threat to US",
+     "summary": "Meanwhile, a Reuters investigation has revealed that Donald Trump was briefed by Israeli intelligence in 2025 about an alleged Iranian drone supply to Cuba, which could potentially threaten US targets. The report raises questions about how the alleged threat factored into the US decision to strike Cuba. FRANCE 24’s Leela Jacinto explains what this reveals about Trump’s foreign policy priorities.",
+     "url": "https://www.france24.com/en/israeli-intelligence-links-iran-to-alleged-cuban-drone-threat-to-us",
+     "source": "France 24",
+     "date": "2026-12-30T16:15:27.000Z"
+    },
+    {
+     "id": "france-10",
+     "head": "China embraces the skiing boom",
+     "summary": "Skiing is rapidly gaining popularity in China, with the government actively promoting the sport as part of an effort to encourage more citizens to take to the slopes and boost the country's performance in international competitions. France 24’s Solange Mougin and colleagues at France Télévisions report.",
+     "url": "https://www.france24.com/en/china-embraces-the-skiing-boom",
+     "source": "France 24",
+     "date": "2026-12-30T13:37:22.000Z"
+    },
+    {
+     "id": "france-11",
+     "head": "New York gears up for iconic New Year’s Eve countdown",
+     "summary": "Preparations are underway in New York’s Times Square ahead of the thousands of people expected to gather there to ring in the New Year. Millions more around the world will be watching from home as the iconic ball drops at midnight. France 24’s Monte Francis reports.",
+     "url": "https://www.france24.com/en/new-york-gears-up-for-iconic-new-year-s-eve-countdown",
+     "source": "France 24",
+     "date": "2026-12-30T11:40:31.000Z"
+    },
+    {
+     "id": "france-12",
+     "head": "El Nino batters Latin America",
+     "summary": "The El Niño weather phenomenon is intensifying extreme weather across South America. In southern Paraguay, authorities have ordered some residents to evacuate as storms and flooding push the Paraguay River to record levels. Meanwhile, a mudslide in Peru earlier this month killed more than 70 people, with dozens still missing. France 24’s Solange Mougin reports.",
+     "url": "https://www.france24.com/en/el-nino-batters-latin-america",
+     "source": "France 24",
+     "date": "2026-12-30T11:39:13.000Z"
+    }
+   ],
+   "odds": [
+    {
+     "title": "French Presidential Election Winner",
+     "url": "https://polymarket.com/event/next-french-presidential-election",
+     "volume": 215073058,
+     "end": "2027-04-19T03:59:00Z",
+     "outcomes": [
+      {
+       "label": "Marine Le Pen",
+       "p": 0.4845
+      },
+      {
+       "label": "David Lisnard",
+       "p": 0.2965
+      },
+      {
+       "label": "Jean-Luc Mélenchon",
+       "p": 0.095
+      },
+      {
+       "label": "François Hollande",
+       "p": 0.056
+      }
+     ]
+    },
+    {
+     "title": "France declares state of emergency by...?",
+     "url": "https://polymarket.com/event/france-declares-state-of-emergency-byptptpt",
+     "volume": 2919443,
+     "end": "2027-01-01T04:59:00Z",
+     "outcomes": [
+      {
+       "label": "December 31",
+       "p": 0.0015
+      }
+     ]
+    },
+    {
+     "title": "2027 French Presidential Election: who will be on the ballot?",
+     "url": "https://polymarket.com/event/2027-french-presidential-election-who-will-be-on-the-ballot",
+     "volume": 1347153,
+     "end": "2027-04-18T23:59:00Z",
+     "outcomes": [
+      {
+       "label": "Jean-Luc Mélenchon",
+       "p": 0.9645
+      },
+      {
+       "label": "David Lisnard",
+       "p": 0.9585
+      },
+      {
+       "label": "Marine Le Pen",
+       "p": 0.935
+      },
+      {
+       "label": "Nathalie Arthaud",
+       "p": 0.91
+      }
+     ]
+    }
+   ]
+  },
+  "india": {
+   "name": "India",
+   "news": [
+    {
+     "id": "india-1",
+     "head": "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
+     "summary": "Bain Capital, Blackstone and Japanese financial behemoth MUFG invested in Indian shadow lenders earlier this year to get a slice of the growing demand for gold loans.",
+     "url": "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html",
+     "source": "CNBC",
+     "date": "2026-12-31T00:24:13.000Z"
+    },
+    {
+     "id": "india-2",
+     "head": "India sets up commission to redraw country's electoral map",
+     "summary": "The new commission is tasked with a major electoral overhaul that would also expand India's parliament and pave the way for more female lawmakers. But opposition parties fear the move would will benefit the ruling BJP.",
+     "url": "https://www.dw.com/en/india-sets-up-commission-to-redraw-country-s-electoral-map/a-80323490?maca=en-rss-en-all-1573-rdf",
+     "source": "DW",
+     "date": "2026-12-30T23:19:00.000Z"
+    },
+    {
+     "id": "india-3",
+     "head": "The 'quiet' Indian films that made a mark in 2026",
+     "summary": "Indian cinema saw many smaller films win over audiences in unexpected ways this year.",
+     "url": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "date": "2026-12-30T23:17:53.000Z"
+    },
+    {
+     "id": "india-4",
+     "head": "Indian student who claims to have got admission into University of Texas Dallas asks why her F-1 visa was rejected, X users advise her to study in India",
+     "summary": "",
+     "url": "https://timesofindia.indiatimes.com/world/us/indian-student-who-claims-to-have-got-admission-into-university-of-texas-dallas-asks-why-her-f-1-visa-was-rejected-social-media-users-advise-her-to-study-in-india/articleshow/137181936.cms",
+     "source": "Times of India",
+     "date": "2026-12-30T20:14:01.000Z"
+    },
+    {
+     "id": "india-5",
+     "head": "India's astrologers losing customers to AI apps",
+     "summary": "ChatGPT and AI-powered astrology apps are challenging India's traditional astrologers. But can technology replace the human trust at the heart of a centuries-old practice?",
+     "url": "https://www.dw.com/en/india-s-astrologers-losing-customers-to-ai-apps/a-80321191?maca=en-rss-en-all-1573-rdf",
+     "source": "DW",
+     "date": "2026-12-30T15:14:00.000Z"
+    },
+    {
+     "id": "india-6",
+     "head": "China’s support to Pakistan, Yarlung Tsangpo dam undercut efforts to improve ties with India: U.S. report",
+     "summary": "China’s broader national strategy was aimed at becoming a global great power through sustained military, economic, and technological development to advance its interests worldwide",
+     "url": "https://www.thehindu.com/news/international/chinas-support-to-pakistan-yarlung-tsangpo-dam-undercut-efforts-to-improve-ties-with-india-us-report/article71872406.ece",
+     "source": "The Hindu",
+     "date": "2026-12-30T11:43:39.000Z"
+    },
+    {
+     "id": "india-7",
+     "head": "Will Trump’s offshoring review stall India’s US$100 billion hub boom?",
+     "summary": "US President Donald Trump has ordered a review of American companies moving white-collar jobs overseas, creating uncertainty and potentially slowing hiring at India’s corporate service hubs – a sector worth nearly US$100 billion. Yet analysts say US companies are unlikely to close the hubs because they increasingly use them for advanced research and technology work. In a presidential memorandum is",
+     "url": "https://www.scmp.com/week-asia/economics/article/3379839/will-trumps-offshoring-review-stall-indias-us100-billion-hub-boom",
+     "source": "SCMP",
+     "date": "2026-12-30T11:30:12.000Z"
+    },
+    {
+     "id": "india-8",
+     "head": "Chinese exporters face choice as India tariffs phone cases: relocate or risk losing out?",
+     "summary": "iPhone cases have become a potential flashpoint between the world’s two most populous countries, as India’s new five-year anti-dumping duty on most Chinese mobile phone covers could force exporters to choose between moving production and losing orders. It may also curb the practice of routing the goods through third countries, analysts said. The South Asian country last week imposed an additional ",
+     "url": "https://www.scmp.com/economy/global-economy/article/3379816/chinese-exporters-face-choice-india-tariffs-phone-cases-relocate-or-risk-losing-out",
+     "source": "SCMP",
+     "date": "2026-12-30T09:30:08.000Z"
+    },
+    {
+     "id": "india-9",
+     "head": "Maldivian presidential aide says denied entry to India, held at Chennai airport for six hours",
+     "summary": "An Indian government source indicated that Mohamed Ikram Abdul Latheef, the Under Secretary for Strategic Communications at the Maldivian President's Office, was likely trying to enter the country on the wrong visa",
+     "url": "https://www.thehindu.com/news/national/maldivian-presidential-aide-says-denied-entry-to-india-held-at-chennai-airport-for-six-hours/article71870221.ece",
+     "source": "The Hindu",
+     "date": "2026-12-30T05:20:30.000Z"
+    },
+    {
+     "id": "india-10",
+     "head": "India's biggest corporate feuds that went public in 2026",
+     "summary": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
+     "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "date": "2026-12-30T01:40:10.000Z"
+    },
+    {
+     "id": "india-11",
+     "head": "Bangladesh ‘summons’ Indian High Commissioner over Hasina’s failed homecoming bid, MEA pushes back",
+     "summary": "High Commissioner Dinesh Trivedi was handed a protest note over Ms. Hasina’s attempt to re-enter Bangladesh via a major western land border crossing",
+     "url": "https://www.thehindu.com/news/international/bangladesh-slams-sheikh-hasinas-attempt-to-return-renews-extradition-demand/article71867526.ece",
+     "source": "The Hindu",
+     "date": "2026-12-29T17:12:39.000Z"
+    },
+    {
+     "id": "india-12",
+     "head": "The Petrapole moment and what it means for India-Bangladesh ties",
+     "summary": "The activities surrounding Sheikh Hasina’s return to Bangladesh have raised questions about India-Bangladesh ties, as a year prior, India began reaching out to Tarique Rahman and the BNP. Questions are also being raised on the future of bilateral ties between India and Bangladesh and the political space available to the Awami League in Bangladesh",
+     "url": "https://www.thehindu.com/news/national/the-petrapole-moment-and-what-it-means-for-india-bangladesh-relation/article71868462.ece",
+     "source": "The Hindu",
+     "date": "2026-12-29T13:30:15.000Z"
+    }
+   ],
+   "odds": [
+    {
+     "title": "India strike on Pakistan by...?",
+     "url": "https://polymarket.com/event/india-strike-on-pakistan-by",
+     "volume": 1027191,
+     "end": "2027-01-01T04:59:00Z",
+     "outcomes": [
+      {
+       "label": "December 31, 2026",
+       "p": 0.0075
+      }
+     ]
+    },
+    {
+     "title": "Modi out by December 31, 2026?",
+     "url": "https://polymarket.com/event/modi-out-before-2027",
+     "volume": 567734,
+     "end": "2027-01-01T04:59:00Z",
+     "outcomes": [
+      {
+       "label": "Modi out by December 31, 2026?",
+       "p": 0.0005
+      }
+     ]
+    },
+    {
+     "title": "China x India military clash by...?",
+     "url": "https://polymarket.com/event/china-x-india-military-clash-by-december-31",
+     "volume": 408286,
+     "end": "2027-01-01T04:59:00Z",
+     "outcomes": [
+      {
+       "label": "December 31, 2026",
+       "p": 0.002
+      }
+     ]
+    }
+   ]
+  },
+  "uk": {
+   "name": "United Kingdom",
+   "news": [
+    {
+     "id": "uk-1",
+     "head": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+     "summary": "Questions are being raised about Britain's energy security and the system's increasing cost.",
+     "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "date": "2026-12-31T00:07:05.000Z"
+    },
+    {
+     "id": "uk-2",
+     "head": "UK couple sentenced after keeping 84 dogs in squalid conditions",
+     "summary": "David and Delphine Parkes were given suspended prison terms after inspectors found dozens of Springer Spaniels and Patterdale Terriers living among dirt and faeces.",
+     "url": "https://www.euronews.com/2026/12/30/uk-couple-sentenced-after-keeping-84-dogs-in-squalid-conditions",
+     "source": "Euronews",
+     "date": "2026-12-30T17:32:55.000Z"
+    },
+    {
+     "id": "uk-3",
+     "head": "French police launch new unit to target migrant 'taxi boats' in Channel, UK says",
+     "summary": "The scheme \"will be funded through the payment-by-results UK-France agreement, ensuring investment is directed towards activity delivering the greatest impact,\" the Home Office said.",
+     "url": "https://www.euronews.com/2026/12/30/french-police-launch-new-unit-to-target-migrant-taxi-boats-in-channel-uk-says",
+     "source": "Euronews",
+     "date": "2026-12-30T12:04:36.000Z"
+    },
+    {
+     "id": "uk-4",
+     "head": "New UK-funded French task force to target small boat crossings from remote spots",
+     "summary": "The unit has been created to stop boats in remote areas amid fears that gangs will move operations.",
+     "url": "https://www.bbc.co.uk/news/articles/cky887z36686o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Politics",
+     "date": "2026-12-30T08:27:38.000Z"
+    },
+    {
+     "id": "uk-5",
+     "head": "UK 'can't support' US strikes on Cuba, says Burnham",
+     "summary": "The prime minister says the UK government has not seen evidence that would justify the US's military action.",
+     "url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Politics",
+     "date": "2026-12-29T15:51:58.000Z"
+    },
+    {
+     "id": "uk-6",
+     "head": "Greece to enforce social media ban for under-15s from January 1",
+     "summary": "Countries including Australia, the UK, Italy, France and Norway have already adopted or announced bans on social media.",
+     "url": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1?traffic_source=rss",
+     "source": "Al Jazeera",
+     "date": "2026-12-30T20:35:04.000Z"
+    }
+   ],
+   "odds": [
+    {
+     "title": "Nigel Farage out as Reform UK leader by...?",
+     "url": "https://polymarket.com/event/nigel-farage-out-as-reform-uk-leader-in-2026-20260622233131512",
+     "volume": 322092,
+     "end": "2027-04-01T03:59:00Z",
+     "outcomes": [
+      {
+       "label": "March 31, 2027",
+       "p": 0.09
+      },
+      {
+       "label": "December 31, 2026",
+       "p": 0.0015
+      }
+     ]
+    },
+    {
+     "title": "How many UK Prime Ministers by end of 2027?",
+     "url": "https://polymarket.com/event/how-many-uk-prime-ministers-by-end-of-2027-20260706201826008",
+     "volume": 302671,
+     "end": "2028-01-01T04:59:00Z",
+     "outcomes": [
+      {
+       "label": "2",
+       "p": 0.83
+      },
+      {
+       "label": "3",
+       "p": 0.155
+      },
+      {
+       "label": "4+",
+       "p": 0.017
+      }
+     ]
+    },
+    {
+     "title": "UK Annual GDP Growth 2026",
+     "url": "https://polymarket.com/event/uk-annual-gdp-growth-2026",
+     "volume": 143043,
+     "end": "2027-02-13T04:59:00Z",
+     "outcomes": [
+      {
+       "label": "1-2%",
+       "p": 0.9975
+      },
+      {
+       "label": "0-1%",
+       "p": 0.0015
+      },
+      {
+       "label": "2-3%",
+       "p": 0.0015
+      },
+      {
+       "label": "<0",
+       "p": 0.0005
+      }
+     ]
+    }
+   ]
+  },
+  "brazil": {
+   "name": "Brazil",
+   "news": [
+    {
+     "id": "brazil-1",
+     "head": "Cuba strike: Argentina and Colombia back it, Brazil and Mexico condemn it",
+     "summary": "The US air strike on facilities in Havana has divided Latin American governments. Argentina and Colombia backed the operation, while Brazil and Mexico condemned it as a violation of international law. Chile called for dialogue, Peru avoided condemning it and Venezuela remained silent.",
+     "url": "https://en.mercopress.com/2026/12/29/cuba-strike-argentina-and-colombia-back-it-brazil-and-mexico-condemn-it?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "source": "MercoPress",
+     "date": "2026-12-29T03:39:00.000Z"
+    }
+   ],
+   "odds": [
+    {
+     "title": "Brazil Annual Inflation 2026",
+     "url": "https://polymarket.com/event/brazil-annual-inflation-2026",
+     "volume": 357670,
+     "end": "2027-01-13T04:59:00Z",
+     "outcomes": [
+      {
+       "label": "5.00-5.49%",
+       "p": 0.9685
+      },
+      {
+       "label": "4.00-4.49%",
+       "p": 0.007
+      },
+      {
+       "label": "5.50-5.99%",
+       "p": 0.0055
+      },
+      {
+       "label": "4.50-4.99%",
+       "p": 0.0035
+      }
+     ]
+    },
+    {
+     "title": "Alexandre de Moraes out as Brazil Supreme Court Justice?",
+     "url": "https://polymarket.com/event/alexandre-de-moraes-out-as-brazil-supreme-court-justice",
+     "volume": 308379,
+     "end": "2027-01-01T04:59:00Z",
+     "outcomes": [
+      {
+       "label": "Alexandre de Moraes out as Brazil Supreme Court Justice?",
+       "p": 0.0015
+      }
+     ]
+    },
+    {
+     "title": "Any Brazil STF Justice removed by impeachment before 2027?",
+     "url": "https://polymarket.com/event/any-brazil-stf-justice-removed-by-impeachment-before-2027",
+     "volume": 112974,
+     "end": "2027-01-01T04:59:00Z",
+     "outcomes": [
+      {
+       "label": "Any Brazil STF Justice removed by impeachment before 2027?",
+       "p": 0.004
+      }
+     ]
+    }
+   ]
+  },
+  "nigeria": {
+   "name": "Nigeria",
+   "news": [
+    {
+     "id": "nigeria-1",
+     "head": "Yuletide: Abuja fun seekers face risks from lack of ambulances at amusement parks, public spaces",
+     "summary": "PREMIUM TIMES found that three of five popular public locations visited in Abuja had no visible ambulance or medical team on standby, despite large crowds gathering at the venues. The post Yuletide: Abuja fun seekers face risks from lack of ambulances at amusement parks, public spaces appeared first on Premium Times Nigeria .",
+     "url": "https://www.premiumtimesng.com/features-and-interviews/935870-yuletide-abuja-fun-seekers-face-risks-from-lack-of-ambulances-at-amusement-parks-public-spaces.html",
+     "source": "Premium Times",
+     "date": "2026-12-30T19:21:07.000Z"
+    },
+    {
+     "id": "nigeria-2",
+     "head": "Five major issues that shaped Nigeria’s upstream oil sector in 2026",
+     "summary": "Improved crude oil production, increased drilling activities, fresh investment commitments, domestic crude supply and regulatory reforms were among the major developments that shaped Nigeria’s upstream petroleum sector in 2026 The post Five major issues that shaped Nigeria’s upstream oil sector in 2026 appeared first on Premium Times Nigeria .",
+     "url": "https://www.premiumtimesng.com/business/business-news/935873-five-major-issues-that-shaped-nigerias-upstream-oil-sector-in-2026.html",
+     "source": "Premium Times",
+     "date": "2026-12-30T18:54:32.000Z"
+    },
+    {
+     "id": "nigeria-3",
+     "head": "Abiodun rewards Nigeria’s best teacher with new car, N2.5m fuel support",
+     "summary": "The governor who made the presentation on Wednesday, also announced further rewards for other Ogun State schools and education professionals who distinguished themselves at the national awards. The post Abiodun rewards Nigeria’s best teacher with new car, N2.5m fuel support appeared first on Premium Times Nigeria .",
+     "url": "https://www.premiumtimesng.com/promoted/935867-abiodun-rewards-nigerias-best-teacher-with-new-car-n2-5m-fuel-support.html",
+     "source": "Premium Times",
+     "date": "2026-12-30T17:42:49.000Z"
+    },
+    {
+     "id": "nigeria-4",
+     "head": "Tinubu hails $2.5bn NNPC-UTM FLNG project, says facility will create 7,000 jobs",
+     "summary": "A consortium of 11 banks led by the African Export-Import Bank (Afreximbank) is financing the $2.5 billion project. The post Tinubu hails $2.5bn NNPC-UTM FLNG project, says facility will create 7,000 jobs appeared first on Premium Times Nigeria .",
+     "url": "https://www.premiumtimesng.com/news/top-news/935864-tinubu-hails-2-5bn-nnpc-utm-flng-project-says-facility-will-create-7000-jobs.html",
+     "source": "Premium Times",
+     "date": "2026-12-30T17:33:42.000Z"
+    },
+    {
+     "id": "nigeria-5",
+     "head": "APC accuses Atiku of threatening Nigeria’s unity, warns against intimidating judiciary",
+     "summary": "\"Any candidate or aspirant who impugns the judiciary’s integrity when its judgments are unfavourable to him and praises it when he gets a favourable verdict is unfit to hold high office.\" The post APC accuses Atiku of threatening Nigeria’s unity, warns against intimidating judiciary appeared first on Premium Times Nigeria .",
+     "url": "https://www.premiumtimesng.com/news/top-news/935855-apc-accuses-atiku-of-threatening-nigerias-unity-warns-against-intimidating-judiciary.html",
+     "source": "Premium Times",
+     "date": "2026-12-30T16:47:16.000Z"
+    },
+    {
+     "id": "nigeria-6",
+     "head": "The Mahmid Arab: Nigeria’s test of border security and state responsibility, By Crispin Oduobuk",
+     "summary": "The arrival of members of the Mahmid Arab community in Yobe State presents precisely this challenge. It calls for vigilance, sound intelligence and effective border management. It also demands restraint. In a country where public anxiety about insecurity can easily become fertile ground for ethnic suspicion and misinformation, the difference between careful scrutiny and collective suspicion matter",
+     "url": "https://www.premiumtimesng.com/business/business-insights/935846-the-mahmid-arab-nigerias-test-of-border-security-and-state-responsibility-by-crispin-oduobuk.html",
+     "source": "Premium Times",
+     "date": "2026-12-30T16:34:51.000Z"
+    },
+    {
+     "id": "nigeria-7",
+     "head": "Voter apathy threatens turnout in Nigeria's general election",
+     "summary": "More than 100 million people are registered to vote but just 27 per cent cast their ballots in the 2023 polls.",
+     "url": "http://www.africanews.com/2026/12/30/voter-apathy-threatens-turnout-in-nigerias-general-election/",
+     "source": "Africanews",
+     "date": "2026-12-30T16:23:22.000Z"
+    },
+    {
+     "id": "nigeria-8",
+     "head": "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage",
+     "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
+     "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "date": "2026-12-30T11:56:25.000Z"
+    },
+    {
+     "id": "nigeria-9",
+     "head": "Co-pilot who survived Nigeria plane crash dies in hospital",
+     "summary": "All five crew members are now dead - investigators are trying to determine the cause of the crash.",
+     "url": "https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "date": "2026-12-30T10:28:38.000Z"
+    },
+    {
+     "id": "nigeria-10",
+     "head": "Nigerian opposition ADC party takes leadership dispute to Supreme Court",
+     "summary": "The ADC is challenging a lower court ruling that could prevent its presidential candidate, Atiku Abubakar, from standing in the 16 January polls.",
+     "url": "http://www.africanews.com/2026/12/30/nigerian-opposition-adc-party-takes-leadership-dispute-to-supreme-court/",
+     "source": "Africanews",
+     "date": "2026-12-30T10:24:14.000Z"
+    },
+    {
+     "id": "nigeria-11",
+     "head": "'Rig and die': Nigeria's controversial social media slogan against voter fraud",
+     "summary": "A slogan aimed at warning about possible vote-rigging could instead be interpreted as a threat.",
+     "url": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "date": "2026-12-30T03:31:51.000Z"
+    },
+    {
+     "id": "nigeria-12",
+     "head": "Calabar carnival transforms Nigerian streets into Africa’s biggest party",
+     "summary": "Dancers in vivid costumes filled Calabar for Nigeria’s Calabar Carnival, celebrating music, dance and culture in Africa’s ‘biggest street party’.",
+     "url": "http://www.africanews.com/2026/12/29/calabar-carnival-transforms-nigerian-streets-into-africas-biggest-party/",
+     "source": "Africanews",
+     "date": "2026-12-29T10:17:56.000Z"
+    }
+   ],
+   "odds": [
+    {
+     "title": "Kaduna, Nigeria Governor Election Winner",
+     "url": "https://polymarket.com/event/kaduna-nigeria-governor-election-winner",
+     "volume": 38008,
+     "end": "2027-02-07T04:59:00Z",
+     "outcomes": [
+      {
+       "label": "Uba Sani",
+       "p": 0.82
+      },
+      {
+       "label": "Shehu Bawa",
+       "p": 0.1115
+      },
+      {
+       "label": "Mohammed Ashiru Isa",
+       "p": 0.07
+      },
+      {
+       "label": "Danjuma Laah",
+       "p": 0.006
+      }
+     ]
+    },
+    {
+     "title": "Delta, Nigeria Governor Election Winner",
+     "url": "https://polymarket.com/event/delta-nigeria-governor-election-winner",
+     "volume": 25836,
+     "end": "2027-02-07T04:59:00Z",
+     "outcomes": [
+      {
+       "label": "Oborevwori Sheriff Francis Orohwedor",
+       "p": 0.805
+      },
+      {
+       "label": "Barry Avotu Johnson",
+       "p": 0.0315
+      },
+      {
+       "label": "Ogboru Great Ovedje",
+       "p": 0.0245
+      },
+      {
+       "label": "Nkwoala Emeka",
+       "p": 0.02
+      }
+     ]
+    },
+    {
+     "title": "Adamawa, Nigeria Governor Election Winner",
+     "url": "https://polymarket.com/event/adamawa-nigeria-governor-election-winner",
+     "volume": 25142,
+     "end": "2027-02-07T04:59:00Z",
+     "outcomes": [
+      {
+       "label": "Ahmed Galadima",
+       "p": 0.6
+      },
+      {
+       "label": "Maurice Vunobolki",
+       "p": 0.1165
+      },
+      {
+       "label": "Wafarinyi Theman Dalatu",
+       "p": 0.0475
+      },
+      {
+       "label": "Omar Suleiman",
+       "p": 0.0355
+      }
+     ]
+    }
+   ]
+  },
+  "germany": {
+   "name": "Germany",
+   "news": [
+    {
+     "id": "germany-1",
+     "head": "'Germany sticks together,' says Merz in New Year's address",
+     "summary": "German Chancellor Friedrich Merz said the country should be proud of how its people help each other when facing crises. He called on everyone to work together to fight \"radical forces\" and xenophobia.",
+     "url": "https://www.dw.com/en/germany-sticks-together-says-merz-in-new-year-s-address/a-80321570?maca=en-rss-en-all-1573-rdf",
+     "source": "DW",
+     "date": "2026-12-30T23:00:00.000Z"
+    },
+    {
+     "id": "germany-2",
+     "head": "German police charge man with murder after fire triggers apartment collapse",
+     "summary": "German authorities are investigating a 56-year-old resident on suspicion of deliberately causing an explosion that flattened a four-storey apartment building in the western city of Leverkusen, killing eight people. Police said the suspect was found injured near the site of the blast and is not fit for questioning.",
+     "url": "https://www.france24.com/en/europe/20261230-german-police-charge-man-murder-fire-triggers-apartment-collapse",
+     "source": "France 24",
+     "date": "2026-12-30T17:56:06.000Z"
+    },
+    {
+     "id": "germany-3",
+     "head": "The battles of a female, hijab-wearing referee in Germany",
+     "summary": "Miray-Selin Kutlu is one of only a few women who referee men's football matches in Bremen and the first to wear a hijab. She aims not only to inspire other young women but also one day make it to Germany's Bundesliga.",
+     "url": "https://www.dw.com/en/the-battles-of-a-female-hijab-wearing-referee-in-germany/a-80316027?maca=en-rss-en-all-1573-rdf",
+     "source": "DW",
+     "date": "2026-12-30T16:08:00.000Z"
+    },
+    {
+     "id": "germany-4",
+     "head": "Germany news: Most expect far-right AfD support to grow",
+     "summary": "Almost two-thirds of adults in Germany expect the far-right AfD to gain further ground in national polls in 2027. A separate survey points to a busy New Year's Eve for mobile networks.",
+     "url": "https://www.dw.com/en/germany-news-most-expect-far-right-afd-support-to-grow/live-80319715?maca=en-rss-en-all-1573-rdf",
+     "source": "DW",
+     "date": "2026-12-30T11:38:00.000Z"
+    },
+    {
+     "id": "germany-5",
+     "head": "Resident investigated after eight killed in German building collapse",
+     "summary": "A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident.",
+     "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "date": "2026-12-30T11:30:30.000Z"
+    },
+    {
+     "id": "germany-6",
+     "head": "Germany: Federal prosecutors take over Russia-linked arson plot probe",
+     "summary": "Two Latvian men are accused of planning an arson attack on a defense plant at the behest of Moscow.",
+     "url": "https://www.dw.com/en/germany-federal-prosecutors-take-over-russia-linked-arson-plot-probe/a-80319659?maca=en-rss-en-all-1573-rdf",
+     "source": "DW",
+     "date": "2026-12-30T11:30:00.000Z"
+    },
+    {
+     "id": "germany-7",
+     "head": "More than just doner: 65 years of Turkish cuisine in Germany",
+     "summary": "Turkish immigrants have enriched Germany’s food culture far beyond the doner kebab. Many Turkish dishes have long been everyday staples. But few people realize just how diverse its cuisine really is.",
+     "url": "https://www.dw.com/en/more-than-just-doner-65-years-of-turkish-cuisine-in-germany/a-80135254?maca=en-rss-en-all-1573-rdf",
+     "source": "DW",
+     "date": "2026-12-29T17:19:00.000Z"
+    },
+    {
+     "id": "germany-8",
+     "head": "Germany news: Several still missing after Leverkusen building collapse",
+     "summary": "Rescuers are searching for several missing after an an apartment building in Leverkusen collapsed, killing at least two. The armed forces commissioner says Germany's military is still too weak.",
+     "url": "https://www.dw.com/en/germany-news-several-still-missing-after-leverkusen-building-collapse/live-80311444?maca=en-rss-en-all-1573-rdf",
+     "source": "DW",
+     "date": "2026-12-29T06:24:00.000Z"
+    },
+    {
+     "id": "germany-9",
+     "head": "Leverkusen building collapse: crews clear debris after eight killed",
+     "summary": "Emergency workers remove debris from a collapsed apartment building where eight people were killed in Leverkusen, Germany, on 30 December 2026.",
+     "url": "https://www.euronews.com/video/2026/12/31/leverkusen-building-collapse-crews-clear-debris-after-eight-killed",
+     "source": "Euronews",
+     "date": "2026-12-30T23:14:59.000Z"
+    }
+   ],
+   "odds": [
+    {
+     "title": "Friedrich Merz out as Chancellor of Germany by...?",
+     "url": "https://polymarket.com/event/friedrich-merz-out-as-chancellor-of-germany-before-2027",
+     "volume": 3426053,
+     "end": "2027-01-01T04:59:00Z",
+     "outcomes": [
+      {
+       "label": "December 31, 2027",
+       "p": 0.28
+      },
+      {
+       "label": "June 30, 2027",
+       "p": 0.17
+      },
+      {
+       "label": "March 31, 2027",
+       "p": 0.058
+      },
+      {
+       "label": "December 31, 2026",
+       "p": 0.0015
+      }
+     ]
+    },
+    {
+     "title": "Next Governing Mayor of Berlin?",
+     "url": "https://polymarket.com/event/next-governing-mayor-of-berlin-1786117615442",
+     "volume": 293884,
+     "end": "2027-06-01T03:59:00Z",
+     "outcomes": [
+      {
+       "label": "Elif Eralp",
+       "p": 0.8915
+      },
+      {
+       "label": "Stefan Evers",
+       "p": 0.0595
+      },
+      {
+       "label": "Steffen Krach",
+       "p": 0.0005
+      },
+      {
+       "label": "Kristin Brinker",
+       "p": 0.0005
+      }
+     ]
+    },
+    {
+     "title": "Next Chancellor of Germany before 2028?",
+     "url": "https://polymarket.com/event/next-chancellor-of-germany-before-2028-before-2028",
+     "volume": 152901,
+     "end": "2028-01-01T04:59:00Z",
+     "outcomes": [
+      {
+       "label": "No Next Chancellor before 2028",
+       "p": 0.76
+      },
+      {
+       "label": "Hendrik Wüst",
+       "p": 0.1
+      },
+      {
+       "label": "Markus Söder",
+       "p": 0.097
+      },
+      {
+       "label": "Alice Weidel",
+       "p": 0.0575
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "feedErrors": {
+  "guardian": "www.theguardian.com HTTP 403"
+ },
+ "feedsOk": [
+  "aljazeera",
+  "france24",
+  "npr",
+  "dw",
+  "nikkei",
+  "moscowtimes",
+  "economist",
+  "meduza",
+  "cnbc",
+  "euronews",
+  "africanews",
+  "hindu",
+  "bbc-biz",
+  "bbc-world",
+  "toi",
+  "bbc-uk-pol",
+  "marketwatch",
+  "scmp",
+  "mercopress",
+  "japantimes",
+  "premiumtimes"
+ ]
+}

@@ -1,0 +1,227 @@
+{
+ "date": "2026-12-31",
+ "prevDate": "2026-12-30",
+ "provider": "openai",
+ "model": "gpt-4o-mini",
+ "generatedAt": "2026-12-31T01:52:59.454Z",
+ "usage": {
+  "input_tokens": 10960,
+  "output_tokens": 810,
+  "costUSD": 0.0021,
+  "seconds": 16.4
+ },
+ "checks": {
+  "bullets": 22,
+  "dropped": 0,
+  "countryMismatch": 0,
+  "statusMismatch": 0,
+  "missingCountries": 0,
+  "uncited": 0,
+  "badCites": 0,
+  "unsupportedNums": 0,
+  "singleSource": 17,
+  "distinctSources": 11,
+  "newsOutlets": 19
+ },
+ "headline": "Market and geopolitical updates as 2026 concludes",
+ "overview": [
+  {
+   "text": "S&P 500 fell 0.84% to 7331.44 [M:^GSPC], while the Nikkei 225 rose 1.86% to 61060.46 [M:^N225]."
+  },
+  {
+   "text": "China's factory activity contracted for the third consecutive month, though the non-manufacturing PMI improved slightly to 50 [china-1]."
+  },
+  {
+   "text": "The US and Ukraine entered a ceasefire agreement that will last through New Year's Day [russia-1]."
+  },
+  {
+   "text": "In new trade restrictions, China's retaliation against US chip curbs is set to become law on January 2 [china-2]."
+  }
+ ],
+ "countries": {
+  "china": [
+   {
+    "text": "China's factory activity contracts for a third straight month, with the non-manufacturing PMI improving slightly to 50, up from 49.7 in November [china-1]."
+   },
+   {
+    "text": "China is preparing measured retaliation against new US restrictions on AI semiconductors and chipmaking equipment that are set to take effect on January 2 [china-2]."
+   },
+   {
+    "text": "A study noted that US companies and three countries benefited from the US-Israeli attacks on Iran [china-3]."
+   }
+  ],
+  "usa": [
+   {
+    "text": "A ceasefire between the US and Ukraine took effect, lasting until January 1, and applying to all types of weapons across Ukrainian territory and the Black Sea [russia-1]."
+   },
+   {
+    "text": "Palantir's defense revenues, specifically for its Mavin AI system, are expected to double in 2027 [usa-1]."
+   },
+   {
+    "text": "Trump's administration continues to pursue aggressive strategies, hinting at regime change in Cuba similar to Venezuela [usa-4]."
+   }
+  ],
+  "russia": [
+   {
+    "text": "The New Year ceasefire between Russia and Ukraine commenced, with particular emphasis on halting all military actions until January 1 [russia-1]."
+   },
+   {
+    "text": "New peace talks between Moscow and Kyiv are anticipated in January following this ceasefire [russia-6]."
+   }
+  ],
+  "japan": [
+   {
+    "text": "Japan's generative AI certification test is gaining traction as the nation strives to improve its AI capabilities in the workforce [japan-2]."
+   },
+   {
+    "text": "Concerns about Japan's military drone production are rising, with warnings about stockpiling obsolete technology [japan-3]."
+   }
+  ],
+  "france": [
+   {
+    "text": "France is experiencing a wave of AI-driven cyberattacks impacting major institutions, as stated by Prime Minister Sébastien Lecornu [france-1]."
+   }
+  ],
+  "india": [
+   {
+    "text": "Concerns have arisen for India's gold loan industry as the metal experiences its worst drop since 2013 [india-1]."
+   },
+   {
+    "text": "India's government has established a commission to redraw the electoral map, a move perceived to benefit the current ruling party [india-2]."
+   },
+   {
+    "text": "New tariffs on Chinese mobile phone covers could shift trade practices, forcing exporters to reconsider their production strategies [india-8]."
+   }
+  ],
+  "uk": [
+   {
+    "text": "Rising costs and energy security concerns are at the forefront of discussions in the UK as it faces potential blackouts [uk-1]."
+   }
+  ],
+  "brazil": [
+   {
+    "text": "Nothing material in today's sources."
+   }
+  ],
+  "nigeria": [
+   {
+    "text": "Five major developments characterized Nigeria's oil sector in 2026, including increased drilling and investment [nigeria-2]."
+   }
+  ],
+  "germany": [
+   {
+    "text": "Germany's Chancellor highlighted national unity amidst ongoing challenges, with far-right political sentiments likely to rise in 2027 [germany-1]."
+   }
+  ]
+ },
+ "gaps": [
+  "What measures China will take in response to US chip curbs beyond initial retaliation. Potential impacts of rising tensions in US-Cuba relations on market stability."
+ ],
+ "droppedBullets": [],
+ "sources": {
+  "M:^GSPC": {
+   "text": "S&P 500: 7331.44 (-0.84% 1-day), -0.84% vs prev snapshot",
+   "source": "Yahoo Finance"
+  },
+  "M:^N225": {
+   "text": "Nikkei 225: 61060.46 (+1.86% 1-day), -0.00% vs prev snapshot",
+   "source": "Yahoo Finance"
+  },
+  "china-1": {
+   "text": "China's factory activity contracts for a third straight month",
+   "full": "China's factory activity contracts for a third straight month The non-manufacturing PMI came in at 50, compared with 49.7 in November, snapping two straight months of contraction.",
+   "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+   "source": "CNBC"
+  },
+  "russia-1": {
+   "text": "US-brokered New Year ceasefire between Russia and Ukraine comes into effect",
+   "full": "US-brokered New Year ceasefire between Russia and Ukraine comes into effect The temporary truce will remain in place until 1 January and applies to all types of weapons across Ukrainian territory and the waters of the Black Sea, according to military officials.",
+   "url": "https://www.euronews.com/2026/12/30/us-brokered-new-year-ceasefire-between-russia-and-ukraine-comes-into-effect",
+   "source": "Euronews"
+  },
+  "china-2": {
+   "text": "China set to start with measured retaliation over U.S. chip curbs",
+   "full": "China set to start with measured retaliation over U.S. chip curbs Measures restricting China's access to advanced artificial intelligence semiconductors and chipmaking equipment are set to become law on Jan. 2.",
+   "url": "https://www.japantimes.co.jp/business/2026/12/31/tech/china-retaliation-us-chip-curbs/",
+   "source": "Japan Times"
+  },
+  "china-3": {
+   "text": "US companies and 3 countries were main winners from Iran war, Chinese analysis says",
+   "full": "US companies and 3 countries were main winners from Iran war, Chinese analysis says American corporations, Russia, Turkey and Oman were the main beneficiaries of the US-Israeli attacks on Iran, according to a new Chinese study. “Those who orchestrate wars do not necessarily profit from them – and firing the first shot does not guarantee the power to define the endgame,” according to Li Bingshuo, an assistant researcher at the Institute of West Asian and African Studies at the Chi",
+   "url": "https://www.scmp.com/news/china/diplomacy/article/3379826/us-companies-and-3-countries-were-main-winners-iran-war-chinese-analysis-says",
+   "source": "SCMP"
+  },
+  "usa-1": {
+   "text": "Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says",
+   "full": "Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says Annualized revenue run-rate for Palantir’s Mavin AI battlefield-management system has crossed $1 billion, and will likely reach $2 billion next year, says William Blair’s Louie DiPalma.",
+   "url": "https://www.marketwatch.com/story/palantir-deepens-u-s-defense-ties-with-pentagon-ai-revenue-set-to-double-in-2027-analyst-says-dafd1550?mod=mw_rss_topstories",
+   "source": "MarketWatch"
+  },
+  "usa-4": {
+   "text": "Why Trump can't expect a repeat of Venezuela-style regime change in Cuba",
+   "full": "Why Trump can't expect a repeat of Venezuela-style regime change in Cuba Almost a year after removing Venezuelan president Nicolas Maduro, US President Donald Trump has hinted that a similar change in leadership could be in store for Cuba. But experts warn the regime founded by Fidel Castro has promoted loyalists and purged dissenters over several decades, making the prospect of finding a US-compliant replacement in Havana unlikely.",
+   "url": "https://www.france24.com/en/americas/20261230-cuban-delcy-rodriguez-why-trump-will-struggle-repeat-his-venezuela-move",
+   "source": "France 24"
+  },
+  "russia-6": {
+   "text": "New Ukraine peace talks possible in January, Kremlin says",
+   "full": "New Ukraine peace talks possible in January, Kremlin says President Vladimir Putin called President Trump to tell him he wants a 'comprehensive' settlement, not just a pause.",
+   "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss",
+   "source": "Al Jazeera"
+  },
+  "japan-2": {
+   "text": "Generative AI certification test gains popularity as Japan lags in AI adoption",
+   "full": "Generative AI certification test gains popularity as Japan lags in AI adoption More are looking to prove their qualifications as artificial intelligence skills are seen as increasingly necessary to keep up in the workplace.",
+   "url": "https://www.japantimes.co.jp/news/2026/12/31/japan/science-health/ai-certification-test-japan/",
+   "source": "Japan Times"
+  },
+  "japan-3": {
+   "text": "Why Japan’s drone build-up faces a shelf-life risk – and a warship dilemma",
+   "full": "Why Japan’s drone build-up faces a shelf-life risk – and a warship dilemma While Japan has the manufacturing expertise to meet its goal of producing 80,000 drones a year by 2030, analysts say finding enough peacetime buyers to keep factories running could prove a far bigger problem. Stockpiling drones is also risky, they warn, as the war in Ukraine has shown how quickly the technology evolves and renders older models obsolete. Localising components and deciding which typ",
+   "url": "https://www.scmp.com/week-asia/politics/article/3379835/why-japans-drone-build-faces-shelf-life-risk-and-warship-dilemma",
+   "source": "SCMP"
+  },
+  "france-1": {
+   "text": "France under 'unprecedented' wave of AI-powered cyberattacks — PM",
+   "full": "France under 'unprecedented' wave of AI-powered cyberattacks — PM AI was enabling cyberattacks on an \"industrial scale,\" according to French Prime Minister Sebastien Lecornu. The latest targets were the websites of the French National Assembly and a page on parliamentary elections.",
+   "url": "https://www.dw.com/en/france-under-unprecedented-wave-of-ai-powered-cyberattacks-pm/a-80323519?maca=en-rss-en-all-1573-rdf",
+   "source": "DW"
+  },
+  "india-1": {
+   "text": "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
+   "full": "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk Bain Capital, Blackstone and Japanese financial behemoth MUFG invested in Indian shadow lenders earlier this year to get a slice of the growing demand for gold loans.",
+   "url": "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html",
+   "source": "CNBC"
+  },
+  "india-2": {
+   "text": "India sets up commission to redraw country's electoral map",
+   "full": "India sets up commission to redraw country's electoral map The new commission is tasked with a major electoral overhaul that would also expand India's parliament and pave the way for more female lawmakers. But opposition parties fear the move would will benefit the ruling BJP.",
+   "url": "https://www.dw.com/en/india-sets-up-commission-to-redraw-country-s-electoral-map/a-80323490?maca=en-rss-en-all-1573-rdf",
+   "source": "DW"
+  },
+  "india-8": {
+   "text": "Chinese exporters face choice as India tariffs phone cases: relocate or risk losing out?",
+   "full": "Chinese exporters face choice as India tariffs phone cases: relocate or risk losing out? iPhone cases have become a potential flashpoint between the world’s two most populous countries, as India’s new five-year anti-dumping duty on most Chinese mobile phone covers could force exporters to choose between moving production and losing orders. It may also curb the practice of routing the goods through third countries, analysts said. The South Asian country last week imposed an additional ",
+   "url": "https://www.scmp.com/economy/global-economy/article/3379816/chinese-exporters-face-choice-india-tariffs-phone-cases-relocate-or-risk-losing-out",
+   "source": "SCMP"
+  },
+  "uk-1": {
+   "text": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+   "full": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on Questions are being raised about Britain's energy security and the system's increasing cost.",
+   "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business"
+  },
+  "nigeria-2": {
+   "text": "Five major issues that shaped Nigeria’s upstream oil sector in 2026",
+   "full": "Five major issues that shaped Nigeria’s upstream oil sector in 2026 Improved crude oil production, increased drilling activities, fresh investment commitments, domestic crude supply and regulatory reforms were among the major developments that shaped Nigeria’s upstream petroleum sector in 2026 The post Five major issues that shaped Nigeria’s upstream oil sector in 2026 appeared first on Premium Times Nigeria .",
+   "url": "https://www.premiumtimesng.com/business/business-news/935873-five-major-issues-that-shaped-nigerias-upstream-oil-sector-in-2026.html",
+   "source": "Premium Times"
+  },
+  "germany-1": {
+   "text": "'Germany sticks together,' says Merz in New Year's address",
+   "full": "'Germany sticks together,' says Merz in New Year's address German Chancellor Friedrich Merz said the country should be proud of how its people help each other when facing crises. He called on everyone to work together to fight \"radical forces\" and xenophobia.",
+   "url": "https://www.dw.com/en/germany-sticks-together-says-merz-in-new-year-s-address/a-80321570?maca=en-rss-en-all-1573-rdf",
+   "source": "DW"
+  }
+ }
+}

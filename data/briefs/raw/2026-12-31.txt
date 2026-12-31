@@ -1,0 +1,50 @@
+{
+  "headline": "Market and geopolitical updates as 2026 concludes",
+  "overview": [
+    "S&P 500 fell 0.84% to 7331.44 [M:^GSPC], while the Nikkei 225 rose 1.86% to 61060.46 [M:^N225].",
+    "China's factory activity contracted for the third consecutive month, though the non-manufacturing PMI improved slightly to 50 [china-1].",
+    "The US and Ukraine entered a ceasefire agreement that will last through New Year's Day [russia-1].",
+    "In new trade restrictions, China's retaliation against US chip curbs is set to become law on January 2 [china-2]."
+  ],
+  "countries": {
+    "china": [
+      "China's factory activity contracts for a third straight month, with the non-manufacturing PMI improving slightly to 50, up from 49.7 in November [china-1].",
+      "China is preparing measured retaliation against new US restrictions on AI semiconductors and chipmaking equipment that are set to take effect on January 2 [china-2].",
+      "A study noted that US companies and three countries benefited from the US-Israeli attacks on Iran [china-3]."
+    ],
+    "usa": [
+      "A ceasefire between the US and Ukraine took effect, lasting until January 1, and applying to all types of weapons across Ukrainian territory and the Black Sea [russia-1].",
+      "Palantir's defense revenues, specifically for its Mavin AI system, are expected to double in 2027 [usa-1].",
+      "Trump's administration continues to pursue aggressive strategies, hinting at regime change in Cuba similar to Venezuela [usa-4]."
+    ],
+    "russia": [
+      "The New Year ceasefire between Russia and Ukraine commenced, with particular emphasis on halting all military actions until January 1 [russia-1].",
+      "New peace talks between Moscow and Kyiv are anticipated in January following this ceasefire [russia-6]."
+    ],
+    "japan": [
+      "Japan's generative AI certification test is gaining traction as the nation strives to improve its AI capabilities in the workforce [japan-2].",
+      "Concerns about Japan's military drone production are rising, with warnings about stockpiling obsolete technology [japan-3]."
+    ],
+    "france": [
+      "France is experiencing a wave of AI-driven cyberattacks impacting major institutions, as stated by Prime Minister Sébastien Lecornu [france-1]."
+    ],
+    "india": [
+      "Concerns have arisen for India's gold loan industry as the metal experiences its worst drop since 2013 [india-1].",
+      "India's government has established a commission to redraw the electoral map, a move perceived to benefit the current ruling party [india-2].",
+      "New tariffs on Chinese mobile phone covers could shift trade practices, forcing exporters to reconsider their production strategies [india-8]."
+    ],
+    "uk": [
+      "Rising costs and energy security concerns are at the forefront of discussions in the UK as it faces potential blackouts [uk-1]."
+    ],
+    "brazil": [
+      "Nothing material in today's sources."
+    ],
+    "nigeria": [
+      "Five major developments characterized Nigeria's oil sector in 2026, including increased drilling and investment [nigeria-2]."
+    ],
+    "germany": [
+      "Germany's Chancellor highlighted national unity amidst ongoing challenges, with far-right political sentiments likely to rise in 2027 [germany-1]."
+    ]
+  },
+  "gaps": ["What measures China will take in response to US chip curbs beyond initial retaliation. Potential impacts of rising tensions in US-Cuba relations on market stability."]
+}
