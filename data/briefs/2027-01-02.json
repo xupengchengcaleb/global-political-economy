@@ -1,0 +1,206 @@
+{
+ "date": "2027-01-02",
+ "prevDate": "2027-01-01",
+ "provider": "openai",
+ "model": "gpt-4o-mini",
+ "generatedAt": "2027-01-02T02:09:26.223Z",
+ "usage": {
+  "input_tokens": 10182,
+  "output_tokens": 543,
+  "costUSD": 0.0019,
+  "seconds": 10.8
+ },
+ "checks": {
+  "bullets": 14,
+  "dropped": 2,
+  "countryMismatch": 0,
+  "statusMismatch": 0,
+  "missingCountries": 0,
+  "uncited": 2,
+  "badCites": 0,
+  "unsupportedNums": 0,
+  "singleSource": 4,
+  "distinctSources": 10,
+  "newsOutlets": 16
+ },
+ "headline": "U.S. Airstrikes on Iran Trigger Market Reactions",
+ "overview": [
+  {
+   "text": "S&P 500 fell 0.9% [M:^GSPC], coinciding with reports of U.S. airstrikes against Iran [usa-1][usa-3]."
+  },
+  {
+   "text": "The Dow Jones decreased by 0.88% [M:^DJI], while the Nasdaq dropped by 0.96% [M:^IXIC], possibly impacted by heightened security concerns in the Middle East [usa-1]."
+  },
+  {
+   "text": "Crude oil prices increased due to the military strikes, despite U.S. markets being closed for New Year's Day [usa-2]."
+  },
+  {
+   "text": "Bitcoin fell 4.24% [M:BTC-USD] in reaction to the escalating situation in the Middle East [usa-2]."
+  }
+ ],
+ "countries": {
+  "china": [
+   {
+    "text": "Cuba is relying heavily on China for developing military drone systems, according to a US intelligence assessment [china-3][china-4]."
+   }
+  ],
+  "usa": [
+   {
+    "text": "U.S. President Trump announced the launch of airstrikes against Iran, warning of severe consequences if Tehran retaliates [usa-1][usa-5]."
+   }
+  ],
+  "russia": [
+   {
+    "text": "The ongoing fragile ceasefire between Russia and Ukraine saw mutual accusations of violations as the New Year truce came to an end [russia-1][russia-3]."
+   }
+  ],
+  "japan": [
+   {
+    "text": "Japan is taking steps to develop its own rare earths supply chain in the face of China's dominance [japan-2]."
+   }
+  ],
+  "france": [
+   {
+    "text": "French President Macron delivered his final New Year's address before leaving office, reflecting on his tenure [france-3][france-5]."
+   }
+  ],
+  "india": [
+   {
+    "text": "Avalanches in Indian-administered Kashmir have resulted in 72 fatalities amid extreme winter conditions [india-1][india-6]."
+   }
+  ],
+  "uk": [
+   {
+    "text": "The UK is seeing a significant reduction in migrant crossings, dropping to the lowest levels in six years [uk-1]."
+   }
+  ],
+  "brazil": [],
+  "nigeria": [
+   {
+    "text": "Fireworks marked the New Year celebrations in Nigeria as the country prepares for presidential elections on January 16 [nigeria-1]."
+   }
+  ],
+  "germany": []
+ },
+ "gaps": [
+  "Ongoing implications of U.S. airstrikes on market sentiment and potential regional responses."
+ ],
+ "droppedBullets": [
+  {
+   "text": "No new material developments reported.",
+   "reason": "no citation"
+  },
+  {
+   "text": "No new material developments reported.",
+   "reason": "no citation"
+  }
+ ],
+ "sources": {
+  "M:^GSPC": {
+   "text": "S&P 500: 7265.61 (-0.9% 1-day), +0.00% vs prev snapshot",
+   "source": "Yahoo Finance"
+  },
+  "usa-1": {
+   "text": "Trump says the U.S. has launched airstrikes against Iran",
+   "full": "Trump says the U.S. has launched airstrikes against Iran President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+   "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+   "source": "CNBC"
+  },
+  "usa-3": {
+   "text": "The U.S. and Israel have launched new strikes against Iran",
+   "full": "The U.S. and Israel have launched new strikes against Iran The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.",
+   "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+   "source": "NPR"
+  },
+  "M:^DJI": {
+   "text": "Dow Jones: 49520.78 (-0.88% 1-day), +0.00% vs prev snapshot",
+   "source": "Yahoo Finance"
+  },
+  "M:^IXIC": {
+   "text": "Nasdaq: 24493.168 (-0.96% 1-day), +0.00% vs prev snapshot",
+   "source": "Yahoo Finance"
+  },
+  "usa-2": {
+   "text": "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+   "full": "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.",
+   "url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+   "source": "MarketWatch"
+  },
+  "M:BTC-USD": {
+   "text": "Bitcoin: 47232.71 (-4.24% 1-day), -3.80% vs prev snapshot",
+   "source": "Yahoo Finance"
+  },
+  "china-3": {
+   "text": "Cuba and Nicaragua depending on China for drone systems, US intelligence says",
+   "full": "Cuba and Nicaragua depending on China for drone systems, US intelligence says Cuba is relying heavily on China to develop military drone systems, part of an effort to defend against potential US military action, according to a declassified US intelligence assessment released on Friday as the White House sought to counter Democratic criticism of President Donald Trump’s attack on Cuba this week. Cuba and Nicaragua are relying on other partners such as Russia for ‌specialised",
+   "url": "https://www.scmp.com/news/world/americas/article/3380098/cuba-and-nicaragua-depending-china-drone-systems-us-intelligence-says",
+   "source": "SCMP"
+  },
+  "china-4": {
+   "text": "Cuba relying on China to develop drones, US intel assessment claims",
+   "full": "Cuba relying on China to develop drones, US intel assessment claims The new report reveals Havana's growing military ties with Beijing amid growing questions over the US attack.",
+   "url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
+   "source": "Al Jazeera"
+  },
+  "usa-5": {
+   "text": "Trump says US and Israel have resumed strikes on Iran",
+   "full": "Trump says US and Israel have resumed strikes on Iran US President Donald Trump says the US and Israel have resumed strikes on Iran.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
+   "source": "Al Jazeera"
+  },
+  "russia-1": {
+   "text": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
+   "full": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends Ukraine and Russia accused each other on Friday of violating a New Year ceasefire thousands of times with drone attacks and shelling, though there were no reports of major airstrikes during the 48-hour truce that appeared to have largely held.",
+   "url": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends",
+   "source": "France 24"
+  },
+  "russia-3": {
+   "text": "Russia, Ukraine accuse each other of ceasefire violations",
+   "full": "Russia, Ukraine accuse each other of ceasefire violations Ukraine and Russia have accused each other of violating a US-mediated New Year ceasefire, casting further doubt over the fragile truce. Kyiv says Russian attacks have killed six civilians since the 48-hour ceasefire came into effect, while Moscow claims Ukraine has committed more than 4,000 violations. The temporary truce is due to expire later this Friday evening. France 24 correspondent Emmanuel",
+   "url": "https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations",
+   "source": "France 24"
+  },
+  "japan-2": {
+   "text": "Can Japan break China's grip on rare earths?",
+   "full": "Can Japan break China's grip on rare earths? With Beijing taking a hard line on Tokyo over territorial and security issues, Japan is taking steps to develop its own rare earths supply chain for domestic industry.",
+   "url": "https://www.dw.com/en/can-japan-break-china-s-grip-on-rare-earths/a-80330758?maca=en-rss-en-all-1573-rdf",
+   "source": "DW"
+  },
+  "france-3": {
+   "text": "Macron delivers his final New Year's address ahead of departure this spring",
+   "full": "Macron delivers his final New Year's address ahead of departure this spring French President Emmanuel Macron delivered his annual New Year's Eve address on Thursday night, marking his final such speech before leaving office this spring. Simon Moritz looks back at the key moments and messages from his address.",
+   "url": "https://www.france24.com/en/macron-delivers-his-final-new-year-s-address-ahead-of-departure-this-spring",
+   "source": "France 24"
+  },
+  "france-5": {
+   "text": "'History will judge my years in office', French president Emmanuel Macron says in final New Year address",
+   "full": "'History will judge my years in office', French president Emmanuel Macron says in final New Year address Macron, first elected in 2017 and returned in 2022, is due to hand over to a successor in May. France's presidential election, is scheduled for April 11 and April 25, 2027.",
+   "url": "https://www.euronews.com/2027/01/01/history-will-judge-my-years-in-office-french-president-emmanuel-macron-says-in-final-new-y",
+   "source": "Euronews"
+  },
+  "india-1": {
+   "text": "Avalanches kill 72 in Indian-administered Kashmir as troops battle storm",
+   "full": "Avalanches kill 72 in Indian-administered Kashmir as troops battle storm Indian police said on Friday that the death toll from avalanches that have buried Kashmiri mountain villages has risen to 72, with at least 10 people missing, as rescuers battle extreme weather to reach survivors. The Himalayan region has been hit by one of its worst winter storms in more than half a century, with some of the heaviest snowfall in decades and heavy rains reported since last week. “",
+   "url": "https://www.scmp.com/news/asia/south-asia/article/3380100/avalanches-kill-72-indian-administered-kashmir-troops-battle-storm",
+   "source": "SCMP"
+  },
+  "india-6": {
+   "text": "At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days",
+   "full": "At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days Rescuers searched through thick layers of snow for survivors and bodies on Friday after an avalanche buried remote Himalayan villages in Indian-controlled Kashmir, leaving at least 72 people dead and 10 more missing. The massive avalanche snapped the villages' outside connections, meaning news of the disaster took days to reach authorities.",
+   "url": "https://www.france24.com/en/asia-pacific/20270101-at-least-72-dead-in-indian-kashmir-after-himalayan-avalanche-goes-undetected-for-days",
+   "source": "France 24"
+  },
+  "uk-1": {
+   "text": "UK migrant crossings fall to lowest level in six years in 2026",
+   "full": "UK migrant crossings fall to lowest level in six years in 2026 About 25,600 people crossed in small boats, 38 percent fewer than in 2025, as smugglers use larger boats and new routes.",
+   "url": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss",
+   "source": "Al Jazeera"
+  },
+  "nigeria-1": {
+   "text": "Fireworks light up sky over Lagos as Nigerians usher in election year",
+   "full": "Fireworks light up sky over Lagos as Nigerians usher in election year Fireworks lit up the night sky above Lagos on Thursday to see in the New Year. Thousands of people gathered in Tafawa Balewa Square to celebrate the arrival of 2027. The new year is bringing with it a new general election, with the presidential vote taking place on January 16.",
+   "url": "http://www.africanews.com/2027/01/01/fireworks-light-up-sky-over-lagas-as-nigerians-usher-in-election-year/",
+   "source": "Africanews"
+  }
+ }
+}

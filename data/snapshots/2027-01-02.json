@@ -1,0 +1,1531 @@
+{
+ "date": "2027-01-02",
+ "asof": "2027-01-02T02:09:15.336Z",
+ "markets": {
+  "^GSPC": {
+   "name": "S&P 500",
+   "group": "Equity indices",
+   "v": 7265.61,
+   "chg": -0.9
+  },
+  "^IXIC": {
+   "name": "Nasdaq",
+   "group": "Equity indices",
+   "v": 24493.168,
+   "chg": -0.96
+  },
+  "^DJI": {
+   "name": "Dow Jones",
+   "group": "Equity indices",
+   "v": 49520.78,
+   "chg": -0.88
+  },
+  "^FTSE": {
+   "name": "FTSE 100",
+   "group": "Equity indices",
+   "v": 10960.29,
+   "chg": 0.11
+  },
+  "^GDAXI": {
+   "name": "DAX",
+   "group": "Equity indices",
+   "v": 26585.06,
+   "chg": 0.35
+  },
+  "^FCHI": {
+   "name": "CAC 40",
+   "group": "Equity indices",
+   "v": 8377.92,
+   "chg": -0.32
+  },
+  "^N225": {
+   "name": "Nikkei 225",
+   "group": "Equity indices",
+   "v": 61060.46,
+   "chg": 0.5
+  },
+  "000001.SS": {
+   "name": "Shanghai Comp.",
+   "group": "Equity indices",
+   "v": 3610.9717,
+   "chg": 0.76
+  },
+  "^NSEI": {
+   "name": "Nifty 50",
+   "group": "Equity indices",
+   "v": 25275.5,
+   "chg": -0.14
+  },
+  "^BVSP": {
+   "name": "Bovespa",
+   "group": "Equity indices",
+   "v": 168104.05,
+   "chg": -0.07
+  },
+  "DX-Y.NYB": {
+   "name": "US Dollar Index",
+   "group": "Currencies",
+   "v": 107.447,
+   "chg": 0.42
+  },
+  "EURUSD=X": {
+   "name": "EUR/USD",
+   "group": "Currencies",
+   "v": 1.0544,
+   "chg": -0.8
+  },
+  "USDJPY=X": {
+   "name": "USD/JPY",
+   "group": "Currencies",
+   "v": 162.55,
+   "chg": -0.11
+  },
+  "USDCNY=X": {
+   "name": "USD/CNY",
+   "group": "Currencies",
+   "v": 6.6543,
+   "chg": -0.76
+  },
+  "GBPUSD=X": {
+   "name": "GBP/USD",
+   "group": "Currencies",
+   "v": 1.2677,
+   "chg": -0.43
+  },
+  "^TNX": {
+   "name": "US 10Y yield",
+   "group": "Rates & risk",
+   "v": 5.2,
+   "chg": 2.85
+  },
+  "^VIX": {
+   "name": "VIX (fear gauge)",
+   "group": "Rates & risk",
+   "v": 17.69,
+   "chg": 5.17
+  },
+  "BTC-USD": {
+   "name": "Bitcoin",
+   "group": "Rates & risk",
+   "v": 47232.71,
+   "chg": -4.24
+  }
+ },
+ "countries": {
+  "china": {
+   "name": "China",
+   "news": [
+    {
+     "id": "china-1",
+     "head": "Outrage erupts over mild reprimand for Chinese student who threw hot coffee at waitress",
+     "summary": "A university in southwestern China has sparked public outcry after declining to impose a serious punishment on a student who threw hot coffee over a waitress because she was dissatisfied with the service. Southwest Jiaotong University, in Chengdu, Sichuan province, issued a brief statement on December 18 saying it had given the student “serious criticism and education.” It also called on the publi",
+     "url": "https://www.scmp.com/news/people-culture/trending-china/article/3380088/outrage-erupts-over-mild-reprimand-chinese-student-who-threw-hot-coffee-waitress",
+     "source": "SCMP",
+     "date": "2027-01-02T02:00:17.000Z"
+    },
+    {
+     "id": "china-2",
+     "head": "Beijing’s South China Sea outpost reports rising number of pupils in only school",
+     "summary": "A Chinese outpost in the disputed South China Sea has shown signs of a growing population, with the number of pupils in its only school rising as the local authorities highlight their efforts to improve the supply of fresh water and 5G network. Enrolment at Yongxing School on Woody Island rose last year, according to a report by the official Sansha TV on Tuesday. “We opened a fourth-grade class th",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3380073/beijings-south-china-sea-outpost-reports-rising-number-pupils-only-school",
+     "source": "SCMP",
+     "date": "2027-01-02T02:00:11.000Z"
+    },
+    {
+     "id": "china-3",
+     "head": "Cuba and Nicaragua depending on China for drone systems, US intelligence says",
+     "summary": "Cuba is relying heavily on China to develop military drone systems, part of an effort to defend against potential US military action, according to a declassified US intelligence assessment released on Friday as the White House sought to counter Democratic criticism of President Donald Trump’s attack on Cuba this week. Cuba and Nicaragua are relying on other partners such as Russia for ‌specialised",
+     "url": "https://www.scmp.com/news/world/americas/article/3380098/cuba-and-nicaragua-depending-china-drone-systems-us-intelligence-says",
+     "source": "SCMP",
+     "date": "2027-01-01T17:57:19.000Z"
+    },
+    {
+     "id": "china-4",
+     "head": "Cuba relying on China to develop drones, US intel assessment claims",
+     "summary": "The new report reveals Havana's growing military ties with Beijing amid growing questions over the US attack.",
+     "url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
+     "source": "Al Jazeera",
+     "date": "2027-01-01T17:42:13.000Z"
+    },
+    {
+     "id": "china-5",
+     "head": "ICE detainee speaks, Jacky Liang funeral, Labubu under fire: 7 US-China relations reads",
+     "summary": "We have selected seven of the most interesting and important news stories covering US-China relations from the past few weeks. If you would like to see more of our reporting, please consider subscribing. 1. US, China extend Busan trade truce for 6 months, days after Trump-Xi meeting The US and China had agreed to extend their trade truce by six months, US President Donald Trump said, days after he",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3379472/ice-detainee-speaks-jacky-liang-funeral-labubu-under-fire-7-us-china-relations-reads",
+     "source": "SCMP",
+     "date": "2027-01-01T14:00:17.000Z"
+    },
+    {
+     "id": "china-6",
+     "head": "From Anta to Bingxue: Chinese brands rapidly expand in US despite tensions",
+     "summary": "Despite ongoing US-China trade tensions, research shows Chinese consumer brands are continuing to expand rapidly in the United States, with dozens of chains opening their first American outlets in the past two years. Retail and restaurant chains with origins in China now operate 1,165 outlets in the US, according to a report by independent research firm Twoshoe Labs. The report found that 90 China",
+     "url": "https://www.scmp.com/economy/china-economy/article/3380058/anta-bingxue-chinese-brands-rapidly-expand-us-despite-tensions",
+     "source": "SCMP",
+     "date": "2027-01-01T13:00:10.000Z"
+    },
+    {
+     "id": "china-7",
+     "head": "US AI models are pulling ahead, but Beijing still has an edge",
+     "summary": "AI models from the US are again pulling ahead of their Chinese counterparts. Two years ago, DeepSeek made headlines around the world when its R1 model matched OpenAI’s o1 on several reasoning tests. By July 2026, the strongest Chinese model (Moonshot AI’s Kimi K3) was within three points of the leader (Claude Fable 5) on the Artificial Analysis Intelligence Index. Three months later, the highest-r",
+     "url": "https://www.scmp.com/opinion/china-opinion/article/3379798/us-ai-models-are-pulling-ahead-beijing-still-has-edge",
+     "source": "SCMP",
+     "date": "2027-01-01T12:30:06.000Z"
+    },
+    {
+     "id": "china-8",
+     "head": "Corruption could ‘lead to the downfall of the party’, Chinese leader Xi Jinping warns",
+     "summary": "Chinese President Xi Jinping warned that failing to tackle corruption could derail the economy, trigger social chaos and even threaten the Communist Party’s rule, in a speech made public for the first time on New Year’s Day. It was published a day after the Standing Committee of the National People’s Congress, the top legislative body, removed former Shanghai party chief Chen Jining and other offi",
+     "url": "https://www.scmp.com/news/china/politics/article/3380086/corruption-could-lead-downfall-party-chinese-leader-xi-jinping-warns",
+     "source": "SCMP",
+     "date": "2027-01-01T12:19:15.000Z"
+    },
+    {
+     "id": "china-9",
+     "head": "Can Japan break China's grip on rare earths?",
+     "summary": "With Beijing taking a hard line on Tokyo over territorial and security issues, Japan is taking steps to develop its own rare earths supply chain for domestic industry.",
+     "url": "https://www.dw.com/en/can-japan-break-china-s-grip-on-rare-earths/a-80330758?maca=en-rss-en-all-1573-rdf",
+     "source": "DW",
+     "date": "2027-01-01T12:00:00.000Z"
+    },
+    {
+     "id": "china-10",
+     "head": "China to keep up energy aid to Cuba in aftermath of US air strikes",
+     "summary": "China will continue to help Cuba tackle power shortages and offer other aid, Beijing’s top man in Havana said, following the surprise US strikes against the Caribbean nation. In an embassy statement on Friday, Hua Xin, China’s ambassador in Cuba, lashed out at the United States over the attacks and pledged Beijing’s firm support for the Cuban people. “Energy storage equipment supporting 85-megawat",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3380078/china-keep-energy-aid-cuba-aftermath-us-air-strikes",
+     "source": "SCMP",
+     "date": "2027-01-01T11:05:47.000Z"
+    },
+    {
+     "id": "china-11",
+     "head": "China ‘brave mother’ gathers local leads, alerts police to rescue son from Cambodia scam gang",
+     "summary": "A mother in eastern China has touched hearts across the internet after travelling alone to Cambodia four times over 520 days in search of her missing son. Zhu Youqing, who runs a flower shop with her husband in Shaoxing, Zhejiang province, reported her eldest son, Wu, missing in July 2025. According to mainland Chinese media reports, the then-19-year-old had been searching online for a summer job ",
+     "url": "https://www.scmp.com/news/people-culture/trending-china/article/3380053/china-brave-mother-gathers-local-leads-alerts-police-rescue-son-cambodia-scam-gang",
+     "source": "SCMP",
+     "date": "2027-01-01T10:00:20.000Z"
+    },
+    {
+     "id": "china-12",
+     "head": "Why China’s air force has turned to Russia to ease its tanker shortage",
+     "summary": "China’s reported purchase of Russian Il-78MK-90A aerial refuelling tankers could help the People’s Liberation Army address a tanker shortage as it seeks to extend its operational reach, according to military analysts. Defence publication Janes reported last week that the PLA Air Force had ordered the tankers, citing a Russian industry source who said the first aircraft was expected in 2027. The so",
+     "url": "https://www.scmp.com/news/china/military/article/3380035/why-chinas-air-force-has-turned-russia-ease-its-tanker-shortage",
+     "source": "SCMP",
+     "date": "2027-01-01T10:00:17.000Z"
+    }
+   ],
+   "odds": [
+    {
+     "title": "Will China invade Taiwan by December 31, 2027?",
+     "url": "https://polymarket.com/event/will-china-invade-taiwan-by-december-31-2027",
+     "volume": 6493989,
+     "end": "2028-01-01T04:59:00Z",
+     "outcomes": [
+      {
+       "label": "Will China invade Taiwan by December 31, 2027?",
+       "p": 0.085
+      }
+     ]
+    },
+    {
+     "title": "China Annual GDP Growth 2026",
+     "url": "https://polymarket.com/event/china-annual-gdp-growth-2026",
+     "volume": 1045619,
+     "end": "2027-02-01T04:59:00Z",
+     "outcomes": [
+      {
+       "label": "4.0–5.0%",
+       "p": 0.9925
+      },
+      {
+       "label": "3.0–4.0%",
+       "p": 0.0055
+      },
+      {
+       "label": "5.0–6.0%",
+       "p": 0.004
+      },
+      {
+       "label": "<1.0%",
+       "p": 0.0005
+      }
+     ]
+    },
+    {
+     "title": "China blockades Taiwan by...?",
+     "url": "https://polymarket.com/event/will-china-blockade-taiwan-by-in-2026",
+     "volume": 1011672,
+     "end": "2028-01-01T04:59:00Z",
+     "outcomes": [
+      {
+       "label": "December 31, 2027",
+       "p": 0.175
+      },
+      {
+       "label": "June 30, 2027",
+       "p": 0.08
+      }
+     ]
+    }
+   ]
+  },
+  "usa": {
+   "name": "United States",
+   "news": [
+    {
+     "id": "usa-1",
+     "head": "Trump says the U.S. has launched airstrikes against Iran",
+     "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+     "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+     "source": "CNBC",
+     "date": "2027-01-02T01:47:44.000Z"
+    },
+    {
+     "id": "usa-2",
+     "head": "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+     "summary": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.",
+     "url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "date": "2027-01-02T01:16:00.000Z"
+    },
+    {
+     "id": "usa-3",
+     "head": "The U.S. and Israel have launched new strikes against Iran",
+     "summary": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.",
+     "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+     "source": "NPR",
+     "date": "2027-01-01T23:48:46.000Z"
+    },
+    {
+     "id": "usa-4",
+     "head": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+     "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+     "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "date": "2027-01-01T23:42:46.000Z"
+    },
+    {
+     "id": "usa-5",
+     "head": "Trump says US and Israel have resumed strikes on Iran",
+     "summary": "US President Donald Trump says the US and Israel have resumed strikes on Iran.",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
+     "source": "Al Jazeera",
+     "date": "2027-01-01T23:42:40.000Z"
+    },
+    {
+     "id": "usa-6",
+     "head": "US, Israel launch strikes on Iran, Trump and Israeli military say",
+     "summary": "Blasts have been reported in Iran's capital and second-largest city. The explosions come amid rising tensions between the US and Iran.",
+     "url": "https://www.dw.com/en/us-israel-launch-strikes-on-iran-trump-and-israeli-military-say/a-80333203?maca=en-rss-en-all-1573-rdf",
+     "source": "DW",
+     "date": "2027-01-01T22:46:00.000Z"
+    },
+    {
+     "id": "usa-7",
+     "head": "Trump escalates trade war with Canada over vehicle tariffs",
+     "summary": "The US and Canada are ringing in the New Year with a fresh escalation in their ongoing trade war. President Donald Trump has ordered a new round of duties on Canadian vehicles, and Prime Minister Mark Carney is firing back. Caitlin Brown reports.",
+     "url": "https://www.france24.com/en/trump-escalates-trade-war-with-canada-over-vehicle-tariffs",
+     "source": "France 24",
+     "date": "2027-01-01T15:07:29.000Z"
+    },
+    {
+     "id": "usa-8",
+     "head": "Trump raises Castro family on Cuba",
+     "summary": "US President Donald Trump addressed tensions with Cuba as he arrived at his Mar-a-Lago estate in Florida to host a New Year's Eve gala. Earlier this week, the US military launched a strike in Cuba which Trump said targeted drones and missiles posing a threat to the United States. Asked about what comes next, the president said all options remained on the table and made further remarks about the Ca",
+     "url": "https://www.france24.com/en/trump-raises-castro-family-on-cuba",
+     "source": "France 24",
+     "date": "2027-01-01T13:03:19.000Z"
+    },
+    {
+     "id": "usa-9",
+     "head": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+     "summary": "There is growing uncertainty that diplomatic talks will help prevent another escalation between Iran and the U.S. And, NPR international correspondents weigh in on what to keep an eye on this year.",
+     "url": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
+     "source": "NPR",
+     "date": "2027-01-01T12:23:19.000Z"
+    },
+    {
+     "id": "usa-10",
+     "head": "Raul Castro says Cuba will 'overcome obstacles' as Trump predicts Castro family's exit",
+     "summary": "Former Cuban president Raul Castro said in a New Year address on Friday that the Caribbean island could \"overcome all obstacles\" hours after US President Donald Trump said that he expected the family of communist leaders would have to leave Cuba. Iran earlier denied US claims that it sent attack drones and military advisers to Cuba.",
+     "url": "https://www.france24.com/en/americas/20270101-raul-castro-says-cuba-can-overcome-as-trump-warns-castros-will-leave",
+     "source": "France 24",
+     "date": "2027-01-01T08:45:27.000Z"
+    },
+    {
+     "id": "usa-11",
+     "head": "Trump revives anti-communist Cold War law",
+     "summary": "US President Trump's revival of a rarely used anti-communist law has raised concerns over potential curbs on US political dissent. What critics called an attack on free speech, he said is a national security issue.",
+     "url": "https://www.dw.com/en/trump-revives-anti-communist-cold-war-law/a-80329581?maca=en-rss-en-all-1573-rdf",
+     "source": "DW",
+     "date": "2027-01-01T06:10:00.000Z"
+    },
+    {
+     "id": "usa-12",
+     "head": "Trump raises US auto tariffs on Canada in trade war escalation",
+     "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+     "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "date": "2027-01-01T04:10:27.000Z"
+    }
+   ],
+   "odds": [
+    {
+     "title": "U.S. diplomat expelled by...?",
+     "url": "https://polymarket.com/event/us-diplomat-expelled-by",
+     "volume": 76039,
+     "end": "2027-07-01T03:59:00Z",
+     "outcomes": [
+      {
+       "label": "June 30, 2027",
+       "p": 0.6695
+      },
+      {
+       "label": "March 31, 2027",
+       "p": 0.3075
+      }
+     ]
+    },
+    {
+     "title": "U.S. aircraft carrier enters SOUTHCOM by...?",
+     "url": "https://polymarket.com/event/us-aircraft-carrier-enters-southcom-by",
+     "volume": 10511,
+     "end": "2027-04-01T03:59:00Z",
+     "outcomes": [
+      {
+       "label": "March 31, 2027",
+       "p": 0.335
+      },
+      {
+       "label": "January 31, 2027",
+       "p": 0.08
+      }
+     ]
+    }
+   ]
+  },
+  "russia": {
+   "name": "Russia",
+   "news": [
+    {
+     "id": "russia-1",
+     "head": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
+     "summary": "Ukraine and Russia accused each other on Friday of violating a New Year ceasefire thousands of times with drone attacks and shelling, though there were no reports of major airstrikes during the 48-hour truce that appeared to have largely held.",
+     "url": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends",
+     "source": "France 24",
+     "date": "2027-01-01T21:59:01.000Z"
+    },
+    {
+     "id": "russia-2",
+     "head": "Russia rang in 2027 with higher taxes, costlier iPhones, a ban on Telegram ads, and a central bank that reports suspicious transfers to the tax authorities",
+     "summary": "In December, nothing worried Russians more than across-the-board increases in prices and taxes, judging by both opinion polls and countless discussions on social media. That anxiety has fueled expectations of high inflation in 2027, a rush to buy certain goods, and endless lists of unpopular government decisions. Not all of these decisions will affect consumers directly, but many could put a strai",
+     "url": "https://meduza.io/en/slides/russia-rang-in-2027-with-higher-taxes-costlier-iphones-a-ban-on-telegram-ads-and-a-central-bank-that-reports-suspicious-transfers-to-the-tax-authorities",
+     "source": "Meduza",
+     "date": "2027-01-01T17:08:34.000Z"
+    },
+    {
+     "id": "russia-3",
+     "head": "Russia, Ukraine accuse each other of ceasefire violations",
+     "summary": "Ukraine and Russia have accused each other of violating a US-mediated New Year ceasefire, casting further doubt over the fragile truce. Kyiv says Russian attacks have killed six civilians since the 48-hour ceasefire came into effect, while Moscow claims Ukraine has committed more than 4,000 violations. The temporary truce is due to expire later this Friday evening. France 24 correspondent Emmanuel",
+     "url": "https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations",
+     "source": "France 24",
+     "date": "2027-01-01T16:50:24.000Z"
+    },
+    {
+     "id": "russia-4",
+     "head": "The U.S. military has recorded no long-range strikes during Russia and Ukraine’s New Year’s truce, but Kyiv says Russian attacks have still killed six civilians",
+     "summary": "A New Year’s truce between Russia and Ukraine remains in effect. As during the Christmas truce, each side is accusing the other of numerous violations, but there have been no reports of large-scale long-range strikes.",
+     "url": "https://meduza.io/en/feature/2027/01/01/the-u-s-military-has-recorded-no-long-range-strikes-during-russia-and-ukraine-s-new-year-s-truce-but-kyiv-says-russian-attacks-have-still-killed-six-civilians",
+     "source": "Meduza",
+     "date": "2027-01-01T16:07:02.000Z"
+    },
+    {
+     "id": "russia-5",
+     "head": "Russian streaming service Kinopoisk apologizes for New Year’s Eve outage that cost viewers the Kremlin chimes at midnight",
+     "summary": "The Russian streaming service Kinopoisk suffered a major outage a few minutes before midnight on New Year’s Eve.",
+     "url": "https://meduza.io/en/news/2027/01/01/russian-streaming-service-kinopoisk-apologizes-for-new-year-s-eve-outage-that-cost-viewers-the-kremlin-chimes-at-midnight",
+     "source": "Meduza",
+     "date": "2027-01-01T15:55:52.000Z"
+    },
+    {
+     "id": "russia-6",
+     "head": "Russia and Ukraine exchange 700 prisoners of war in New Year truce",
+     "summary": "Russia and Ukraine exchange 700 prisoners under a US-brokered deal as a New Year ceasefire begins, with emotional scenes as freed soldiers return home.",
+     "url": "https://www.euronews.com/video/2027/01/01/russia-and-ukraine-exchange-700-prisoners-of-war-in-new-year-truce",
+     "source": "Euronews",
+     "date": "2027-01-01T09:27:06.000Z"
+    },
+    {
+     "id": "russia-7",
+     "head": "Russia made almost no advances in Ukraine in 2026, analysis of ISW data shows",
+     "summary": "Ukrainian forces have also recaptured around 150 square kilometres from the Russians since early September, including 60 square kilometres in December, after Moscow made some gains over the summer.",
+     "url": "https://www.euronews.com/2027/01/01/russia-made-almost-no-advances-in-ukraine-in-2026-analysis-of-isw-data-shows",
+     "source": "Euronews",
+     "date": "2027-01-01T06:38:33.000Z"
+    },
+    {
+     "id": "russia-8",
+     "head": "EU's Russian LNG ban marks historic break with Moscow but energy bills will remain high",
+     "summary": "The EU’s ban on Russian liquefied natural gas imports will take full effect on 1 January, bringing an end to a lucrative trade that continued despite Moscow’s war against Ukraine. However, European consumers should not expect lower energy bills as a result.",
+     "url": "https://www.euronews.com/2027/01/01/eus-russian-lng-ban-marks-historic-break-with-moscow-but-energy-bills-will-remain-high",
+     "source": "Euronews",
+     "date": "2027-01-01T05:53:23.000Z"
+    },
+    {
+     "id": "russia-9",
+     "head": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+     "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "date": "2026-12-31T20:15:31.000Z"
+    },
+    {
+     "id": "russia-10",
+     "head": "Moscow and Kyiv begin New Year’s truce a day after Ukrainian strike kills 23 in Russian city",
+     "summary": "A New Year’s truce between Russia and Ukraine began overnight. It will last two days, from December 31 through January 1.",
+     "url": "https://meduza.io/en/feature/2026/12/31/moscow-and-kyiv-begin-new-year-s-truce-a-day-after-ukrainian-strike-kills-23-in-russian-city",
+     "source": "Meduza",
+     "date": "2026-12-31T16:34:09.000Z"
+    },
+    {
+     "id": "russia-11",
+     "head": "Ukrainian and Baltic broadcasters drop Vienna Philharmonic’s New Year’s concert over Russian conductor",
+     "summary": "Television broadcasters in Latvia, Lithuania, and Estonia, along with Ukraine’s Suspilne, will not air the Vienna Philharmonic’s annual concert, which is traditionally broadcast live on January 1.",
+     "url": "https://meduza.io/en/news/2026/12/31/ukrainian-and-baltic-broadcasters-drop-vienna-philharmonic-s-new-year-s-concert-over-russian-conductor",
+     "source": "Meduza",
+     "date": "2026-12-31T16:04:15.000Z"
+    },
+    {
+     "id": "russia-12",
+     "head": "Street artist’s sign for fake execution agency, inspired by viral meme, is taken down in Russia’s Yekaterinburg",
+     "summary": "On his Telegram channel, Yekaterinburg street artist Mitenka PSLCh posted photos of a sign he put up near one of the city’s My Documents government service centers. The name on the sign, “Rosstrel,” plays on “Ros,” a common prefix in Russian government agency names, and “rasstrel,” the Russian word for execution by shooting. The sign is designed to look like a state agency’s nameplate. Smaller tex",
+     "url": "https://meduza.io/en/feature/2026/12/31/street-artist-s-sign-for-fake-execution-agency-inspired-by-viral-meme-is-taken-down-in-russia-s-yekaterinburg",
+     "source": "Meduza",
+     "date": "2026-12-31T15:53:10.000Z"
+    }
+   ],
+   "odds": [
+    {
+     "title": "Putin out as President of Russia by...?",
+     "url": "https://polymarket.com/event/putin-out-before-2027",
+     "volume": 37081744,
+     "end": "2027-07-01T03:59:00Z",
+     "outcomes": [
+      {
+       "label": "June 30, 2027",
+       "p": 0.065
+      },
+      {
+       "label": "March 31, 2027",
+       "p": 0.027
+      }
+     ]
+    },
+    {
+     "title": "Russia x Ukraine Ceasefire by...?",
+     "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by",
+     "volume": 7323592,
+     "end": "2028-01-01T04:59:00Z",
+     "outcomes": [
+      {
+       "label": "December 31, 2027",
+       "p": 0.345
+      },
+      {
+       "label": "June 30, 2027",
+       "p": 0.165
+      },
+      {
+       "label": "March 31, 2027",
+       "p": 0.095
+      },
+      {
+       "label": "December 31",
+       "p": 0.0015
+      }
+     ]
+    },
+    {
+     "title": "Russia military action against EU country by...?",
+     "url": "https://polymarket.com/event/russia-military-action-against-eu-country-byptptpt",
+     "volume": 4286351,
+     "end": "2028-01-01T04:59:00Z",
+     "outcomes": [
+      {
+       "label": "December 31, 2027",
+       "p": 0.285
+      }
+     ]
+    }
+   ]
+  },
+  "japan": {
+   "name": "Japan",
+   "news": [
+    {
+     "id": "japan-1",
+     "head": "A sea of opportunity: How MEXT scholarships connect global talent with Japan",
+     "summary": "A British dolphin researcher shows how a Japanese education ministry program can connect Japanese universities with foreign talent.",
+     "url": "https://www.japantimes.co.jp/environment/2027/01/02/wildlife/british-researcher-mie-dolphins/",
+     "source": "Japan Times",
+     "date": "2027-01-01T23:00:00.000Z"
+    },
+    {
+     "id": "japan-2",
+     "head": "Can Japan break China's grip on rare earths?",
+     "summary": "With Beijing taking a hard line on Tokyo over territorial and security issues, Japan is taking steps to develop its own rare earths supply chain for domestic industry.",
+     "url": "https://www.dw.com/en/can-japan-break-china-s-grip-on-rare-earths/a-80330758?maca=en-rss-en-all-1573-rdf",
+     "source": "DW",
+     "date": "2027-01-01T12:00:00.000Z"
+    },
+    {
+     "id": "japan-3",
+     "head": "AI and chip demand seen continuing to support Japanese economy in 2027",
+     "summary": "It remains to be seen whether a planned tax cut can boost inflation-hurt private consumption.",
+     "url": "https://www.japantimes.co.jp/business/2027/01/01/economy/ai-chips-demand-japanese-economy/",
+     "source": "Japan Times",
+     "date": "2027-01-01T05:19:00.000Z"
+    },
+    {
+     "id": "japan-4",
+     "head": "Japan biz leaders lay out visions and hopes for New Year",
+     "summary": "Japanese business leaders have laid out their visions and expectations for the new year, with many focused on artificial intelligence and growth.",
+     "url": "https://www.japantimes.co.jp/business/2027/01/01/economy/japan-biz-leaders-new-year/",
+     "source": "Japan Times",
+     "date": "2027-01-01T02:00:00.000Z"
+    },
+    {
+     "id": "japan-5",
+     "head": "Japan Times 1952: Japan ready to enter treaty with Taipei, Yoshida letter says",
+     "summary": "Also in the archives, Japan receives 'blue-eyed' friendship dolls from the U.S. and pledges top $4.5 billion at Afghan aid conference in Tokyo.",
+     "url": "https://www.japantimes.co.jp/news/2027/01/01/japan/history/japan-times-gone-by-january-2027/",
+     "source": "Japan Times",
+     "date": "2026-12-31T23:00:00.000Z"
+    },
+    {
+     "id": "japan-6",
+     "head": "Cinema’s arrival in Japan 130 years ago",
+     "summary": "Japan's cinematic story began with a Lumiere brothers screening in Osaka and grew into a rich cultural tradition.",
+     "url": "https://www.japantimes.co.jp/culture/2027/01/01/film/japanese-cinema-130th-anniversary/",
+     "source": "Japan Times",
+     "date": "2026-12-31T18:45:00.000Z"
+    },
+    {
+     "id": "japan-7",
+     "head": "When are Japan’s public holidays, long weekends and festivals in 2027?",
+     "summary": "From Golden Week getaways to iconic festivals, here's what to look forward to across the country in the coming year.",
+     "url": "https://www.japantimes.co.jp/life/2027/01/01/lifestyle/japan-public-holidays-2027/",
+     "source": "Japan Times",
+     "date": "2026-12-31T16:00:00.000Z"
+    },
+    {
+     "id": "japan-8",
+     "head": "Major winter storm to hit parts of Japan over New Year holidays",
+     "summary": "A low-pressure system mainly affecting parts of the country along the Sea of Japan is expected to disrupt travel amid holiday season.",
+     "url": "https://www.japantimes.co.jp/news/2026/12/31/japan/japan-new-year-major-winter-storm/",
+     "source": "Japan Times",
+     "date": "2026-12-31T09:03:00.000Z"
+    },
+    {
+     "id": "japan-9",
+     "head": "In New Year’s message, Takaichi vows to tangible economic results in 2027",
+     "summary": "The prime minister said her administration took a \"powerful step forward in 2026,\" and that the Japanese economy is \"now starting to roar ahead.\"",
+     "url": "https://www.japantimes.co.jp/business/2027/01/01/economy/takaichi-2027-japan-new-year/",
+     "source": "Japan Times",
+     "date": "2026-12-31T23:32:00.000Z"
+    },
+    {
+     "id": "japan-10",
+     "head": "'Conservatism no longer exists in Japan,' political scientist Katayama says",
+     "summary": "",
+     "url": "https://asia.nikkei.com/editor-s-picks/interview/conservatism-no-longer-exists-in-japan-political-scientist-katayama-says",
+     "source": "Nikkei Asia",
+     "paywall": true
+    },
+    {
+     "id": "japan-11",
+     "head": "Sony, Hitachi, others join to nurture Japanese chip design engineers",
+     "summary": "",
+     "url": "https://asia.nikkei.com/business/electronics/sony-hitachi-others-join-to-nurture-japanese-chip-design-engineers",
+     "source": "Nikkei Asia",
+     "paywall": true
+    },
+    {
+     "id": "japan-12",
+     "head": "CVC Capital expects Japan's private equity market to grow up to 10% a year",
+     "summary": "",
+     "url": "https://asia.nikkei.com/editor-s-picks/interview/cvc-capital-expects-japan-s-private-equity-market-to-grow-up-to-10-a-year",
+     "source": "Nikkei Asia",
+     "paywall": true
+    }
+   ],
+   "odds": [
+    {
+     "title": "Japan 10Y Bond Yield: End of 2026",
+     "url": "https://polymarket.com/event/japan-10y-bond-yield-end-of-2026",
+     "volume": 174410,
+     "end": "2027-02-01T04:59:00Z",
+     "outcomes": [
+      {
+       "label": "2.8-3.0%",
+       "p": 0.96
+      },
+      {
+       "label": "2.6-2.8%",
+       "p": 0.0265
+      },
+      {
+       "label": "2.2-2.4%",
+       "p": 0.0045
+      },
+      {
+       "label": "3.0%+",
+       "p": 0.0035
+      }
+     ]
+    },
+    {
+     "title": "Japan Core CPI YoY in 2026",
+     "url": "https://polymarket.com/event/japan-core-cpi-yoy-in-2026-20260617224131789",
+     "volume": 158876,
+     "end": "2027-04-01T03:59:00Z",
+     "outcomes": [
+      {
+       "label": "≤1.9%",
+       "p": 0.957
+      },
+      {
+       "label": "2.0-2.4%",
+       "p": 0.028
+      },
+      {
+       "label": "2.5-2.9%",
+       "p": 0.0035
+      },
+      {
+       "label": "3.5-3.9%",
+       "p": 0.0015
+      }
+     ]
+    },
+    {
+     "title": "Japan GDP growth in Q4 2026 (QoQ Annualized)?",
+     "url": "https://polymarket.com/event/japan-gdp-growth-in-q4-2026-qoq-annualized",
+     "volume": 87921,
+     "end": "2027-02-16T00:00:00Z",
+     "outcomes": [
+      {
+       "label": "0.0%–0.8%",
+       "p": 0.275
+      },
+      {
+       "label": "0.8%–1.6%",
+       "p": 0.265
+      },
+      {
+       "label": "1.6%–2.4%",
+       "p": 0.2395
+      },
+      {
+       "label": "-0.8%–0.0%",
+       "p": 0.199
+      }
+     ]
+    }
+   ]
+  },
+  "france": {
+   "name": "France",
+   "news": [
+    {
+     "id": "france-1",
+     "head": "French police investigate new year explosion that injured dozens",
+     "summary": "French police are examining the wreckage after a New Year’s Eve explosion in northern France left 36 people injured",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss",
+     "source": "Al Jazeera",
+     "date": "2027-01-01T21:27:54.000Z"
+    },
+    {
+     "id": "france-2",
+     "head": "Storm Eric disrupts New Year travel, cuts power across France",
+     "summary": "Forecasters have warned of strong winds, heavy rain and snow in France. Train services ⁠have been severely disrupted, and hundreds of thousands of households were left without electricity.",
+     "url": "https://www.dw.com/en/storm-eric-disrupts-new-year-travel-cuts-power-across-france/a-80332519?maca=en-rss-en-all-1573-rdf",
+     "source": "DW",
+     "date": "2027-01-01T20:04:00.000Z"
+    },
+    {
+     "id": "france-3",
+     "head": "Macron delivers his final New Year's address ahead of departure this spring",
+     "summary": "French President Emmanuel Macron delivered his annual New Year's Eve address on Thursday night, marking his final such speech before leaving office this spring. Simon Moritz looks back at the key moments and messages from his address.",
+     "url": "https://www.france24.com/en/macron-delivers-his-final-new-year-s-address-ahead-of-departure-this-spring",
+     "source": "France 24",
+     "date": "2027-01-01T16:41:20.000Z"
+    },
+    {
+     "id": "france-4",
+     "head": "France hit with travel disruptions as Storm Eric leaves half a million without power",
+     "summary": "Storm Eric hit France on Friday causing travel disruption in the north and west as the national weather service issued weather warnings for two-thirds of the country. Prime Minister Sébastien Lecornu said the national grid operator Enedis was racing to restore power to some 550,000 households.",
+     "url": "https://www.france24.com/en/france/20270101-france-hit-with-travel-disruptions-as-storm-eric-brings-blast-of-wind-rain-and-snow",
+     "source": "France 24",
+     "date": "2027-01-01T14:39:32.000Z"
+    },
+    {
+     "id": "france-5",
+     "head": "'History will judge my years in office', French president Emmanuel Macron says in final New Year address",
+     "summary": "Macron, first elected in 2017 and returned in 2022, is due to hand over to a successor in May. France's presidential election, is scheduled for April 11 and April 25, 2027.",
+     "url": "https://www.euronews.com/2027/01/01/history-will-judge-my-years-in-office-french-president-emmanuel-macron-says-in-final-new-y",
+     "source": "Euronews",
+     "date": "2027-01-01T05:57:02.000Z"
+    },
+    {
+     "id": "france-6",
+     "head": "Berlin, Paris and London welcome 2027 with fireworks and street parties",
+     "summary": "Berlin, Paris and London rang in 2027 with huge street parties, dazzling fireworks and light displays, drawing locals and tourists in their thousands.",
+     "url": "https://www.euronews.com/video/2027/01/01/berlin-paris-and-london-welcome-2027-with-fireworks-and-street-parties",
+     "source": "Euronews",
+     "date": "2027-01-01T01:38:28.000Z"
+    },
+    {
+     "id": "france-7",
+     "head": "Russia, Ukraine accuse each other of ceasefire violations",
+     "summary": "Ukraine and Russia have accused each other of violating a US-mediated New Year ceasefire, casting further doubt over the fragile truce. Kyiv says Russian attacks have killed six civilians since the 48-hour ceasefire came into effect, while Moscow claims Ukraine has committed more than 4,000 violations. The temporary truce is due to expire later this Friday evening. France 24 correspondent Emmanuel",
+     "url": "https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations",
+     "source": "France 24",
+     "date": "2027-01-01T16:50:24.000Z"
+    },
+    {
+     "id": "france-8",
+     "head": "Germans debate ban after fireworks kill at least two during New Year celebrations",
+     "summary": "Unlike countries such as France, Australia or the United States, where private fireworks are either largely banned or heavily restricted, Germany has a tradition of amateur pyrotechnics for the big night.",
+     "url": "https://www.euronews.com/2027/01/01/germans-debate-ban-after-fireworks-kill-at-least-two-during-new-year-celebrations",
+     "source": "Euronews",
+     "date": "2027-01-01T11:05:58.000Z"
+    },
+    {
+     "id": "france-9",
+     "head": "Europe welcomes 2027 with fireworks, grapes and hopes for peace",
+     "summary": "New Year celebrations across Europe were marked by dazzling fireworks and light shows in the night skies, as crowds gathered at famous landmarks in Paris, Madrid, Rome, London and Berlin to welcome 2027.",
+     "url": "https://www.euronews.com/2027/01/01/europe-welcomes-2027-with-fireworks-grapes-and-hopes-for-peace",
+     "source": "Euronews",
+     "date": "2027-01-01T05:05:56.000Z"
+    }
+   ],
+   "odds": [
+    {
+     "title": "French Presidential Election Winner",
+     "url": "https://polymarket.com/event/next-french-presidential-election",
+     "volume": 215985541,
+     "end": "2027-04-19T03:59:00Z",
+     "outcomes": [
+      {
+       "label": "Marine Le Pen",
+       "p": 0.4815
+      },
+      {
+       "label": "David Lisnard",
+       "p": 0.2895
+      },
+      {
+       "label": "Jean-Luc Mélenchon",
+       "p": 0.085
+      },
+      {
+       "label": "François Hollande",
+       "p": 0.0615
+      }
+     ]
+    },
+    {
+     "title": "2027 French Presidential Election: who will be on the ballot?",
+     "url": "https://polymarket.com/event/2027-french-presidential-election-who-will-be-on-the-ballot",
+     "volume": 1389628,
+     "end": "2027-04-18T23:59:00Z",
+     "outcomes": [
+      {
+       "label": "Jean-Luc Mélenchon",
+       "p": 0.9725
+      },
+      {
+       "label": "Marine Le Pen",
+       "p": 0.955
+      },
+      {
+       "label": "David Lisnard",
+       "p": 0.9525
+      },
+      {
+       "label": "Nathalie Arthaud",
+       "p": 0.94
+      }
+     ]
+    },
+    {
+     "title": "Next French Presidential Election: who will advance to the 2nd round?",
+     "url": "https://polymarket.com/event/next-french-presidential-election-who-will-advance-to-the-2nd-round",
+     "volume": 941812,
+     "end": "2027-04-19T03:59:00Z",
+     "outcomes": [
+      {
+       "label": "Marine Le Pen",
+       "p": 0.93
+      },
+      {
+       "label": "Jean-Luc Mélenchon",
+       "p": 0.53
+      },
+      {
+       "label": "David Lisnard",
+       "p": 0.405
+      },
+      {
+       "label": "François Hollande",
+       "p": 0.063
+      }
+     ]
+    }
+   ]
+  },
+  "india": {
+   "name": "India",
+   "news": [
+    {
+     "id": "india-1",
+     "head": "Avalanches kill 72 in Indian-administered Kashmir as troops battle storm",
+     "summary": "Indian police said on Friday that the death toll from avalanches that have buried Kashmiri mountain villages has risen to 72, with at least 10 people missing, as rescuers battle extreme weather to reach survivors. The Himalayan region has been hit by one of its worst winter storms in more than half a century, with some of the heaviest snowfall in decades and heavy rains reported since last week. “",
+     "url": "https://www.scmp.com/news/asia/south-asia/article/3380100/avalanches-kill-72-indian-administered-kashmir-troops-battle-storm",
+     "source": "SCMP",
+     "date": "2027-01-02T01:41:38.000Z"
+    },
+    {
+     "id": "india-2",
+     "head": "Avalanches kill dozens in the Indian Himalayas",
+     "summary": "Dozens of people have died or gone missing after avalanches buried a remote village in the Gurez valley this week.",
+     "url": "https://www.npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas",
+     "source": "NPR",
+     "date": "2027-01-01T23:13:48.000Z"
+    },
+    {
+     "id": "india-3",
+     "head": "Victim of ‘malicious paid news campaign’: Indian-origin businessman associated with U.S.-Iran talks",
+     "summary": "Mr. Srivastava came under the spotlight after a section of the media reported how the U.S.-based businessman became an intermediary in the U.S.-Iran talks, claiming ties with senior government functionaries in Tehran",
+     "url": "https://www.thehindu.com/news/international/victim-of-malicious-paid-news-campaign-indian-origin-businessman-associated-with-us-iran-talks/article71881517.ece",
+     "source": "The Hindu",
+     "date": "2027-01-01T22:37:04.000Z"
+    },
+    {
+     "id": "india-4",
+     "head": "Indian nurse Neeraj Datta's murder in Canada: Accused Michael Lavergne was identified as a 'significant threat', had a long criminal history",
+     "summary": "",
+     "url": "https://timesofindia.indiatimes.com/world/rest-of-world/indian-nurse-neeraj-dattas-murder-in-canada-accused-michael-lavergne-was-identified-as-a-significant-threat-had-a-long-criminal-history/articleshow/137233134.cms",
+     "source": "Times of India",
+     "date": "2027-01-01T19:07:02.000Z"
+    },
+    {
+     "id": "india-5",
+     "head": "CBI arrests three Union Bank of India officials in bribery case",
+     "summary": "According to the complainant, the accused manager and credit officer had allegedly demanded a bribe of ₹1 crore from her to secure the closure of a vigilance matter and prevent disciplinary action, a CBI spokesperson said in a statement",
+     "url": "https://www.thehindu.com/news/international/cbi-arrests-three-union-bank-of-india-officials-in-bribery-case/article71881457.ece",
+     "source": "The Hindu",
+     "date": "2027-01-01T19:03:53.000Z"
+    },
+    {
+     "id": "india-6",
+     "head": "At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days",
+     "summary": "Rescuers searched through thick layers of snow for survivors and bodies on Friday after an avalanche buried remote Himalayan villages in Indian-controlled Kashmir, leaving at least 72 people dead and 10 more missing. The massive avalanche snapped the villages' outside connections, meaning news of the disaster took days to reach authorities.",
+     "url": "https://www.france24.com/en/asia-pacific/20270101-at-least-72-dead-in-indian-kashmir-after-himalayan-avalanche-goes-undetected-for-days",
+     "source": "France 24",
+     "date": "2027-01-01T18:02:14.000Z"
+    },
+    {
+     "id": "india-7",
+     "head": "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
+     "summary": "Many people remain missing after avalanches left Gund Gul Sheikh and Abdulahan villages cut off.",
+     "url": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir?traffic_source=rss",
+     "source": "Al Jazeera",
+     "date": "2027-01-01T17:33:51.000Z"
+    },
+    {
+     "id": "india-8",
+     "head": "Ties with India will be reset this year, says Bangladesh PM in New Year wish to PM Modi",
+     "summary": "Tarique Rahman, Modi exchange greetings, days after row over Sheikh Hasina’s bid to return to her home country",
+     "url": "https://www.thehindu.com/news/international/bangladesh-pm-tarique-rahman-calls-for-reset-in-ties-with-india-amid-tensions-over-sheikh-hasinas-return/article71880062.ece",
+     "source": "The Hindu",
+     "date": "2027-01-01T16:53:02.000Z"
+    },
+    {
+     "id": "india-9",
+     "head": "Maldives has important place in India’s Neighbourhood First policy: MEA",
+     "summary": "New Delhi’s response comes a day after Maldivian President Muizzu referred to ‘a neighbour’ that ‘wants to cause us harm of every kind’",
+     "url": "https://www.thehindu.com/news/national/maldives-has-important-place-in-indias-neighbourhood-first-policy-mea/article71881170.ece",
+     "source": "The Hindu",
+     "date": "2027-01-01T16:34:20.000Z"
+    },
+    {
+     "id": "india-10",
+     "head": "Avalache in Indian Kashmir buries Himalaya village",
+     "summary": "Rescue teams in the Himalayas are searching for survivors and recovering bodies after an avalanche buried a remote village in Indian-administered Kashmir. Officials say at least 65 people have died, with dozens more still missing. The avalanche is believed to have struck several days ago, but authorities only learned of the disaster after survivors managed to reach an area with phone coverage and ",
+     "url": "https://www.france24.com/en/avalache-in-indian-kashmir-buries-himalaya-village",
+     "source": "France 24",
+     "date": "2027-01-01T09:28:10.000Z"
+    },
+    {
+     "id": "india-11",
+     "head": "India news: Race to find dozens missing under snow in Kashmir",
+     "summary": "A massive avalanche struck Gund Gul Sheikh village in Kashmir's Gurez valley, with as many as 65 people feared killed. Rescue efforts are being hampered by heavy snowfall and poor visibility.",
+     "url": "https://www.dw.com/en/india-news-race-to-find-dozens-missing-under-snow-in-kashmir/live-80329519?maca=en-rss-en-all-1573-rdf",
+     "source": "DW",
+     "date": "2027-01-01T05:22:00.000Z"
+    },
+    {
+     "id": "india-12",
+     "head": "Bangladesh anti-India protest: Dhaka Police halt Islamist march toward Indian mission",
+     "summary": "Supporters of Islami Andolan Bangladesh march to protest against India’s alleged ‘interference’ in Bangladesh’s internal affairs; protesters accuse India of sheltering Hasina",
+     "url": "https://www.thehindu.com/news/international/bangladesh-police-halt-islamist-march-toward-indian-mission-in-dhaka/article71877610.ece",
+     "source": "The Hindu",
+     "date": "2027-01-01T03:07:38.000Z"
+    }
+   ],
+   "odds": [
+    {
+     "title": "India Annual Inflation 2026",
+     "url": "https://polymarket.com/event/india-annual-inflation-2026",
+     "volume": 106267,
+     "end": "2027-01-13T04:59:00Z",
+     "outcomes": [
+      {
+       "label": "4.50%+",
+       "p": 0.9885
+      },
+      {
+       "label": "3.75% to 4.49%",
+       "p": 0.0065
+      },
+      {
+       "label": "<0.75%",
+       "p": 0.0035
+      },
+      {
+       "label": "0.75% to 1.49%",
+       "p": 0.0035
+      }
+     ]
+    },
+    {
+     "title": "Modi out by June 30, 2027?",
+     "url": "https://polymarket.com/event/modi-out-by-june-30-2027",
+     "volume": 58537,
+     "end": "2027-07-01T03:59:00Z",
+     "outcomes": [
+      {
+       "label": "Modi out by June 30, 2027?",
+       "p": 0.04
+      }
+     ]
+    },
+    {
+     "title": "Reserve Bank of India Decision in February?",
+     "url": "https://polymarket.com/event/reserve-bank-of-india-decision-in-february-2027",
+     "volume": 50426,
+     "end": "2027-02-05T23:59:00Z",
+     "outcomes": [
+      {
+       "label": "25 bps increase",
+       "p": 0.575
+      },
+      {
+       "label": "No Change",
+       "p": 0.371
+      },
+      {
+       "label": "50+ bps increase",
+       "p": 0.084
+      },
+      {
+       "label": "50+ bps decrease",
+       "p": 0.0115
+      }
+     ]
+    }
+   ]
+  },
+  "uk": {
+   "name": "United Kingdom",
+   "news": [
+    {
+     "id": "uk-1",
+     "head": "UK migrant crossings fall to lowest level in six years in 2026",
+     "summary": "About 25,600 people crossed in small boats, 38 percent fewer than in 2025, as smugglers use larger boats and new routes.",
+     "url": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss",
+     "source": "Al Jazeera",
+     "date": "2027-01-01T22:52:42.000Z"
+    },
+    {
+     "id": "uk-2",
+     "head": "Lifetime smoking ban for under-18s creating 'smoke-free generation' comes into force in UK",
+     "summary": "In 2025, the UK had around 4.9 million adult smokers, nearly 10% of the population, according to the Office for National Statistics (ONS).",
+     "url": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk",
+     "source": "Euronews",
+     "date": "2027-01-01T11:47:54.000Z"
+    },
+    {
+     "id": "uk-3",
+     "head": "Berlin, Paris and London welcome 2027 with fireworks and street parties",
+     "summary": "Berlin, Paris and London rang in 2027 with huge street parties, dazzling fireworks and light displays, drawing locals and tourists in their thousands.",
+     "url": "https://www.euronews.com/video/2027/01/01/berlin-paris-and-london-welcome-2027-with-fireworks-and-street-parties",
+     "source": "Euronews",
+     "date": "2027-01-01T01:38:28.000Z"
+    },
+    {
+     "id": "uk-4",
+     "head": "Track UK's latest migration numbers - net migration, visas, asylum and small boats",
+     "summary": "Use our interactive tracker to explore the latest migration statistics for the UK",
+     "url": "https://www.bbc.co.uk/news/articles/c70989jrdweo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Politics",
+     "date": "2026-12-31T16:08:55.000Z"
+    },
+    {
+     "id": "uk-5",
+     "head": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+     "summary": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.",
+     "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "date": "2026-12-31T10:11:44.000Z"
+    },
+    {
+     "id": "uk-6",
+     "head": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+     "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+     "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "date": "2027-01-01T23:42:46.000Z"
+    },
+    {
+     "id": "uk-7",
+     "head": "Uk enforces \"smoke-free generation\" law",
+     "summary": "The UK has become the first country in Europe to introduce a generational ban on tobacco sales, as a new law comes into force. Anyone born on or after January 1, 2009 will never be legally allowed to buy cigarettes under government plans to create a smoke-free generation. The Tobacco and Vapes Act, approved last April, effectively raises the legal age for purchasing tobacco by one year every year,",
+     "url": "https://www.france24.com/en/uk-enforces-smoke-free-generation-law",
+     "source": "France 24",
+     "date": "2027-01-01T16:48:56.000Z"
+    },
+    {
+     "id": "uk-8",
+     "head": "Europe welcomes 2027 with fireworks, grapes and hopes for peace",
+     "summary": "New Year celebrations across Europe were marked by dazzling fireworks and light shows in the night skies, as crowds gathered at famous landmarks in Paris, Madrid, Rome, London and Berlin to welcome 2027.",
+     "url": "https://www.euronews.com/2027/01/01/europe-welcomes-2027-with-fireworks-grapes-and-hopes-for-peace",
+     "source": "Euronews",
+     "date": "2027-01-01T05:05:56.000Z"
+    }
+   ],
+   "odds": [
+    {
+     "title": "Nigel Farage out as Reform UK leader by...?",
+     "url": "https://polymarket.com/event/nigel-farage-out-as-reform-uk-leader-in-2026-20260622233131512",
+     "volume": 323173,
+     "end": "2027-04-01T03:59:00Z",
+     "outcomes": [
+      {
+       "label": "March 31, 2027",
+       "p": 0.075
+      }
+     ]
+    },
+    {
+     "title": "How many UK Prime Ministers by end of 2027?",
+     "url": "https://polymarket.com/event/how-many-uk-prime-ministers-by-end-of-2027-20260706201826008",
+     "volume": 303070,
+     "end": "2028-01-01T04:59:00Z",
+     "outcomes": [
+      {
+       "label": "2",
+       "p": 0.825
+      },
+      {
+       "label": "3",
+       "p": 0.155
+      },
+      {
+       "label": "4+",
+       "p": 0.017
+      }
+     ]
+    },
+    {
+     "title": "UK Annual GDP Growth 2026",
+     "url": "https://polymarket.com/event/uk-annual-gdp-growth-2026",
+     "volume": 143043,
+     "end": "2027-02-13T04:59:00Z",
+     "outcomes": [
+      {
+       "label": "1-2%",
+       "p": 0.9975
+      },
+      {
+       "label": "0-1%",
+       "p": 0.0015
+      },
+      {
+       "label": "2-3%",
+       "p": 0.0015
+      },
+      {
+       "label": "<0",
+       "p": 0.0005
+      }
+     ]
+    }
+   ]
+  },
+  "brazil": {
+   "name": "Brazil",
+   "news": [],
+   "odds": [
+    {
+     "title": "Brazil Annual Inflation 2026",
+     "url": "https://polymarket.com/event/brazil-annual-inflation-2026",
+     "volume": 358478,
+     "end": "2027-01-13T04:59:00Z",
+     "outcomes": [
+      {
+       "label": "5.00-5.49%",
+       "p": 0.9665
+      },
+      {
+       "label": "5.50-5.99%",
+       "p": 0.008
+      },
+      {
+       "label": "4.00-4.49%",
+       "p": 0.007
+      },
+      {
+       "label": "4.50-4.99%",
+       "p": 0.0035
+      }
+     ]
+    },
+    {
+     "title": "Bank of Brazil Decision in April?",
+     "url": "https://polymarket.com/event/bank-of-brazil-decision-in-april-2027",
+     "volume": 88896,
+     "end": "2027-04-28T23:59:00Z",
+     "outcomes": [
+      {
+       "label": "No Change",
+       "p": 0.79
+      },
+      {
+       "label": "25 bps decrease",
+       "p": 0.175
+      },
+      {
+       "label": "25 bps increase",
+       "p": 0.0255
+      },
+      {
+       "label": "50+ bps decrease",
+       "p": 0.0165
+      }
+     ]
+    },
+    {
+     "title": "Bank of Brazil Decision in January?",
+     "url": "https://polymarket.com/event/bank-of-brazil-decision-in-january-2027",
+     "volume": 79761,
+     "end": "2027-01-27T23:59:00Z",
+     "outcomes": [
+      {
+       "label": "No Change",
+       "p": 0.948
+      },
+      {
+       "label": "25 bps decrease",
+       "p": 0.048
+      },
+      {
+       "label": "25 bps increase",
+       "p": 0.006
+      },
+      {
+       "label": "50+ bps decrease",
+       "p": 0.002
+      }
+     ]
+    }
+   ]
+  },
+  "nigeria": {
+   "name": "Nigeria",
+   "news": [
+    {
+     "id": "nigeria-1",
+     "head": "Fireworks light up sky over Lagos as Nigerians usher in election year",
+     "summary": "Fireworks lit up the night sky above Lagos on Thursday to see in the New Year. Thousands of people gathered in Tafawa Balewa Square to celebrate the arrival of 2027. The new year is bringing with it a new general election, with the presidential vote taking place on January 16.",
+     "url": "http://www.africanews.com/2027/01/01/fireworks-light-up-sky-over-lagas-as-nigerians-usher-in-election-year/",
+     "source": "Africanews",
+     "date": "2027-01-01T09:35:17.000Z"
+    },
+    {
+     "id": "nigeria-2",
+     "head": "Nigeria: Can Tinubu's reforms survive the ballot box? [Business Africa]",
+     "summary": "In 2023, President Bola Tinubu scrapped a years-long fuel subsidy and let the Naira float—all in a single directive. On January 16, Nigerians vote in a presidential election that will decide whether those reforms continue, get reversed, or get renegotiated",
+     "url": "http://www.africanews.com/2026/12/31/nigeria-can-tinubus-reforms-survive-the-ballot-box-business-africa/",
+     "source": "Africanews",
+     "date": "2026-12-31T11:01:19.000Z"
+    },
+    {
+     "id": "nigeria-3",
+     "head": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
+     "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
+     "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "date": "2026-12-31T10:26:02.000Z"
+    },
+    {
+     "id": "nigeria-4",
+     "head": "DR Congo and rebel alliance agree to month-long ceasefire",
+     "summary": "In eastern DR Congo, the government and Rwanda-backed rebels agree to a month-long humanitarian truce aimed at allowing aid to reach civilians caught in the conflict. Meanwhile, in Mauritania, rising costs are fuelling a bread supply crisis, squeezing bakers and retailers and making it harder for residents to access their daily staple. And in Nigeria, the presidential campaign enters its final str",
+     "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20270101-dr-congo-and-rebel-alliance-agree-to-month-long-ceasefire",
+     "source": "France 24",
+     "date": "2027-01-01T21:31:53.000Z"
+    }
+   ],
+   "odds": [
+    {
+     "title": "Kaduna, Nigeria Governor Election Winner",
+     "url": "https://polymarket.com/event/kaduna-nigeria-governor-election-winner",
+     "volume": 38008,
+     "end": "2027-02-07T04:59:00Z",
+     "outcomes": [
+      {
+       "label": "Uba Sani",
+       "p": 0.8
+      },
+      {
+       "label": "Shehu Bawa",
+       "p": 0.1415
+      },
+      {
+       "label": "Mohammed Ashiru Isa",
+       "p": 0.085
+      },
+      {
+       "label": "Danjuma Laah",
+       "p": 0.011
+      }
+     ]
+    },
+    {
+     "title": "Delta, Nigeria Governor Election Winner",
+     "url": "https://polymarket.com/event/delta-nigeria-governor-election-winner",
+     "volume": 26158,
+     "end": "2027-02-07T04:59:00Z",
+     "outcomes": [
+      {
+       "label": "Oborevwori Sheriff Francis Orohwedor",
+       "p": 0.835
+      },
+      {
+       "label": "Ogboru Great Ovedje",
+       "p": 0.0245
+      },
+      {
+       "label": "Nkwoala Emeka",
+       "p": 0.02
+      },
+      {
+       "label": "Emmanuel Unuafe",
+       "p": 0.019
+      }
+     ]
+    },
+    {
+     "title": "Adamawa, Nigeria Governor Election Winner",
+     "url": "https://polymarket.com/event/adamawa-nigeria-governor-election-winner",
+     "volume": 25185,
+     "end": "2027-02-07T04:59:00Z",
+     "outcomes": [
+      {
+       "label": "Ahmed Galadima",
+       "p": 0.63
+      },
+      {
+       "label": "Maurice Vunobolki",
+       "p": 0.1165
+      },
+      {
+       "label": "Wafarinyi Theman Dalatu",
+       "p": 0.0505
+      },
+      {
+       "label": "Omar Suleiman",
+       "p": 0.0355
+      }
+     ]
+    }
+   ]
+  },
+  "germany": {
+   "name": "Germany",
+   "news": [
+    {
+     "id": "germany-1",
+     "head": "Faster, greener AI? German scientists harness the power of light",
+     "summary": "Researchers in Germany are exploring how light could be used to perform artificial intelligence calculations, potentially making the technology faster, cheaper and more energy-efficient.",
+     "url": "https://www.euronews.com/2027/01/01/faster-greener-ai-german-scientists-harness-the-power-of-light",
+     "source": "Euronews",
+     "date": "2027-01-01T17:05:04.000Z"
+    },
+    {
+     "id": "germany-2",
+     "head": "Germany's foreign policy bets on Ukraine and new alliances",
+     "summary": "Despite a few glimmers of hope, the German government continues to face major foreign policy challenges. Meanwhile, Germans are growing weary of war and crises.",
+     "url": "https://www.dw.com/en/germany-s-foreign-policy-bets-on-ukraine-and-new-alliances/a-80314125?maca=en-rss-en-all-1573-rdf",
+     "source": "DW",
+     "date": "2027-01-01T05:35:00.000Z"
+    },
+    {
+     "id": "germany-3",
+     "head": "Berlin, Paris and London welcome 2027 with fireworks and street parties",
+     "summary": "Berlin, Paris and London rang in 2027 with huge street parties, dazzling fireworks and light displays, drawing locals and tourists in their thousands.",
+     "url": "https://www.euronews.com/video/2027/01/01/berlin-paris-and-london-welcome-2027-with-fireworks-and-street-parties",
+     "source": "Euronews",
+     "date": "2027-01-01T01:38:28.000Z"
+    },
+    {
+     "id": "germany-4",
+     "head": "Germany's Bundeswehr races to rearm — but at what cost?",
+     "summary": "Germany's armed forces will have more money than ever in 2027. But the record budget raises questions: Will it be spent on the right weapons? Can they manage to recruit thousands of new soldiers?",
+     "url": "https://www.dw.com/en/germany-s-bundeswehr-races-to-rearm-but-at-what-cost/a-80314143?maca=en-rss-en-all-1573-rdf",
+     "source": "DW",
+     "date": "2026-12-31T10:16:00.000Z"
+    },
+    {
+     "id": "germany-5",
+     "head": "Germany 2027: A fateful year for Chancellor Merz?",
+     "summary": "It's been a tough year for Chancellor Friedrich Merz. The far-right AfD has long overtaken his CDU and more elections await in 2027, as does renewed infighting in his coalition government with the SPD.",
+     "url": "https://www.dw.com/en/germany-2027-a-fateful-year-for-chancellor-merz/a-80320295?maca=en-rss-en-all-1573-rdf",
+     "source": "DW",
+     "date": "2026-12-31T05:52:00.000Z"
+    },
+    {
+     "id": "germany-6",
+     "head": "Germans debate ban after fireworks kill at least two during New Year celebrations",
+     "summary": "Unlike countries such as France, Australia or the United States, where private fireworks are either largely banned or heavily restricted, Germany has a tradition of amateur pyrotechnics for the big night.",
+     "url": "https://www.euronews.com/2027/01/01/germans-debate-ban-after-fireworks-kill-at-least-two-during-new-year-celebrations",
+     "source": "Euronews",
+     "date": "2027-01-01T11:05:58.000Z"
+    },
+    {
+     "id": "germany-7",
+     "head": "Europe welcomes 2027 with fireworks, grapes and hopes for peace",
+     "summary": "New Year celebrations across Europe were marked by dazzling fireworks and light shows in the night skies, as crowds gathered at famous landmarks in Paris, Madrid, Rome, London and Berlin to welcome 2027.",
+     "url": "https://www.euronews.com/2027/01/01/europe-welcomes-2027-with-fireworks-grapes-and-hopes-for-peace",
+     "source": "Euronews",
+     "date": "2027-01-01T05:05:56.000Z"
+    },
+    {
+     "id": "germany-8",
+     "head": "Why the synthesizer is the 2027 Instrument of the Year",
+     "summary": "The synthesizer is a pop music mainstay that is being celebrated in Germany throughout 2027 for bringing people and cultures together. And anyone can play.",
+     "url": "https://www.dw.com/en/why-the-synthesizer-is-the-2027-instrument-of-the-year/a-80273830?maca=en-rss-en-all-1573-rdf",
+     "source": "DW",
+     "date": "2026-12-31T14:45:00.000Z"
+    }
+   ],
+   "odds": [
+    {
+     "title": "Friedrich Merz out as Chancellor of Germany by...?",
+     "url": "https://polymarket.com/event/friedrich-merz-out-as-chancellor-of-germany-before-2027",
+     "volume": 3480729,
+     "end": "2027-01-01T04:59:00Z",
+     "outcomes": [
+      {
+       "label": "December 31, 2027",
+       "p": 0.265
+      },
+      {
+       "label": "June 30, 2027",
+       "p": 0.135
+      },
+      {
+       "label": "March 31, 2027",
+       "p": 0.0335
+      }
+     ]
+    },
+    {
+     "title": "Next Governing Mayor of Berlin?",
+     "url": "https://polymarket.com/event/next-governing-mayor-of-berlin-1786117615442",
+     "volume": 302469,
+     "end": "2027-06-01T03:59:00Z",
+     "outcomes": [
+      {
+       "label": "Elif Eralp",
+       "p": 0.9625
+      },
+      {
+       "label": "Stefan Evers",
+       "p": 0.0345
+      },
+      {
+       "label": "Steffen Krach",
+       "p": 0.0005
+      },
+      {
+       "label": "Kristin Brinker",
+       "p": 0.0005
+      }
+     ]
+    },
+    {
+     "title": "Next Chancellor of Germany before 2028?",
+     "url": "https://polymarket.com/event/next-chancellor-of-germany-before-2028-before-2028",
+     "volume": 153059,
+     "end": "2028-01-01T04:59:00Z",
+     "outcomes": [
+      {
+       "label": "No Next Chancellor before 2028",
+       "p": 0.775
+      },
+      {
+       "label": "Hendrik Wüst",
+       "p": 0.1
+      },
+      {
+       "label": "Markus Söder",
+       "p": 0.08
+      },
+      {
+       "label": "Alice Weidel",
+       "p": 0.0565
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "feedErrors": {
+  "guardian": "www.theguardian.com HTTP 403"
+ },
+ "feedsOk": [
+  "aljazeera",
+  "dw",
+  "france24",
+  "cnbc",
+  "euronews",
+  "nikkei",
+  "npr",
+  "moscowtimes",
+  "africanews",
+  "economist",
+  "bbc-world",
+  "bbc-biz",
+  "toi",
+  "hindu",
+  "meduza",
+  "marketwatch",
+  "mercopress",
+  "premiumtimes",
+  "japantimes",
+  "scmp",
+  "bbc-uk-pol"
+ ]
+}
